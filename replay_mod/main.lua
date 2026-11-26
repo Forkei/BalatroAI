@@ -4,7 +4,7 @@
 local mod = SMODS.current_mod
 local RM = {}
 BalatroReplay = RM
-RM.VERSION = "0.1.0"
+RM.VERSION = "0.1.1"
 RM.mod = mod
 
 -- ---------------------------------------------------------------- the host: the game's files, clock and log

@@ -105,7 +105,18 @@ function OPS.select()
   if not proto then
     return nil, "no blind on deck"
   end
-  G.FUNCS.select_blind({ config = { ref_table = proto } })
+  -- The game's select_blind reads the button's own panel (e.UIBox: the tag of the blind) in an event, so it must get the
+  -- real button of the blind on deck, as a click would. A bare stand-in crashed the real game (2026-11-26 report:
+  -- button_callbacks.lua "attempt to index field 'UIBox'"). Headless runs have no UI and use the stand-in.
+  local pane = G.blind_select_opts and G.blind_select_opts[string.lower(on_deck)]
+  local e = M.find_button(pane, "select_blind")
+  if not e or not e.UIBox then
+    if not RM.host.headless then
+      return nil, "no select button on the blind yet"
+    end
+    e = { config = { ref_table = proto } }
+  end
+  G.FUNCS.select_blind(e)
   return true
 end
 
@@ -341,7 +352,17 @@ end
 function M.ready(method)
   local s = G.STATE
   local headless = RM.host.headless -- (the headless test game has no UI to look at)
-  if method == "select" or method == "skip" then
+  if method == "select" then
+    if s ~= state("BLIND_SELECT") then
+      return false
+    end
+    if headless then
+      return true
+    end
+    local pane = G.blind_select_opts and G.GAME.blind_on_deck and G.blind_select_opts[string.lower(G.GAME.blind_on_deck)]
+    local e = M.find_button(pane, "select_blind")
+    return e ~= nil and e.UIBox ~= nil
+  elseif method == "skip" then
     return s == state("BLIND_SELECT") and (headless or G.blind_select_opts ~= nil)
   elseif method == "play" or method == "discard" then
     return s == state("SELECTING_HAND") and G.hand ~= nil and (headless or G.buttons ~= nil)
