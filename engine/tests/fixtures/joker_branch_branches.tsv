@@ -1,0 +1,146 @@
+BRANCH	8 Ball	individual.play	3106
+BRANCH	<config:mult>	main.joker_main	3737
+BRANCH	<config:t_chips>	main.joker_main	3666
+BRANCH	<config:t_mult>	main.joker_main	3660
+BRANCH	<config:x_mult>	main.before	3552
+BRANCH	<config:x_mult>	main.joker_main	3653
+BRANCH	Abstract Joker	main.joker_main	3678
+BRANCH	Acrobat	main.joker_main	3688
+BRANCH	Ancient Joker	individual.play	3255
+BRANCH	Arrowhead	individual.play	3240
+BRANCH	Banner	main.joker_main	3707
+BRANCH	Baron	individual.hand	3287
+BRANCH	Baseball Card	other_joker	3397
+BRANCH	Blackboard	main.joker_main	3951
+BRANCH	Bloodstone	individual.play	3247
+BRANCH	Blue Joker	main.joker_main	3887
+BRANCH	Blueprint	joker_main	2304
+BRANCH	Bootstraps	main.joker_main	4046
+BRANCH	Brainstorm	joker_main	2321
+BRANCH	Bull	main.joker_main	3936
+BRANCH	Burglar	setting_blind	2522
+BRANCH	Burnt Joker	pre_discard	2749
+BRANCH	Business Card	individual.play	3175
+BRANCH	Caino	cards_destroyed	2623
+BRANCH	Caino	remove_playing_cards	2673
+BRANCH	Caino	main.joker_main	4052
+BRANCH	Campfire	selling_card	2396
+BRANCH	Campfire	end_of_round	2889
+BRANCH	Card Sharp	main.joker_main	4040
+BRANCH	Cartomancer	setting_blind	2545
+BRANCH	Castle	discard	2814
+BRANCH	Castle	main.joker_main	3880
+BRANCH	Cavendish	end_of_round	3019
+BRANCH	Cavendish	main.joker_main	4028
+BRANCH	Ceremonial Dagger	setting_blind	2561
+BRANCH	Ceremonial Dagger	main.joker_main	3737
+BRANCH	Certificate	first_hand_drawn	2463
+BRANCH	Chicot	setting_blind	2492
+BRANCH	Constellation	using_consumeable	2727
+BRANCH	DNA	first_hand_drawn	2483
+BRANCH	DNA	main.before	3501
+BRANCH	Diet Cola	selling_self	2361
+BRANCH	Driver's License	main.joker_main	3943
+BRANCH	Dusk	repetition	3360
+BRANCH	Egg	end_of_round	2985
+BRANCH	Erosion	main.joker_main	3894
+BRANCH	Even Steven	individual.play	3196
+BRANCH	Faceless Joker	discard	2858
+BRANCH	Fibonacci	individual.play	3185
+BRANCH	Flash Card	reroll_shop	2404
+BRANCH	Flash Card	main.joker_main	3998
+BRANCH	Flower Pot	main.joker_main	3807
+BRANCH	Fortune Teller	using_consumeable	2722
+BRANCH	Fortune Teller	main.joker_main	4016
+BRANCH	Gift Card	end_of_round	2993
+BRANCH	Glass Joker	cards_destroyed	2647
+BRANCH	Glass Joker	remove_playing_cards	2687
+BRANCH	Glass Joker	using_consumeable	2709
+BRANCH	Golden Ticket	individual.play	3150
+BRANCH	Green Joker	discard	2846
+BRANCH	Green Joker	main.before	3563
+BRANCH	Green Joker	main.joker_main	4010
+BRANCH	Gros Michel	end_of_round	3019
+BRANCH	Gros Michel	main.joker_main	4022
+BRANCH	Hack	repetition	3374
+BRANCH	Half Joker	main.joker_main	3672
+BRANCH	Hallucination	open_booster	2336
+BRANCH	Hanging Chad	repetition	3352
+BRANCH	Hiker	individual.play	3067
+BRANCH	Hit the Road	discard	2835
+BRANCH	Hit the Road	end_of_round	3011
+BRANCH	Hologram	playing_card_added	2457
+BRANCH	Ice Cream	main.after	3571
+BRANCH	Ice Cream	main.joker_main	3915
+BRANCH	Invisible Joker	selling_self	2371
+BRANCH	Invisible Joker	end_of_round	2934
+BRANCH	Joker	main.joker_main	3980
+BRANCH	Joker Stencil	main.joker_main	3966
+BRANCH	Loyalty Card	main.joker_main	3632
+BRANCH	Luchador	selling_self	2355
+BRANCH	Lucky Cat	individual.play	3076
+BRANCH	Madness	setting_blind	2503
+BRANCH	Mail-In Rebate	discard	2825
+BRANCH	Marble Joker	setting_blind	2580
+BRANCH	Matador	debuffed_hand	2736
+BRANCH	Matador	main.joker_main	3719
+BRANCH	Midas Mask	main.before	3443
+BRANCH	Mime	end_of_round	2879
+BRANCH	Mime	repetition	3387
+BRANCH	Misprint	main.joker_main	3700
+BRANCH	Mr. Bones	end_of_round	3047
+BRANCH	Mystic Summit	main.joker_main	3694
+BRANCH	Obelisk	main.before	3543
+BRANCH	Odd Todd	individual.play	3206
+BRANCH	Onyx Agate	individual.play	3233
+BRANCH	Perkeo	ending_shop	2413
+BRANCH	Photograph	individual.play	3093
+BRANCH	Popcorn	end_of_round	2945
+BRANCH	Popcorn	main.joker_main	4004
+BRANCH	Raised Fist	individual.hand	3320
+BRANCH	Ramen	discard	2757
+BRANCH	Red Card	skipping_booster	2442
+BRANCH	Red Card	main.joker_main	4034
+BRANCH	Reserved Parking	individual.hand	3302
+BRANCH	Ride the Bus	main.before	3525
+BRANCH	Ride the Bus	main.joker_main	3992
+BRANCH	Riff-raff	setting_blind	2529
+BRANCH	Rocket	end_of_round	2896
+BRANCH	Rough Gem	individual.play	3224
+BRANCH	Runner	main.before	3435
+BRANCH	Runner	main.joker_main	3908
+BRANCH	Scary Face	individual.play	3136
+BRANCH	Scholar	individual.play	3159
+BRANCH	Seance	main.joker_main	3787
+BRANCH	Seeing Double	main.joker_main	3840
+BRANCH	Seltzer	repetition	3367
+BRANCH	Seltzer	main.after	3601
+BRANCH	Shoot the Moon	individual.hand	3272
+BRANCH	Sixth Sense	destroying_card	2604
+BRANCH	Smiley Face	individual.play	3143
+BRANCH	Sock and Buskin	repetition	3344
+BRANCH	Space Joker	main.before	3420
+BRANCH	Spare Trousers	main.before	3412
+BRANCH	Spare Trousers	main.joker_main	3986
+BRANCH	Square Joker	main.before	3427
+BRANCH	Square Joker	main.joker_main	3901
+BRANCH	Steel Joker	main.joker_main	3929
+BRANCH	Stone Joker	main.joker_main	3922
+BRANCH	Stuntman	main.joker_main	3713
+BRANCH	Supernova	main.joker_main	3731
+BRANCH	Superposition	main.joker_main	3762
+BRANCH	Swashbuckler	main.joker_main	3974
+BRANCH	The Idol	individual.play	3127
+BRANCH	Throwback	skip_blind	2429
+BRANCH	To Do List	end_of_round	2975
+BRANCH	To Do List	main.before	3491
+BRANCH	Trading Card	first_hand_drawn	2487
+BRANCH	Trading Card	discard	2802
+BRANCH	Triboulet	individual.play	3262
+BRANCH	Turtle Bean	end_of_round	2903
+BRANCH	Vagabond	main.joker_main	3743
+BRANCH	Vampire	main.before	3465
+BRANCH	Walkie Talkie	individual.play	3167
+BRANCH	Wee Joker	individual.play	3083
+BRANCH	Wee Joker	main.joker_main	3873
+BRANCH	Yorick	discard	2788

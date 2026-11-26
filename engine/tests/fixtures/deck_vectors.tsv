@@ -1,0 +1,154 @@
+DS	b_red	1	TESTSEED	4	4	4	5	8	2	1
+DS	b_red	5	TESTSEED	4	3	4	5	8	2	1
+DS	b_blue	1	TESTSEED	5	3	4	5	8	2	1
+DS	b_blue	5	TESTSEED	5	2	4	5	8	2	1
+DS	b_yellow	1	TESTSEED	4	3	14	5	8	2	1
+DS	b_yellow	5	TESTSEED	4	2	14	5	8	2	1
+DS	b_black	1	TESTSEED	3	3	4	6	8	2	1
+DS	b_black	5	TESTSEED	3	2	4	6	8	2	1
+DS	b_painted	1	TESTSEED	4	3	4	4	10	2	1
+DS	b_painted	5	TESTSEED	4	2	4	4	10	2	1
+DS	b_green	1	TESTSEED	4	3	4	5	8	2	1
+DS	b_green	5	TESTSEED	4	2	4	5	8	2	1
+DS	b_plasma	1	TESTSEED	4	3	4	5	8	2	2
+DS	b_plasma	5	TESTSEED	4	2	4	5	8	2	2
+DS	b_red	1	BALATRO1	4	4	4	5	8	2	1
+DS	b_red	5	BALATRO1	4	3	4	5	8	2	1
+DS	b_blue	1	BALATRO1	5	3	4	5	8	2	1
+DS	b_blue	5	BALATRO1	5	2	4	5	8	2	1
+DS	b_yellow	1	BALATRO1	4	3	14	5	8	2	1
+DS	b_yellow	5	BALATRO1	4	2	14	5	8	2	1
+DS	b_black	1	BALATRO1	3	3	4	6	8	2	1
+DS	b_black	5	BALATRO1	3	2	4	6	8	2	1
+DS	b_painted	1	BALATRO1	4	3	4	4	10	2	1
+DS	b_painted	5	BALATRO1	4	2	4	4	10	2	1
+DS	b_green	1	BALATRO1	4	3	4	5	8	2	1
+DS	b_green	5	BALATRO1	4	2	4	5	8	2	1
+DS	b_plasma	1	BALATRO1	4	3	4	5	8	2	2
+DS	b_plasma	5	BALATRO1	4	2	4	5	8	2	2
+DT	b_red	1	TESTSEED	start	BLIND_SELECT	4	4	4	1	0	0
+DT	b_red	1	TESTSEED	select_blind	SELECTING_HAND	4	4	4	1	1	300
+DT	b_red	1	TESTSEED	play	ROUND_EVAL	4	3	4	1	1	0
+DT	b_red	1	TESTSEED	cash_out	SHOP	10	4	4	1	1	0
+DT	b_red	1	TESTSEED	set_dollars:20	SHOP	20	4	4	1	1	0
+DT	b_red	1	TESTSEED	end_shop	BLIND_SELECT	20	4	4	1	1	0
+DT	b_red	1	TESTSEED	select_blind	SELECTING_HAND	20	4	4	1	2	450
+DT	b_red	1	TESTSEED	play	ROUND_EVAL	20	3	4	1	2	0
+DT	b_red	1	TESTSEED	cash_out	SHOP	31	4	4	1	2	0
+DT	b_red	1	TESTSEED	set_dollars:20	SHOP	20	4	4	1	2	0
+DT	b_red	1	TESTSEED	end_shop	BLIND_SELECT	20	4	4	1	2	0
+DT	b_red	1	TESTSEED	select_blind	SELECTING_HAND	20	4	4	1	3	600
+DT	b_red	1	TESTSEED	play	ROUND_EVAL	20	3	4	2	3	0
+DT	b_red	1	TESTSEED	cash_out	SHOP	32	4	4	2	3	0
+DT	b_red	1	TESTSEED	set_dollars:20	SHOP	20	4	4	2	3	0
+DT	b_red	1	TESTSEED	end_shop	BLIND_SELECT	20	4	4	2	3	0
+DT	b_red	1	TESTSEED	select_blind	SELECTING_HAND	20	4	4	2	4	800
+DT	b_red	1	TESTSEED	play	ROUND_EVAL	20	3	4	2	4	0
+DT	b_red	1	TESTSEED	cash_out	SHOP	30	4	4	2	4	0
+DT	b_red	1	TESTSEED	set_dollars:20	SHOP	20	4	4	2	4	0
+DT	b_red	1	TESTSEED	end_shop	BLIND_SELECT	20	4	4	2	4	0
+DT	b_green	1	TESTSEED	start	BLIND_SELECT	4	4	3	1	0	0
+DT	b_green	1	TESTSEED	select_blind	SELECTING_HAND	4	4	3	1	1	300
+DT	b_green	1	TESTSEED	play	ROUND_EVAL	4	3	3	1	1	0
+DT	b_green	1	TESTSEED	cash_out	SHOP	16	4	3	1	1	0
+DT	b_green	1	TESTSEED	set_dollars:20	SHOP	20	4	3	1	1	0
+DT	b_green	1	TESTSEED	end_shop	BLIND_SELECT	20	4	3	1	1	0
+DT	b_green	1	TESTSEED	select_blind	SELECTING_HAND	20	4	3	1	2	450
+DT	b_green	1	TESTSEED	play	ROUND_EVAL	20	3	3	1	2	0
+DT	b_green	1	TESTSEED	cash_out	SHOP	33	4	3	1	2	0
+DT	b_green	1	TESTSEED	set_dollars:20	SHOP	20	4	3	1	2	0
+DT	b_green	1	TESTSEED	end_shop	BLIND_SELECT	20	4	3	1	2	0
+DT	b_green	1	TESTSEED	select_blind	SELECTING_HAND	20	4	3	1	3	600
+DT	b_green	1	TESTSEED	play	ROUND_EVAL	20	3	3	2	3	0
+DT	b_green	1	TESTSEED	cash_out	SHOP	34	4	3	2	3	0
+DT	b_green	1	TESTSEED	set_dollars:20	SHOP	20	4	3	2	3	0
+DT	b_green	1	TESTSEED	end_shop	BLIND_SELECT	20	4	3	2	3	0
+DT	b_green	1	TESTSEED	select_blind	SELECTING_HAND	20	4	3	2	4	800
+DT	b_green	1	TESTSEED	play	ROUND_EVAL	20	3	3	2	4	0
+DT	b_green	1	TESTSEED	cash_out	SHOP	32	4	3	2	4	0
+DT	b_green	1	TESTSEED	set_dollars:20	SHOP	20	4	3	2	4	0
+DT	b_green	1	TESTSEED	end_shop	BLIND_SELECT	20	4	3	2	4	0
+DT	b_plasma	1	TESTSEED	start	BLIND_SELECT	4	4	3	1	0	0
+DT	b_plasma	1	TESTSEED	select_blind	SELECTING_HAND	4	4	3	1	1	600
+DT	b_plasma	1	TESTSEED	play	ROUND_EVAL	4	3	3	1	1	0
+DT	b_plasma	1	TESTSEED	cash_out	SHOP	10	4	3	1	1	0
+DT	b_plasma	1	TESTSEED	set_dollars:20	SHOP	20	4	3	1	1	0
+DT	b_plasma	1	TESTSEED	end_shop	BLIND_SELECT	20	4	3	1	1	0
+DT	b_plasma	1	TESTSEED	select_blind	SELECTING_HAND	20	4	3	1	2	900
+DT	b_plasma	1	TESTSEED	play	ROUND_EVAL	20	3	3	1	2	0
+DT	b_plasma	1	TESTSEED	cash_out	SHOP	31	4	3	1	2	0
+DT	b_plasma	1	TESTSEED	set_dollars:20	SHOP	20	4	3	1	2	0
+DT	b_plasma	1	TESTSEED	end_shop	BLIND_SELECT	20	4	3	1	2	0
+DT	b_plasma	1	TESTSEED	select_blind	SELECTING_HAND	20	4	3	1	3	1200
+DT	b_plasma	1	TESTSEED	play	ROUND_EVAL	20	3	3	2	3	0
+DT	b_plasma	1	TESTSEED	cash_out	SHOP	32	4	3	2	3	0
+DT	b_plasma	1	TESTSEED	set_dollars:20	SHOP	20	4	3	2	3	0
+DT	b_plasma	1	TESTSEED	end_shop	BLIND_SELECT	20	4	3	2	3	0
+DT	b_plasma	1	TESTSEED	select_blind	SELECTING_HAND	20	4	3	2	4	1600
+DT	b_plasma	1	TESTSEED	play	ROUND_EVAL	20	3	3	2	4	0
+DT	b_plasma	1	TESTSEED	cash_out	SHOP	30	4	3	2	4	0
+DT	b_plasma	1	TESTSEED	set_dollars:20	SHOP	20	4	3	2	4	0
+DT	b_plasma	1	TESTSEED	end_shop	BLIND_SELECT	20	4	3	2	4	0
+DT	b_red	1	AAAAAAAA	start	BLIND_SELECT	4	4	4	1	0	0
+DT	b_red	1	AAAAAAAA	select_blind	SELECTING_HAND	4	4	4	1	1	300
+DT	b_red	1	AAAAAAAA	play	ROUND_EVAL	4	3	4	1	1	0
+DT	b_red	1	AAAAAAAA	cash_out	SHOP	10	4	4	1	1	0
+DT	b_red	1	AAAAAAAA	set_dollars:20	SHOP	20	4	4	1	1	0
+DT	b_red	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	4	1	1	0
+DT	b_red	1	AAAAAAAA	select_blind	SELECTING_HAND	20	4	4	1	2	450
+DT	b_red	1	AAAAAAAA	play	ROUND_EVAL	20	3	4	1	2	0
+DT	b_red	1	AAAAAAAA	cash_out	SHOP	31	4	4	1	2	0
+DT	b_red	1	AAAAAAAA	set_dollars:20	SHOP	20	4	4	1	2	0
+DT	b_red	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	4	1	2	0
+DT	b_red	1	AAAAAAAA	select_blind	SELECTING_HAND	20	4	4	1	3	600
+DT	b_red	1	AAAAAAAA	play	ROUND_EVAL	20	3	4	2	3	0
+DT	b_red	1	AAAAAAAA	cash_out	SHOP	32	4	4	2	3	0
+DT	b_red	1	AAAAAAAA	set_dollars:20	SHOP	20	4	4	2	3	0
+DT	b_red	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	4	2	3	0
+DT	b_red	1	AAAAAAAA	select_blind	SELECTING_HAND	20	4	4	2	4	800
+DT	b_red	1	AAAAAAAA	play	ROUND_EVAL	20	3	4	2	4	0
+DT	b_red	1	AAAAAAAA	cash_out	SHOP	30	4	4	2	4	0
+DT	b_red	1	AAAAAAAA	set_dollars:20	SHOP	20	4	4	2	4	0
+DT	b_red	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	4	2	4	0
+DT	b_green	1	AAAAAAAA	start	BLIND_SELECT	4	4	3	1	0	0
+DT	b_green	1	AAAAAAAA	select_blind	SELECTING_HAND	4	4	3	1	1	300
+DT	b_green	1	AAAAAAAA	play	ROUND_EVAL	4	3	3	1	1	0
+DT	b_green	1	AAAAAAAA	cash_out	SHOP	16	4	3	1	1	0
+DT	b_green	1	AAAAAAAA	set_dollars:20	SHOP	20	4	3	1	1	0
+DT	b_green	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	3	1	1	0
+DT	b_green	1	AAAAAAAA	select_blind	SELECTING_HAND	20	4	3	1	2	450
+DT	b_green	1	AAAAAAAA	play	ROUND_EVAL	20	3	3	1	2	0
+DT	b_green	1	AAAAAAAA	cash_out	SHOP	33	4	3	1	2	0
+DT	b_green	1	AAAAAAAA	set_dollars:20	SHOP	20	4	3	1	2	0
+DT	b_green	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	3	1	2	0
+DT	b_green	1	AAAAAAAA	select_blind	SELECTING_HAND	20	4	3	1	3	600
+DT	b_green	1	AAAAAAAA	play	ROUND_EVAL	20	3	3	2	3	0
+DT	b_green	1	AAAAAAAA	cash_out	SHOP	34	4	3	2	3	0
+DT	b_green	1	AAAAAAAA	set_dollars:20	SHOP	20	4	3	2	3	0
+DT	b_green	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	3	2	3	0
+DT	b_green	1	AAAAAAAA	select_blind	SELECTING_HAND	20	4	3	2	4	800
+DT	b_green	1	AAAAAAAA	play	ROUND_EVAL	20	3	3	2	4	0
+DT	b_green	1	AAAAAAAA	cash_out	SHOP	32	4	3	2	4	0
+DT	b_green	1	AAAAAAAA	set_dollars:20	SHOP	20	4	3	2	4	0
+DT	b_green	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	3	2	4	0
+DT	b_plasma	1	AAAAAAAA	start	BLIND_SELECT	4	4	3	1	0	0
+DT	b_plasma	1	AAAAAAAA	select_blind	SELECTING_HAND	4	4	3	1	1	600
+DT	b_plasma	1	AAAAAAAA	play	ROUND_EVAL	4	3	3	1	1	0
+DT	b_plasma	1	AAAAAAAA	cash_out	SHOP	10	4	3	1	1	0
+DT	b_plasma	1	AAAAAAAA	set_dollars:20	SHOP	20	4	3	1	1	0
+DT	b_plasma	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	3	1	1	0
+DT	b_plasma	1	AAAAAAAA	select_blind	SELECTING_HAND	20	4	3	1	2	900
+DT	b_plasma	1	AAAAAAAA	play	ROUND_EVAL	20	3	3	1	2	0
+DT	b_plasma	1	AAAAAAAA	cash_out	SHOP	31	4	3	1	2	0
+DT	b_plasma	1	AAAAAAAA	set_dollars:20	SHOP	20	4	3	1	2	0
+DT	b_plasma	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	3	1	2	0
+DT	b_plasma	1	AAAAAAAA	select_blind	SELECTING_HAND	20	4	3	1	3	1200
+DT	b_plasma	1	AAAAAAAA	play	ROUND_EVAL	20	3	3	2	3	0
+DT	b_plasma	1	AAAAAAAA	cash_out	SHOP	32	4	3	2	3	0
+DT	b_plasma	1	AAAAAAAA	set_dollars:20	SHOP	20	4	3	2	3	0
+DT	b_plasma	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	3	2	3	0
+DT	b_plasma	1	AAAAAAAA	select_blind	SELECTING_HAND	20	4	3	2	4	1600
+DT	b_plasma	1	AAAAAAAA	play	ROUND_EVAL	20	3	3	2	4	0
+DT	b_plasma	1	AAAAAAAA	cash_out	SHOP	30	4	3	2	4	0
+DT	b_plasma	1	AAAAAAAA	set_dollars:20	SHOP	20	4	3	2	4	0
+DT	b_plasma	1	AAAAAAAA	end_shop	BLIND_SELECT	20	4	3	2	4	0

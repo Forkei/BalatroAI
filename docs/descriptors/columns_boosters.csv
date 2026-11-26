@@ -1,0 +1,15 @@
+index,name,group
+0,pk_opened_in_probe,pk
+1,pk_kind_arcana,pk
+2,pk_kind_celestial,pk
+3,pk_kind_standard,pk
+4,pk_kind_buffoon,pk
+5,pk_kind_spectral,pk
+6,pk_cards,pk
+7,pk_choices,pk
+8,pk_pick_fraction,pk
+9,pk_jumbo,pk
+10,pk_mega,pk
+11,pk_deals_hand,pk
+12,pk_cost,pk
+13,pk_weight,pk

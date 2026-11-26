@@ -1,0 +1,52 @@
+[package]
+name = "balatro-env"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "balatro_env"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+balatro-engine = { path = "../engine" }
+balatro-expert = { path = "../expert" }
+pyo3 = { version = "0.25", features = ["abi3-py39"] }
+numpy = "0.25"
+rayon = "1.10"
+# Faster allocator for the many small per-step allocations of the engine
+# (feature `mimalloc`, on by default; `--no-default-features` to disable).
+mimalloc = { version = "0.1", optional = true, default-features = false }
+
+[features]
+default = ["mimalloc"]
+mimalloc = ["dep:mimalloc"]
+# maturin builds with this on (see pyproject.toml); `cargo test` builds
+# without it so the test binaries can link against the local Python.
+extension-module = ["pyo3/extension-module"]
+# DIAGNOSTIC ONLY (see engine/Cargo.toml): slot-order picks instead of sort_id.
+legacy_slot_order = ["balatro-engine/legacy_slot_order"]
+# DIAGNOSTIC ONLY: golden_digest prints which picks fired with slot != creation order.
+pick_trace = ["balatro-engine/pick_trace"]
+# DIAGNOSTIC ONLY (see engine/Cargo.toml).
+legacy_playing_card_ids = ["balatro-engine/legacy_playing_card_ids"]
+legacy_tag_noops = ["balatro-engine/legacy_tag_noops"]
+legacy_sweep_fixes = ["balatro-engine/legacy_sweep_fixes"]
+legacy_review_fixes = ["balatro-engine/legacy_review_fixes"]
+legacy_review_plant_pareidolia = ["balatro-engine/legacy_review_plant_pareidolia"]
+legacy_review_debuff_refresh = ["balatro-engine/legacy_review_debuff_refresh"]
+legacy_review_bean = ["balatro-engine/legacy_review_bean"]
+legacy_review_played_mark = ["balatro-engine/legacy_review_played_mark"]
+legacy_hand_size_fix = ["balatro-engine/legacy_hand_size_fix"]
+legacy_cash_out_hands = ["balatro-engine/legacy_cash_out_hands"]
+legacy_astronomer_shop = ["balatro-engine/legacy_astronomer_shop"]
+legacy_empty_deal = ["balatro-engine/legacy_empty_deal"]
+legacy_crimson_dollars = ["balatro-engine/legacy_crimson_dollars"]
+legacy_acorn_order = ["balatro-engine/legacy_acorn_order"]
+legacy_matador_debuff = ["balatro-engine/legacy_matador_debuff"]
+legacy_gameover_ticks = ["balatro-engine/legacy_gameover_ticks"]
+
+[profile.release]
+# Fat LTO + one codegen unit lets the engine inline into the env layer.
+# panic stays "unwind": PyO3 turns Rust panics into Python exceptions.
+lto = "fat"
+codegen-units = 1

@@ -1,0 +1,4 @@
+# Known-gaps manifest — jokers with NO Rust implementation.
+# Regenerate: cargo run --example dump_gaps > tests/fixtures/known_gaps_manifest.txt
+# The known_gaps test fails when reality and this list diverge,
+# so every newly implemented joker requires a conscious update.

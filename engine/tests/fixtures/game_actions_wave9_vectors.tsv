@@ -1,0 +1,90 @@
+W9	TESTSEED	start	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	~	~
+W9	TESTSEED	craft_joker:j_todo_list	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	j_todo_list[0,1,2,Four of a Kind,0]	~
+W9	TESTSEED	select_blind	SELECTING_HAND	4	4	4	1	1	5	2	Small Blind	false	44	j_todo_list[0,1,2,Four of a Kind,0]	~
+W9	TESTSEED	play:1.2.3.4.5	ROUND_EVAL	4	3	4	1	1	5	2	-	false	52	j_todo_list[0,1,2,Straight Flush,0]	~
+W9	TESTSEED	cash_out	SHOP	10	4	4	1	1	5	2	-	false	52	j_todo_list[0,1,2,Straight Flush,0]	~
+W9	TESTSEED	set_dollars:40	SHOP	40	4	4	1	1	5	2	-	false	52	j_todo_list[0,1,2,Straight Flush,0]	~
+W9	TESTSEED	end_shop	BLIND_SELECT	40	4	4	1	1	5	2	-	false	52	j_todo_list[0,1,2,Straight Flush,0]	~
+W9	TESTSEED	select_blind	SELECTING_HAND	40	4	4	1	2	5	2	Big Blind	false	44	j_todo_list[0,1,2,Straight Flush,0]	~
+W9	TESTSEED	play:1.2.3.4.5	ROUND_EVAL	40	3	4	1	2	5	2	-	false	52	j_todo_list[0,1,2,Full House,0]	~
+W9	TESTSEED	cash_out	SHOP	52	4	4	1	2	5	2	-	false	52	j_todo_list[0,1,2,Full House,0]	~
+W9	TESTSEED	set_dollars:40	SHOP	40	4	4	1	2	5	2	-	false	52	j_todo_list[0,1,2,Full House,0]	~
+W9	TESTSEED	end_shop	BLIND_SELECT	40	4	4	1	2	5	2	-	false	52	j_todo_list[0,1,2,Full House,0]	~
+W9	TESTSEED	select_blind	SELECTING_HAND	40	4	4	1	3	5	2	The Head	false	44	j_todo_list[0,1,2,Full House,0]	~
+W9	TESTSEED	play:1.2.3.4.5	ROUND_EVAL	40	3	4	2	3	5	2	-	false	52	j_todo_list[0,1,2,High Card,0]	~
+W9	TESTSEED	cash_out	SHOP	53	4	4	2	3	5	2	-	false	52	j_todo_list[0,1,2,High Card,0]	~
+W9	TESTSEED	set_dollars:40	SHOP	40	4	4	2	3	5	2	-	false	52	j_todo_list[0,1,2,High Card,0]	~
+W9	TESTSEED	end_shop	BLIND_SELECT	40	4	4	2	3	5	2	-	false	52	j_todo_list[0,1,2,High Card,0]	~
+W9	TESTSEED	select_blind	SELECTING_HAND	40	4	4	2	4	5	2	Small Blind	false	44	j_todo_list[0,1,2,High Card,0]	~
+W9	TESTSEED	play:1.2.3.4.5	ROUND_EVAL	40	3	4	2	4	5	2	-	false	52	j_todo_list[0,1,2,Straight Flush,0]	~
+W9	TESTSEED	cash_out	SHOP	51	4	4	2	4	5	2	-	false	52	j_todo_list[0,1,2,Straight Flush,0]	~
+W9	TESTSEED	set_dollars:40	SHOP	40	4	4	2	4	5	2	-	false	52	j_todo_list[0,1,2,Straight Flush,0]	~
+W9	TESTSEED	end_shop	BLIND_SELECT	40	4	4	2	4	5	2	-	false	52	j_todo_list[0,1,2,Straight Flush,0]	~
+W9	AAAAAAAA	start	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	~	~
+W9	AAAAAAAA	craft_joker:j_invisible	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	j_invisible[0,1,4,-,0]	~
+W9	AAAAAAAA	craft_joker:j_joker	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	j_invisible[0,1,4,-,0];j_joker[4,1,1,-,0]	~
+W9	AAAAAAAA	select_blind	SELECTING_HAND	4	4	4	1	1	5	2	Small Blind	false	44	j_invisible[0,1,4,-,0];j_joker[4,1,1,-,0]	~
+W9	AAAAAAAA	play:1.2.3.4.5	ROUND_EVAL	4	3	4	1	1	5	2	-	false	52	j_invisible[0,1,4,-,1];j_joker[4,1,1,-,0]	~
+W9	AAAAAAAA	cash_out	SHOP	10	4	4	1	1	5	2	-	false	52	j_invisible[0,1,4,-,1];j_joker[4,1,1,-,0]	~
+W9	AAAAAAAA	set_dollars:40	SHOP	40	4	4	1	1	5	2	-	false	52	j_invisible[0,1,4,-,1];j_joker[4,1,1,-,0]	~
+W9	AAAAAAAA	end_shop	BLIND_SELECT	40	4	4	1	1	5	2	-	false	52	j_invisible[0,1,4,-,1];j_joker[4,1,1,-,0]	~
+W9	AAAAAAAA	select_blind	SELECTING_HAND	40	4	4	1	2	5	2	Big Blind	false	44	j_invisible[0,1,4,-,1];j_joker[4,1,1,-,0]	~
+W9	AAAAAAAA	play:1.2.3.4.5	ROUND_EVAL	40	3	4	1	2	5	2	-	false	52	j_invisible[0,1,4,-,2];j_joker[4,1,1,-,0]	~
+W9	AAAAAAAA	cash_out	SHOP	52	4	4	1	2	5	2	-	false	52	j_invisible[0,1,4,-,2];j_joker[4,1,1,-,0]	~
+W9	AAAAAAAA	set_dollars:40	SHOP	40	4	4	1	2	5	2	-	false	52	j_invisible[0,1,4,-,2];j_joker[4,1,1,-,0]	~
+W9	AAAAAAAA	sell_joker:0	SHOP	44	4	4	1	2	5	2	-	false	52	j_joker[4,1,1,-,0];j_joker[4,1,1,-,0]	~
+W9	7NPU2LVS	start	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	~	~
+W9	7NPU2LVS	select_blind	SELECTING_HAND	4	4	4	1	1	5	2	Small Blind	false	44	~	~
+W9	7NPU2LVS	play:1.2.3.4.5	ROUND_EVAL	4	3	4	1	1	5	2	-	false	52	~	~
+W9	7NPU2LVS	cash_out	SHOP	10	4	4	1	1	5	2	-	false	52	~	~
+W9	7NPU2LVS	set_dollars:40	SHOP	40	4	4	1	1	5	2	-	false	52	~	~
+W9	7NPU2LVS	craft_joker:j_perkeo	SHOP	40	4	4	1	1	5	2	-	false	52	j_perkeo[0,1,10,-,0]	~
+W9	7NPU2LVS	craft_consumable:c_fool	SHOP	40	4	4	1	1	5	2	-	false	52	j_perkeo[0,1,10,-,0]	c_fool:1:0
+W9	7NPU2LVS	end_shop	BLIND_SELECT	40	4	4	1	1	5	3	-	false	52	j_perkeo[0,1,10,-,0]	c_fool:1:0;c_fool:4:1
+W9	7NPU2LVS	select_blind	SELECTING_HAND	40	4	4	1	2	5	3	Big Blind	false	44	j_perkeo[0,1,10,-,0]	c_fool:1:0;c_fool:4:1
+W9	7NPU2LVS	play:1.2.3.4.5	ROUND_EVAL	40	3	4	1	2	5	3	-	false	52	j_perkeo[0,1,10,-,0]	c_fool:1:0;c_fool:4:1
+W9	7NPU2LVS	cash_out	SHOP	52	4	4	1	2	5	3	-	false	52	j_perkeo[0,1,10,-,0]	c_fool:1:0;c_fool:4:1
+W9	BALATRO1	start	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	~	~
+W9	BALATRO1	craft_joker:j_ceremonial	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	j_ceremonial[0,1,3,-,0]	~
+W9	BALATRO1	craft_joker:j_joker	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	j_ceremonial[0,1,3,-,0];j_joker[4,1,1,-,0]	~
+W9	BALATRO1	craft_joker:j_ride_the_bus	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	j_ceremonial[0,1,3,-,0];j_joker[4,1,1,-,0];j_ride_the_bus[0,1,3,-,0]	~
+W9	BALATRO1	select_blind	SELECTING_HAND	4	4	4	1	1	5	2	Small Blind	false	44	j_ceremonial[2,1,3,-,0];j_ride_the_bus[0,1,3,-,0]	~
+W9	BALATRO1	play:1.2.3.4.5	ROUND_EVAL	4	3	4	1	1	5	2	-	false	52	j_ceremonial[2,1,3,-,0];j_ride_the_bus[1,1,3,-,0]	~
+W9	BALATRO1	cash_out	SHOP	10	4	4	1	1	5	2	-	false	52	j_ceremonial[2,1,3,-,0];j_ride_the_bus[1,1,3,-,0]	~
+W9	BALATRO1	set_dollars:40	SHOP	40	4	4	1	1	5	2	-	false	52	j_ceremonial[2,1,3,-,0];j_ride_the_bus[1,1,3,-,0]	~
+W9	BALATRO1	end_shop	BLIND_SELECT	40	4	4	1	1	5	2	-	false	52	j_ceremonial[2,1,3,-,0];j_ride_the_bus[1,1,3,-,0]	~
+W9	BALATRO1	select_blind	SELECTING_HAND	40	4	4	1	2	5	2	Big Blind	false	44	j_ceremonial[8,1,3,-,0]	~
+W9	BALATRO1	play:1.2.3.4.5	ROUND_EVAL	40	3	4	1	2	5	2	-	false	52	j_ceremonial[8,1,3,-,0]	~
+W9	BALATRO1	cash_out	SHOP	52	4	4	1	2	5	2	-	false	52	j_ceremonial[8,1,3,-,0]	~
+W9	ABCDEFGH	start	BLIND_SELECT	4	4	4	1	0	5	2	-	false	52	~	~
+W9	ABCDEFGH	select_blind	SELECTING_HAND	4	4	4	1	1	5	2	Small Blind	false	44	~	~
+W9	ABCDEFGH	play:1.2.3.4.5	ROUND_EVAL	4	3	4	1	1	5	2	-	false	52	~	~
+W9	ABCDEFGH	cash_out	SHOP	10	4	4	1	1	5	2	-	false	52	~	~
+W9	ABCDEFGH	set_dollars:40	SHOP	40	4	4	1	1	5	2	-	false	52	~	~
+W9	ABCDEFGH	end_shop	BLIND_SELECT	40	4	4	1	1	5	2	-	false	52	~	~
+W9	ABCDEFGH	select_blind	SELECTING_HAND	40	4	4	1	2	5	2	Big Blind	false	44	~	~
+W9	ABCDEFGH	play:1.2.3.4.5	ROUND_EVAL	40	3	4	1	2	5	2	-	false	52	~	~
+W9	ABCDEFGH	cash_out	SHOP	52	4	4	1	2	5	2	-	false	52	~	~
+W9	ABCDEFGH	set_dollars:40	SHOP	40	4	4	1	2	5	2	-	false	52	~	~
+W9	ABCDEFGH	craft_joker:j_chicot	SHOP	40	4	4	1	2	5	2	-	false	52	j_chicot[0,1,10,-,0]	~
+W9	ABCDEFGH	end_shop	BLIND_SELECT	40	4	4	1	2	5	2	-	false	52	j_chicot[0,1,10,-,0]	~
+W9	ABCDEFGH	select_blind	SELECTING_HAND	40	4	4	1	3	5	2	The Goad	true	44	j_chicot[0,1,10,-,0]	~
+W9	ABCDEFGH	play:1.2.3.4.5	ROUND_EVAL	40	3	4	2	3	5	2	-	false	52	j_chicot[0,1,10,-,0]	~
+W9	ABCDEFGH	cash_out	SHOP	53	4	4	2	3	5	2	-	false	52	j_chicot[0,1,10,-,0]	~
+W9	ABCDEFGH	set_dollars:40	SHOP	40	4	4	2	3	5	2	-	false	52	j_chicot[0,1,10,-,0]	~
+W9	ABCDEFGH	sell_joker:0	SHOP	50	4	4	2	3	5	2	-	false	52	~	~
+W9	ABCDEFGH	end_shop	BLIND_SELECT	50	4	4	2	3	5	2	-	false	52	~	~
+W9	ABCDEFGH	select_blind	SELECTING_HAND	50	4	4	2	4	5	2	Small Blind	false	44	~	~
+W9	ABCDEFGH	play:1.2.3.4.5	ROUND_EVAL	50	3	4	2	4	5	2	-	false	52	~	~
+W9	ABCDEFGH	cash_out	SHOP	61	4	4	2	4	5	2	-	false	52	~	~
+W9	ABCDEFGH	set_dollars:40	SHOP	40	4	4	2	4	5	2	-	false	52	~	~
+W9	ABCDEFGH	end_shop	BLIND_SELECT	40	4	4	2	4	5	2	-	false	52	~	~
+W9	ABCDEFGH	select_blind	SELECTING_HAND	40	4	4	2	5	5	2	Big Blind	false	44	~	~
+W9	ABCDEFGH	play:1.2.3.4.5	ROUND_EVAL	40	3	4	2	5	5	2	-	false	52	~	~
+W9	ABCDEFGH	cash_out	SHOP	52	4	4	2	5	5	2	-	false	52	~	~
+W9	ABCDEFGH	set_dollars:40	SHOP	40	4	4	2	5	5	2	-	false	52	~	~
+W9	ABCDEFGH	craft_joker:j_luchador	SHOP	40	4	4	2	5	5	2	-	false	52	j_luchador[0,1,2,-,0]	~
+W9	ABCDEFGH	end_shop	BLIND_SELECT	40	4	4	2	5	5	2	-	false	52	j_luchador[0,1,2,-,0]	~
+W9	ABCDEFGH	select_blind	SELECTING_HAND	40	4	4	2	6	5	2	The Arm	false	44	j_luchador[0,1,2,-,0]	~
+W9	ABCDEFGH	play_live:1	SELECTING_HAND	40	3	4	2	6	5	2	The Arm	false	43	j_luchador[0,1,2,-,0]	~
+W9	ABCDEFGH	sell_joker:0	SELECTING_HAND	42	3	4	2	6	5	2	The Arm	true	43	~	~

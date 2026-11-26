@@ -1,0 +1,1224 @@
+BR	TESTSEED	1	1	300
+BR	TESTSEED	1	2	800
+BR	TESTSEED	1	3	2000
+BR	TESTSEED	1	4	5000
+BR	TESTSEED	1	5	11000
+BR	TESTSEED	1	6	20000
+BR	TESTSEED	1	7	35000
+BR	TESTSEED	1	8	50000
+BR	TESTSEED	1	9	110000
+BR	TESTSEED	1	10	560000
+BR	TESTSEED	1	11	7200000
+BR	TESTSEED	1	12	300000000
+ST	TESTSEED	1	4	3	300
+BR	TESTSEED	2	1	300
+BR	TESTSEED	2	2	800
+BR	TESTSEED	2	3	2000
+BR	TESTSEED	2	4	5000
+BR	TESTSEED	2	5	11000
+BR	TESTSEED	2	6	20000
+BR	TESTSEED	2	7	35000
+BR	TESTSEED	2	8	50000
+BR	TESTSEED	2	9	110000
+BR	TESTSEED	2	10	560000
+BR	TESTSEED	2	11	7200000
+BR	TESTSEED	2	12	300000000
+ST	TESTSEED	2	4	0	300
+BR	TESTSEED	3	1	300
+BR	TESTSEED	3	2	900
+BR	TESTSEED	3	3	2600
+BR	TESTSEED	3	4	8000
+BR	TESTSEED	3	5	20000
+BR	TESTSEED	3	6	36000
+BR	TESTSEED	3	7	60000
+BR	TESTSEED	3	8	100000
+BR	TESTSEED	3	9	230000
+BR	TESTSEED	3	10	1100000
+BR	TESTSEED	3	11	14000000
+BR	TESTSEED	3	12	600000000
+ST	TESTSEED	3	4	0	300
+BR	TESTSEED	4	1	300
+BR	TESTSEED	4	2	900
+BR	TESTSEED	4	3	2600
+BR	TESTSEED	4	4	8000
+BR	TESTSEED	4	5	20000
+BR	TESTSEED	4	6	36000
+BR	TESTSEED	4	7	60000
+BR	TESTSEED	4	8	100000
+BR	TESTSEED	4	9	230000
+BR	TESTSEED	4	10	1100000
+BR	TESTSEED	4	11	14000000
+BR	TESTSEED	4	12	600000000
+ST	TESTSEED	4	4	0	300
+BR	TESTSEED	5	1	300
+BR	TESTSEED	5	2	900
+BR	TESTSEED	5	3	2600
+BR	TESTSEED	5	4	8000
+BR	TESTSEED	5	5	20000
+BR	TESTSEED	5	6	36000
+BR	TESTSEED	5	7	60000
+BR	TESTSEED	5	8	100000
+BR	TESTSEED	5	9	230000
+BR	TESTSEED	5	10	1100000
+BR	TESTSEED	5	11	14000000
+BR	TESTSEED	5	12	600000000
+ST	TESTSEED	5	3	0	300
+BR	TESTSEED	6	1	300
+BR	TESTSEED	6	2	1000
+BR	TESTSEED	6	3	3200
+BR	TESTSEED	6	4	9000
+BR	TESTSEED	6	5	25000
+BR	TESTSEED	6	6	60000
+BR	TESTSEED	6	7	110000
+BR	TESTSEED	6	8	200000
+BR	TESTSEED	6	9	460000
+BR	TESTSEED	6	10	2200000
+BR	TESTSEED	6	11	29000000
+BR	TESTSEED	6	12	1200000000
+ST	TESTSEED	6	3	0	300
+BR	TESTSEED	7	1	300
+BR	TESTSEED	7	2	1000
+BR	TESTSEED	7	3	3200
+BR	TESTSEED	7	4	9000
+BR	TESTSEED	7	5	25000
+BR	TESTSEED	7	6	60000
+BR	TESTSEED	7	7	110000
+BR	TESTSEED	7	8	200000
+BR	TESTSEED	7	9	460000
+BR	TESTSEED	7	10	2200000
+BR	TESTSEED	7	11	29000000
+BR	TESTSEED	7	12	1200000000
+ST	TESTSEED	7	3	0	300
+BR	TESTSEED	8	1	300
+BR	TESTSEED	8	2	1000
+BR	TESTSEED	8	3	3200
+BR	TESTSEED	8	4	9000
+BR	TESTSEED	8	5	25000
+BR	TESTSEED	8	6	60000
+BR	TESTSEED	8	7	110000
+BR	TESTSEED	8	8	200000
+BR	TESTSEED	8	9	460000
+BR	TESTSEED	8	10	2200000
+BR	TESTSEED	8	11	29000000
+BR	TESTSEED	8	12	1200000000
+ST	TESTSEED	8	3	0	300
+BR	BALATRO1	1	1	300
+BR	BALATRO1	1	2	800
+BR	BALATRO1	1	3	2000
+BR	BALATRO1	1	4	5000
+BR	BALATRO1	1	5	11000
+BR	BALATRO1	1	6	20000
+BR	BALATRO1	1	7	35000
+BR	BALATRO1	1	8	50000
+BR	BALATRO1	1	9	110000
+BR	BALATRO1	1	10	560000
+BR	BALATRO1	1	11	7200000
+BR	BALATRO1	1	12	300000000
+ST	BALATRO1	1	4	3	300
+BR	BALATRO1	2	1	300
+BR	BALATRO1	2	2	800
+BR	BALATRO1	2	3	2000
+BR	BALATRO1	2	4	5000
+BR	BALATRO1	2	5	11000
+BR	BALATRO1	2	6	20000
+BR	BALATRO1	2	7	35000
+BR	BALATRO1	2	8	50000
+BR	BALATRO1	2	9	110000
+BR	BALATRO1	2	10	560000
+BR	BALATRO1	2	11	7200000
+BR	BALATRO1	2	12	300000000
+ST	BALATRO1	2	4	0	300
+BR	BALATRO1	3	1	300
+BR	BALATRO1	3	2	900
+BR	BALATRO1	3	3	2600
+BR	BALATRO1	3	4	8000
+BR	BALATRO1	3	5	20000
+BR	BALATRO1	3	6	36000
+BR	BALATRO1	3	7	60000
+BR	BALATRO1	3	8	100000
+BR	BALATRO1	3	9	230000
+BR	BALATRO1	3	10	1100000
+BR	BALATRO1	3	11	14000000
+BR	BALATRO1	3	12	600000000
+ST	BALATRO1	3	4	0	300
+BR	BALATRO1	4	1	300
+BR	BALATRO1	4	2	900
+BR	BALATRO1	4	3	2600
+BR	BALATRO1	4	4	8000
+BR	BALATRO1	4	5	20000
+BR	BALATRO1	4	6	36000
+BR	BALATRO1	4	7	60000
+BR	BALATRO1	4	8	100000
+BR	BALATRO1	4	9	230000
+BR	BALATRO1	4	10	1100000
+BR	BALATRO1	4	11	14000000
+BR	BALATRO1	4	12	600000000
+ST	BALATRO1	4	4	0	300
+BR	BALATRO1	5	1	300
+BR	BALATRO1	5	2	900
+BR	BALATRO1	5	3	2600
+BR	BALATRO1	5	4	8000
+BR	BALATRO1	5	5	20000
+BR	BALATRO1	5	6	36000
+BR	BALATRO1	5	7	60000
+BR	BALATRO1	5	8	100000
+BR	BALATRO1	5	9	230000
+BR	BALATRO1	5	10	1100000
+BR	BALATRO1	5	11	14000000
+BR	BALATRO1	5	12	600000000
+ST	BALATRO1	5	3	0	300
+BR	BALATRO1	6	1	300
+BR	BALATRO1	6	2	1000
+BR	BALATRO1	6	3	3200
+BR	BALATRO1	6	4	9000
+BR	BALATRO1	6	5	25000
+BR	BALATRO1	6	6	60000
+BR	BALATRO1	6	7	110000
+BR	BALATRO1	6	8	200000
+BR	BALATRO1	6	9	460000
+BR	BALATRO1	6	10	2200000
+BR	BALATRO1	6	11	29000000
+BR	BALATRO1	6	12	1200000000
+ST	BALATRO1	6	3	0	300
+BR	BALATRO1	7	1	300
+BR	BALATRO1	7	2	1000
+BR	BALATRO1	7	3	3200
+BR	BALATRO1	7	4	9000
+BR	BALATRO1	7	5	25000
+BR	BALATRO1	7	6	60000
+BR	BALATRO1	7	7	110000
+BR	BALATRO1	7	8	200000
+BR	BALATRO1	7	9	460000
+BR	BALATRO1	7	10	2200000
+BR	BALATRO1	7	11	29000000
+BR	BALATRO1	7	12	1200000000
+ST	BALATRO1	7	3	0	300
+BR	BALATRO1	8	1	300
+BR	BALATRO1	8	2	1000
+BR	BALATRO1	8	3	3200
+BR	BALATRO1	8	4	9000
+BR	BALATRO1	8	5	25000
+BR	BALATRO1	8	6	60000
+BR	BALATRO1	8	7	110000
+BR	BALATRO1	8	8	200000
+BR	BALATRO1	8	9	460000
+BR	BALATRO1	8	10	2200000
+BR	BALATRO1	8	11	29000000
+BR	BALATRO1	8	12	1200000000
+ST	BALATRO1	8	3	0	300
+T	TESTSEED	1	start	BLIND_SELECT	4	4	4	1	0	0	0	-	-
+T	TESTSEED	1	select_blind	SELECTING_HAND	4	4	4	1	1	300	3	-	-
+T	TESTSEED	1	play	ROUND_EVAL	4	3	4	1	1	0	0	-	-
+T	TESTSEED	1	cash_out	SHOP	10	4	4	1	1	0	0	j_raised_fist:-:5:0:0:0;j_pareidolia:-:5:0:0:0	-
+T	TESTSEED	1	set_dollars:100	SHOP	100	4	4	1	1	0	0	j_raised_fist:-:5:0:0:0;j_pareidolia:-:5:0:0:0	-
+T	TESTSEED	1	end_shop	BLIND_SELECT	100	4	4	1	1	0	0	-	-
+T	TESTSEED	1	select_blind	SELECTING_HAND	100	4	4	1	2	450	4	-	-
+T	TESTSEED	1	play	ROUND_EVAL	100	3	4	1	2	0	0	-	-
+T	TESTSEED	1	cash_out	SHOP	112	4	4	1	2	0	0	j_splash:-:3:0:0:0;j_fibonacci:holo:11:0:0:0	-
+T	TESTSEED	1	set_dollars:100	SHOP	100	4	4	1	2	0	0	j_splash:-:3:0:0:0;j_fibonacci:holo:11:0:0:0	-
+T	TESTSEED	1	buy_joker:1	SHOP	89	4	4	1	2	0	0	j_splash:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	1	end_shop	BLIND_SELECT	89	4	4	1	2	0	0	-	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	1	select_blind	SELECTING_HAND	89	4	4	1	3	600	5	-	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	1	play	ROUND_EVAL	89	3	4	2	3	0	0	-	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	1	cash_out	SHOP	102	4	4	2	3	0	0	j_red_card:-:5:0:0:0;j_rocket:holo:9:0:0:0	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	1	set_dollars:100	SHOP	100	4	4	2	3	0	0	j_red_card:-:5:0:0:0;j_rocket:holo:9:0:0:0	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	1	buy_joker:1	SHOP	91	4	4	2	3	0	0	j_red_card:-:5:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	end_shop	BLIND_SELECT	91	4	4	2	3	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	select_blind	SELECTING_HAND	91	4	4	2	4	800	3	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	play	ROUND_EVAL	91	3	4	2	4	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	cash_out	SHOP	103	4	4	2	4	0	0	j_baseball:-:8:0:0:0;c_wheel_of_fortune:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	set_dollars:100	SHOP	100	4	4	2	4	0	0	j_baseball:-:8:0:0:0;c_wheel_of_fortune:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	end_shop	BLIND_SELECT	100	4	4	2	4	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	select_blind	SELECTING_HAND	100	4	4	2	5	1200	4	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	play	ROUND_EVAL	100	3	4	2	5	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	cash_out	SHOP	113	4	4	2	5	0	0	j_faceless:-:4:0:0:0;j_smiley:-:4:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	set_dollars:100	SHOP	100	4	4	2	5	0	0	j_faceless:-:4:0:0:0;j_smiley:-:4:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0
+T	TESTSEED	1	buy_joker:0	SHOP	96	4	4	2	5	0	0	j_smiley:-:4:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	end_shop	BLIND_SELECT	96	4	4	2	5	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	select_blind	SELECTING_HAND	96	4	4	2	6	3200	5	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	play	ROUND_EVAL	96	3	4	3	6	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	cash_out	SHOP	112	4	4	3	6	0	0	j_todo_list:-:4:0:0:0;c_saturn:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	set_dollars:100	SHOP	100	4	4	3	6	0	0	j_todo_list:-:4:0:0:0;c_saturn:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	end_shop	BLIND_SELECT	100	4	4	3	6	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	select_blind	SELECTING_HAND	100	4	4	3	7	2000	3	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	play	ROUND_EVAL	100	3	4	3	7	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	cash_out	SHOP	114	4	4	3	7	0	0	j_ceremonial:-:6:0:0:0;j_to_the_moon:-:5:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	set_dollars:100	SHOP	100	4	4	3	7	0	0	j_ceremonial:-:6:0:0:0;j_to_the_moon:-:5:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	1	buy_joker:1	SHOP	95	4	4	3	7	0	0	j_ceremonial:-:6:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	end_shop	BLIND_SELECT	95	4	4	3	7	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	select_blind	SELECTING_HAND	95	4	4	3	8	3000	4	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	play	ROUND_EVAL	95	3	4	3	8	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	cash_out	SHOP	115	4	4	3	8	0	0	j_square:-:4:0:0:0;c_earth:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	set_dollars:100	SHOP	100	4	4	3	8	0	0	j_square:-:4:0:0:0;c_earth:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	end_shop	BLIND_SELECT	100	4	4	3	8	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	select_blind	SELECTING_HAND	100	4	4	3	9	4000	5	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	play	ROUND_EVAL	100	3	4	4	9	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	cash_out	SHOP	123	4	4	4	9	0	0	c_magician:-:3:0:0:0;c_jupiter:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	set_dollars:100	SHOP	100	4	4	4	9	0	0	c_magician:-:3:0:0:0;c_jupiter:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	1	end_shop	BLIND_SELECT	100	4	4	4	9	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:0:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:0:0:0:0:0
+T	TESTSEED	4	start	BLIND_SELECT	4	4	4	1	0	0	0	-	-
+T	TESTSEED	4	select_blind	SELECTING_HAND	4	4	4	1	1	300	0	-	-
+T	TESTSEED	4	play	ROUND_EVAL	4	3	4	1	1	0	0	-	-
+T	TESTSEED	4	cash_out	SHOP	7	4	4	1	1	0	0	j_raised_fist:-:5:0:0:0;j_pareidolia:-:5:1:0:0	-
+T	TESTSEED	4	set_dollars:100	SHOP	100	4	4	1	1	0	0	j_raised_fist:-:5:0:0:0;j_pareidolia:-:5:1:0:0	-
+T	TESTSEED	4	end_shop	BLIND_SELECT	100	4	4	1	1	0	0	-	-
+T	TESTSEED	4	select_blind	SELECTING_HAND	100	4	4	1	2	450	4	-	-
+T	TESTSEED	4	play	ROUND_EVAL	100	3	4	1	2	0	0	-	-
+T	TESTSEED	4	cash_out	SHOP	112	4	4	1	2	0	0	j_splash:-:3:0:0:0;j_fibonacci:holo:11:0:0:0	-
+T	TESTSEED	4	set_dollars:100	SHOP	100	4	4	1	2	0	0	j_splash:-:3:0:0:0;j_fibonacci:holo:11:0:0:0	-
+T	TESTSEED	4	buy_joker:1	SHOP	89	4	4	1	2	0	0	j_splash:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	4	end_shop	BLIND_SELECT	89	4	4	1	2	0	0	-	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	4	select_blind	SELECTING_HAND	89	4	4	1	3	600	5	-	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	4	play	ROUND_EVAL	89	3	4	2	3	0	0	-	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	4	cash_out	SHOP	102	4	4	2	3	0	0	j_red_card:-:5:0:0:0;j_rocket:holo:9:1:0:0	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	4	set_dollars:100	SHOP	100	4	4	2	3	0	0	j_red_card:-:5:0:0:0;j_rocket:holo:9:1:0:0	j_fibonacci:holo:5:0:0:0:0:0
+T	TESTSEED	4	buy_joker:1	SHOP	91	4	4	2	3	0	0	j_red_card:-:5:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	end_shop	BLIND_SELECT	91	4	4	2	3	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	select_blind	SELECTING_HAND	91	4	4	2	4	900	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	play	ROUND_EVAL	91	3	4	2	4	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	cash_out	SHOP	100	4	4	2	4	0	0	j_baseball:-:8:0:0:0;c_wheel_of_fortune:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	set_dollars:100	SHOP	100	4	4	2	4	0	0	j_baseball:-:8:0:0:0;c_wheel_of_fortune:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	end_shop	BLIND_SELECT	100	4	4	2	4	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	select_blind	SELECTING_HAND	100	4	4	2	5	1350	4	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	play	ROUND_EVAL	100	3	4	2	5	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	cash_out	SHOP	113	4	4	2	5	0	0	j_faceless:-:4:0:0:0;j_smiley:-:4:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	set_dollars:100	SHOP	100	4	4	2	5	0	0	j_faceless:-:4:0:0:0;j_smiley:-:4:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	4	buy_joker:0	SHOP	96	4	4	2	5	0	0	j_smiley:-:4:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	end_shop	BLIND_SELECT	96	4	4	2	5	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	select_blind	SELECTING_HAND	96	4	4	2	6	3600	5	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	play	ROUND_EVAL	96	3	4	3	6	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	cash_out	SHOP	112	4	4	3	6	0	0	j_todo_list:-:4:0:0:0;c_saturn:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	set_dollars:100	SHOP	100	4	4	3	6	0	0	j_todo_list:-:4:0:0:0;c_saturn:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	end_shop	BLIND_SELECT	100	4	4	3	6	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	select_blind	SELECTING_HAND	100	4	4	3	7	2600	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	play	ROUND_EVAL	100	3	4	3	7	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	cash_out	SHOP	111	4	4	3	7	0	0	j_ceremonial:-:6:0:0:0;j_to_the_moon:-:5:1:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	set_dollars:100	SHOP	100	4	4	3	7	0	0	j_ceremonial:-:6:0:0:0;j_to_the_moon:-:5:1:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0
+T	TESTSEED	4	buy_joker:1	SHOP	95	4	4	3	7	0	0	j_ceremonial:-:6:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	end_shop	BLIND_SELECT	95	4	4	3	7	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	select_blind	SELECTING_HAND	95	4	4	3	8	3900	4	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	play	ROUND_EVAL	95	3	4	3	8	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	cash_out	SHOP	115	4	4	3	8	0	0	j_square:-:4:1:0:0;c_earth:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	set_dollars:100	SHOP	100	4	4	3	8	0	0	j_square:-:4:1:0:0;c_earth:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	end_shop	BLIND_SELECT	100	4	4	3	8	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	select_blind	SELECTING_HAND	100	4	4	3	9	5200	5	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	play	ROUND_EVAL	100	3	4	4	9	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	cash_out	SHOP	123	4	4	4	9	0	0	c_magician:-:3:0:0:0;c_jupiter:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	set_dollars:100	SHOP	100	4	4	4	9	0	0	c_magician:-:3:0:0:0;c_jupiter:-:3:0:0:0	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	4	end_shop	BLIND_SELECT	100	4	4	4	9	0	0	-	j_fibonacci:holo:5:0:0:0:0:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:0:0:0:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	start	BLIND_SELECT	4	4	3	1	0	0	0	-	-
+T	TESTSEED	7	select_blind	SELECTING_HAND	4	4	3	1	1	300	0	-	-
+T	TESTSEED	7	play	ROUND_EVAL	4	3	3	1	1	0	0	-	-
+T	TESTSEED	7	cash_out	SHOP	7	4	3	1	1	0	0	j_raised_fist:-:5:0:0:0;j_pareidolia:-:5:1:0:0	-
+T	TESTSEED	7	set_dollars:100	SHOP	100	4	3	1	1	0	0	j_raised_fist:-:5:0:0:0;j_pareidolia:-:5:1:0:0	-
+T	TESTSEED	7	end_shop	BLIND_SELECT	100	4	3	1	1	0	0	-	-
+T	TESTSEED	7	select_blind	SELECTING_HAND	100	4	3	1	2	450	4	-	-
+T	TESTSEED	7	play	ROUND_EVAL	100	3	3	1	2	0	0	-	-
+T	TESTSEED	7	cash_out	SHOP	112	4	3	1	2	0	0	j_splash:-:3:0:0:0;j_fibonacci:holo:11:0:1:0	-
+T	TESTSEED	7	set_dollars:100	SHOP	100	4	3	1	2	0	0	j_splash:-:3:0:0:0;j_fibonacci:holo:11:0:1:0	-
+T	TESTSEED	7	buy_joker:1	SHOP	89	4	3	1	2	0	0	j_splash:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:5:0
+T	TESTSEED	7	end_shop	BLIND_SELECT	89	4	3	1	2	0	0	-	j_fibonacci:holo:5:0:1:0:5:0
+T	TESTSEED	7	select_blind	SELECTING_HAND	89	4	3	1	3	600	5	-	j_fibonacci:holo:5:0:1:0:5:0
+T	TESTSEED	7	play	ROUND_EVAL	89	3	3	2	3	0	0	-	j_fibonacci:holo:5:0:1:0:4:0
+T	TESTSEED	7	cash_out	SHOP	102	4	3	2	3	0	0	j_red_card:-:5:0:0:0;j_rocket:holo:9:1:0:0	j_fibonacci:holo:5:0:1:0:4:0
+T	TESTSEED	7	set_dollars:100	SHOP	100	4	3	2	3	0	0	j_red_card:-:5:0:0:0;j_rocket:holo:9:1:0:0	j_fibonacci:holo:5:0:1:0:4:0
+T	TESTSEED	7	buy_joker:1	SHOP	91	4	3	2	3	0	0	j_red_card:-:5:0:0:0	j_fibonacci:holo:5:0:1:0:4:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	end_shop	BLIND_SELECT	91	4	3	2	3	0	0	-	j_fibonacci:holo:5:0:1:0:4:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	select_blind	SELECTING_HAND	91	4	3	2	4	1000	0	-	j_fibonacci:holo:5:0:1:0:4:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	play	ROUND_EVAL	91	3	3	2	4	0	0	-	j_fibonacci:holo:5:0:1:0:3:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	cash_out	SHOP	100	4	3	2	4	0	0	j_baseball:-:8:0:0:0;c_wheel_of_fortune:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:3:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	set_dollars:100	SHOP	100	4	3	2	4	0	0	j_baseball:-:8:0:0:0;c_wheel_of_fortune:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:3:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	end_shop	BLIND_SELECT	100	4	3	2	4	0	0	-	j_fibonacci:holo:5:0:1:0:3:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	select_blind	SELECTING_HAND	100	4	3	2	5	1500	4	-	j_fibonacci:holo:5:0:1:0:3:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	play	ROUND_EVAL	100	3	3	2	5	0	0	-	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	cash_out	SHOP	113	4	3	2	5	0	0	j_faceless:-:4:0:1:0;j_smiley:-:4:0:1:0	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	set_dollars:100	SHOP	100	4	3	2	5	0	0	j_faceless:-:4:0:1:0;j_smiley:-:4:0:1:0	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:4:1:0:0:0:0
+T	TESTSEED	7	buy_joker:0	SHOP	96	4	3	2	5	0	0	j_smiley:-:4:0:1:0	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:5:0
+T	TESTSEED	7	end_shop	BLIND_SELECT	96	4	3	2	5	0	0	-	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:5:0
+T	TESTSEED	7	select_blind	SELECTING_HAND	96	4	3	2	6	4000	5	-	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:5:0
+T	TESTSEED	7	play	ROUND_EVAL	96	3	3	3	6	0	0	-	j_fibonacci:holo:5:0:1:0:1:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:4:0
+T	TESTSEED	7	cash_out	SHOP	112	4	3	3	6	0	0	j_todo_list:-:4:0:1:0;c_saturn:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:1:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:4:0
+T	TESTSEED	7	set_dollars:100	SHOP	100	4	3	3	6	0	0	j_todo_list:-:4:0:1:0;c_saturn:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:1:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:4:0
+T	TESTSEED	7	end_shop	BLIND_SELECT	100	4	3	3	6	0	0	-	j_fibonacci:holo:5:0:1:0:1:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:4:0
+T	TESTSEED	7	select_blind	SELECTING_HAND	100	4	3	3	7	3200	0	-	j_fibonacci:holo:5:0:1:0:1:0;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:4:0
+T	TESTSEED	7	play	ROUND_EVAL	100	3	3	3	7	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:3:0
+T	TESTSEED	7	cash_out	SHOP	111	4	3	3	7	0	0	j_ceremonial:-:6:0:0:0;j_to_the_moon:-:5:1:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:3:0
+T	TESTSEED	7	set_dollars:100	SHOP	100	4	3	3	7	0	0	j_ceremonial:-:6:0:0:0;j_to_the_moon:-:5:1:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:3:0
+T	TESTSEED	7	buy_joker:1	SHOP	95	4	3	3	7	0	0	j_ceremonial:-:6:0:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:3:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	end_shop	BLIND_SELECT	95	4	3	3	7	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:3:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	select_blind	SELECTING_HAND	95	4	3	3	8	4800	4	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:3:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	play	ROUND_EVAL	95	3	3	3	8	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:2:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	cash_out	SHOP	115	4	3	3	8	0	0	j_square:-:4:1:0:0;c_earth:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:2:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	set_dollars:100	SHOP	100	4	3	3	8	0	0	j_square:-:4:1:0:0;c_earth:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:2:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	end_shop	BLIND_SELECT	100	4	3	3	8	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:2:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	select_blind	SELECTING_HAND	100	4	3	3	9	6400	5	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:2:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	play	ROUND_EVAL	100	3	3	4	9	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:1:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	cash_out	SHOP	123	4	3	4	9	0	0	c_magician:-:3:0:0:0;c_jupiter:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:1:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	set_dollars:100	SHOP	100	4	3	4	9	0	0	c_magician:-:3:0:0:0;c_jupiter:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:1:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	7	end_shop	BLIND_SELECT	100	4	3	4	9	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:4:1:0:0:0:0;j_faceless:-:2:0:1:0:1:0;j_to_the_moon:-:2:1:0:0:0:0
+T	TESTSEED	8	start	BLIND_SELECT	4	4	3	1	0	0	0	-	-
+T	TESTSEED	8	select_blind	SELECTING_HAND	4	4	3	1	1	300	0	-	-
+T	TESTSEED	8	play	ROUND_EVAL	4	3	3	1	1	0	0	-	-
+T	TESTSEED	8	cash_out	SHOP	7	4	3	1	1	0	0	j_raised_fist:-:5:0:0:0;j_pareidolia:-:5:1:0:0	-
+T	TESTSEED	8	set_dollars:100	SHOP	100	4	3	1	1	0	0	j_raised_fist:-:5:0:0:0;j_pareidolia:-:5:1:0:0	-
+T	TESTSEED	8	end_shop	BLIND_SELECT	100	4	3	1	1	0	0	-	-
+T	TESTSEED	8	select_blind	SELECTING_HAND	100	4	3	1	2	450	4	-	-
+T	TESTSEED	8	play	ROUND_EVAL	100	3	3	1	2	0	0	-	-
+T	TESTSEED	8	cash_out	SHOP	112	4	3	1	2	0	0	j_splash:-:3:0:0:0;j_fibonacci:holo:11:0:1:0	-
+T	TESTSEED	8	set_dollars:100	SHOP	100	4	3	1	2	0	0	j_splash:-:3:0:0:0;j_fibonacci:holo:11:0:1:0	-
+T	TESTSEED	8	buy_joker:1	SHOP	89	4	3	1	2	0	0	j_splash:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:5:0
+T	TESTSEED	8	end_shop	BLIND_SELECT	89	4	3	1	2	0	0	-	j_fibonacci:holo:5:0:1:0:5:0
+T	TESTSEED	8	select_blind	SELECTING_HAND	89	4	3	1	3	600	5	-	j_fibonacci:holo:5:0:1:0:5:0
+T	TESTSEED	8	play	ROUND_EVAL	89	3	3	2	3	0	0	-	j_fibonacci:holo:5:0:1:0:4:0
+T	TESTSEED	8	cash_out	SHOP	102	4	3	2	3	0	0	j_red_card:-:5:0:0:0;j_rocket:holo:1:1:0:1	j_fibonacci:holo:5:0:1:0:4:0
+T	TESTSEED	8	set_dollars:100	SHOP	100	4	3	2	3	0	0	j_red_card:-:5:0:0:0;j_rocket:holo:1:1:0:1	j_fibonacci:holo:5:0:1:0:4:0
+T	TESTSEED	8	buy_joker:1	SHOP	99	4	3	2	3	0	0	j_red_card:-:5:0:0:0	j_fibonacci:holo:5:0:1:0:4:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	end_shop	BLIND_SELECT	99	4	3	2	3	0	0	-	j_fibonacci:holo:5:0:1:0:4:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	select_blind	SELECTING_HAND	99	4	3	2	4	1000	0	-	j_fibonacci:holo:5:0:1:0:4:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	play	ROUND_EVAL	96	3	3	2	4	0	0	-	j_fibonacci:holo:5:0:1:0:3:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	cash_out	SHOP	105	4	3	2	4	0	0	j_baseball:-:8:0:0:0;c_wheel_of_fortune:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:3:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	set_dollars:100	SHOP	100	4	3	2	4	0	0	j_baseball:-:8:0:0:0;c_wheel_of_fortune:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:3:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	end_shop	BLIND_SELECT	100	4	3	2	4	0	0	-	j_fibonacci:holo:5:0:1:0:3:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	select_blind	SELECTING_HAND	100	4	3	2	5	1500	4	-	j_fibonacci:holo:5:0:1:0:3:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	play	ROUND_EVAL	97	3	3	2	5	0	0	-	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	cash_out	SHOP	110	4	3	2	5	0	0	j_faceless:-:4:0:1:0;j_smiley:-:1:0:1:1	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	set_dollars:100	SHOP	100	4	3	2	5	0	0	j_faceless:-:4:0:1:0;j_smiley:-:1:0:1:1	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:1:1:0:1:0:0
+T	TESTSEED	8	buy_joker:1	SHOP	99	4	3	2	5	0	0	j_faceless:-:4:0:1:0	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:5:0
+T	TESTSEED	8	end_shop	BLIND_SELECT	99	4	3	2	5	0	0	-	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:5:0
+T	TESTSEED	8	select_blind	SELECTING_HAND	99	4	3	2	6	4000	5	-	j_fibonacci:holo:5:0:1:0:2:0;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:5:0
+T	TESTSEED	8	play	ROUND_EVAL	93	3	3	3	6	0	0	-	j_fibonacci:holo:5:0:1:0:1:0;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:4:0
+T	TESTSEED	8	cash_out	SHOP	109	4	3	3	6	0	0	j_todo_list:-:1:0:1:1;c_saturn:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:1:0;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:4:0
+T	TESTSEED	8	set_dollars:100	SHOP	100	4	3	3	6	0	0	j_todo_list:-:1:0:1:1;c_saturn:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:1:0;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:4:0
+T	TESTSEED	8	end_shop	BLIND_SELECT	100	4	3	3	6	0	0	-	j_fibonacci:holo:5:0:1:0:1:0;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:4:0
+T	TESTSEED	8	select_blind	SELECTING_HAND	100	4	3	3	7	3200	0	-	j_fibonacci:holo:5:0:1:0:1:0;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:4:0
+T	TESTSEED	8	play	ROUND_EVAL	94	3	3	3	7	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:3:0
+T	TESTSEED	8	cash_out	SHOP	105	4	3	3	7	0	0	j_ceremonial:-:6:0:0:0;j_to_the_moon:-:1:1:0:1	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:3:0
+T	TESTSEED	8	set_dollars:100	SHOP	100	4	3	3	7	0	0	j_ceremonial:-:6:0:0:0;j_to_the_moon:-:1:1:0:1	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:3:0
+T	TESTSEED	8	buy_joker:1	SHOP	99	4	3	3	7	0	0	j_ceremonial:-:6:0:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:3:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	end_shop	BLIND_SELECT	99	4	3	3	7	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:3:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	select_blind	SELECTING_HAND	99	4	3	3	8	4800	4	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:3:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	play	ROUND_EVAL	90	3	3	3	8	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:2:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	cash_out	SHOP	110	4	3	3	8	0	0	j_square:-:4:1:0:0;c_earth:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:2:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	set_dollars:100	SHOP	100	4	3	3	8	0	0	j_square:-:4:1:0:0;c_earth:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:2:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	end_shop	BLIND_SELECT	100	4	3	3	8	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:2:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	select_blind	SELECTING_HAND	100	4	3	3	9	6400	5	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:2:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	play	ROUND_EVAL	91	3	3	4	9	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:1:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	cash_out	SHOP	114	4	3	4	9	0	0	c_magician:-:3:0:0:0;c_jupiter:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:1:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	set_dollars:100	SHOP	100	4	3	4	9	0	0	c_magician:-:3:0:0:0;c_jupiter:-:3:0:0:0	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:1:0;j_to_the_moon:-:1:1:0:1:0:0
+T	TESTSEED	8	end_shop	BLIND_SELECT	100	4	3	4	9	0	0	-	j_fibonacci:holo:5:0:1:0:0:1;j_rocket:holo:1:1:0:1:0:0;j_smiley:-:1:0:1:1:1:0;j_to_the_moon:-:1:1:0:1:0:0
+T	AAAAAAAA	1	start	BLIND_SELECT	4	4	4	1	0	0	0	-	-
+T	AAAAAAAA	1	select_blind	SELECTING_HAND	4	4	4	1	1	300	3	-	-
+T	AAAAAAAA	1	play	ROUND_EVAL	4	3	4	1	1	0	0	-	-
+T	AAAAAAAA	1	cash_out	SHOP	10	4	4	1	1	0	0	j_bull:-:6:0:0:0;j_faceless:-:4:0:0:0	-
+T	AAAAAAAA	1	set_dollars:100	SHOP	100	4	4	1	1	0	0	j_bull:-:6:0:0:0;j_faceless:-:4:0:0:0	-
+T	AAAAAAAA	1	buy_joker:1	SHOP	96	4	4	1	1	0	0	j_bull:-:6:0:0:0	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	1	end_shop	BLIND_SELECT	96	4	4	1	1	0	0	-	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	1	select_blind	SELECTING_HAND	96	4	4	1	2	450	4	-	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	1	play	ROUND_EVAL	96	3	4	1	2	0	0	-	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	1	cash_out	SHOP	108	4	4	1	2	0	0	j_misprint:-:4:0:0:0;c_sun:-:3:0:0:0	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	1	set_dollars:100	SHOP	100	4	4	1	2	0	0	j_misprint:-:4:0:0:0;c_sun:-:3:0:0:0	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	1	buy_joker:0	SHOP	96	4	4	1	2	0	0	c_sun:-:3:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	1	end_shop	BLIND_SELECT	96	4	4	1	2	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	1	select_blind	SELECTING_HAND	96	4	4	1	3	600	5	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	1	play	ROUND_EVAL	96	3	4	2	3	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	1	cash_out	SHOP	109	4	4	2	3	0	0	j_marble:-:6:0:0:0;j_abstract:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	1	set_dollars:100	SHOP	100	4	4	2	3	0	0	j_marble:-:6:0:0:0;j_abstract:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	1	buy_joker:1	SHOP	96	4	4	2	3	0	0	j_marble:-:6:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0
+T	AAAAAAAA	1	end_shop	BLIND_SELECT	96	4	4	2	3	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0
+T	AAAAAAAA	1	select_blind	SELECTING_HAND	96	4	4	2	4	800	3	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0
+T	AAAAAAAA	1	play	ROUND_EVAL	96	3	4	2	4	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0
+T	AAAAAAAA	1	cash_out	SHOP	107	4	4	2	4	0	0	j_ceremonial:-:6:0:0:0;j_mad:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0
+T	AAAAAAAA	1	set_dollars:100	SHOP	100	4	4	2	4	0	0	j_ceremonial:-:6:0:0:0;j_mad:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0
+T	AAAAAAAA	1	buy_joker:1	SHOP	96	4	4	2	4	0	0	j_ceremonial:-:6:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	AAAAAAAA	1	end_shop	BLIND_SELECT	96	4	4	2	4	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	AAAAAAAA	1	select_blind	SELECTING_HAND	96	4	4	2	5	1200	4	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	AAAAAAAA	1	play	ROUND_EVAL	96	3	4	2	5	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	AAAAAAAA	1	cash_out	SHOP	108	4	4	2	5	0	0	j_green_joker:-:4:0:0:0;j_mystic_summit:-:5:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	AAAAAAAA	1	set_dollars:100	SHOP	100	4	4	2	5	0	0	j_green_joker:-:4:0:0:0;j_mystic_summit:-:5:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	AAAAAAAA	1	buy_joker:0	SHOP	96	4	4	2	5	0	0	j_mystic_summit:-:5:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	end_shop	BLIND_SELECT	96	4	4	2	5	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	select_blind	SELECTING_HAND	96	4	4	2	6	1600	5	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	play	ROUND_EVAL	96	3	4	3	6	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	cash_out	SHOP	109	4	4	3	6	0	0	j_selzer:-:6:0:0:0;c_magician:-:3:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	set_dollars:100	SHOP	100	4	4	3	6	0	0	j_selzer:-:6:0:0:0;c_magician:-:3:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	end_shop	BLIND_SELECT	100	4	4	3	6	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	select_blind	SELECTING_HAND	100	4	4	3	7	2000	3	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	play	ROUND_EVAL	100	3	4	3	7	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	cash_out	SHOP	111	4	4	3	7	0	0	c_mars:-:3:0:0:0;j_seance:-:6:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	set_dollars:100	SHOP	100	4	4	3	7	0	0	c_mars:-:3:0:0:0;j_seance:-:6:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	end_shop	BLIND_SELECT	100	4	4	3	7	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	select_blind	SELECTING_HAND	100	4	4	3	8	3000	4	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	play	ROUND_EVAL	100	3	4	3	8	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	cash_out	SHOP	112	4	4	3	8	0	0	j_droll:-:4:0:0:0;j_even_steven:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	set_dollars:100	SHOP	100	4	4	3	8	0	0	j_droll:-:4:0:0:0;j_even_steven:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	end_shop	BLIND_SELECT	100	4	4	3	8	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	select_blind	SELECTING_HAND	100	4	4	3	9	4000	5	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	play	ROUND_EVAL	100	3	4	4	9	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	cash_out	SHOP	113	4	4	4	9	0	0	j_golden:-:6:0:0:0;j_zany:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	set_dollars:100	SHOP	100	4	4	4	9	0	0	j_golden:-:6:0:0:0;j_zany:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	1	end_shop	BLIND_SELECT	100	4	4	4	9	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	start	BLIND_SELECT	4	4	4	1	0	0	0	-	-
+T	AAAAAAAA	4	select_blind	SELECTING_HAND	4	4	4	1	1	300	0	-	-
+T	AAAAAAAA	4	play	ROUND_EVAL	4	3	4	1	1	0	0	-	-
+T	AAAAAAAA	4	cash_out	SHOP	7	4	4	1	1	0	0	j_bull:-:6:0:0:0;j_faceless:-:4:0:0:0	-
+T	AAAAAAAA	4	set_dollars:100	SHOP	100	4	4	1	1	0	0	j_bull:-:6:0:0:0;j_faceless:-:4:0:0:0	-
+T	AAAAAAAA	4	buy_joker:1	SHOP	96	4	4	1	1	0	0	j_bull:-:6:0:0:0	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	4	end_shop	BLIND_SELECT	96	4	4	1	1	0	0	-	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	4	select_blind	SELECTING_HAND	96	4	4	1	2	450	4	-	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	4	play	ROUND_EVAL	96	3	4	1	2	0	0	-	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	4	cash_out	SHOP	108	4	4	1	2	0	0	j_misprint:-:4:0:0:0;c_sun:-:3:0:0:0	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	4	set_dollars:100	SHOP	100	4	4	1	2	0	0	j_misprint:-:4:0:0:0;c_sun:-:3:0:0:0	j_faceless:-:2:0:0:0:0:0
+T	AAAAAAAA	4	buy_joker:0	SHOP	96	4	4	1	2	0	0	c_sun:-:3:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	4	end_shop	BLIND_SELECT	96	4	4	1	2	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	4	select_blind	SELECTING_HAND	96	4	4	1	3	600	5	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	4	play	ROUND_EVAL	96	3	4	2	3	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	4	cash_out	SHOP	109	4	4	2	3	0	0	j_marble:-:6:0:0:0;j_abstract:-:4:1:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	4	set_dollars:100	SHOP	100	4	4	2	3	0	0	j_marble:-:6:0:0:0;j_abstract:-:4:1:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	4	buy_joker:1	SHOP	96	4	4	2	3	0	0	j_marble:-:6:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	4	end_shop	BLIND_SELECT	96	4	4	2	3	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	4	select_blind	SELECTING_HAND	96	4	4	2	4	900	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	4	play	ROUND_EVAL	96	3	4	2	4	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	4	cash_out	SHOP	104	4	4	2	4	0	0	j_ceremonial:-:6:0:0:0;j_mad:-:4:1:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	4	set_dollars:100	SHOP	100	4	4	2	4	0	0	j_ceremonial:-:6:0:0:0;j_mad:-:4:1:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	4	buy_joker:1	SHOP	96	4	4	2	4	0	0	j_ceremonial:-:6:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	4	end_shop	BLIND_SELECT	96	4	4	2	4	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	4	select_blind	SELECTING_HAND	96	4	4	2	5	1350	4	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	4	play	ROUND_EVAL	96	3	4	2	5	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	4	cash_out	SHOP	108	4	4	2	5	0	0	j_green_joker:-:4:0:0:0;j_mystic_summit:-:5:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	4	set_dollars:100	SHOP	100	4	4	2	5	0	0	j_green_joker:-:4:0:0:0;j_mystic_summit:-:5:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	4	buy_joker:0	SHOP	96	4	4	2	5	0	0	j_mystic_summit:-:5:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	end_shop	BLIND_SELECT	96	4	4	2	5	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	select_blind	SELECTING_HAND	96	4	4	2	6	1800	5	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	play	ROUND_EVAL	96	3	4	3	6	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	cash_out	SHOP	109	4	4	3	6	0	0	j_selzer:-:6:0:0:0;c_magician:-:3:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	set_dollars:100	SHOP	100	4	4	3	6	0	0	j_selzer:-:6:0:0:0;c_magician:-:3:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	end_shop	BLIND_SELECT	100	4	4	3	6	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	select_blind	SELECTING_HAND	100	4	4	3	7	2600	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	play	ROUND_EVAL	100	3	4	3	7	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	cash_out	SHOP	108	4	4	3	7	0	0	c_mars:-:3:0:0:0;j_seance:-:6:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	set_dollars:100	SHOP	100	4	4	3	7	0	0	c_mars:-:3:0:0:0;j_seance:-:6:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	end_shop	BLIND_SELECT	100	4	4	3	7	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	select_blind	SELECTING_HAND	100	4	4	3	8	3900	4	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	play	ROUND_EVAL	100	3	4	3	8	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	cash_out	SHOP	112	4	4	3	8	0	0	j_droll:-:4:1:0:0;j_even_steven:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	set_dollars:100	SHOP	100	4	4	3	8	0	0	j_droll:-:4:1:0:0;j_even_steven:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	end_shop	BLIND_SELECT	100	4	4	3	8	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	select_blind	SELECTING_HAND	100	4	4	3	9	5200	5	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	play	ROUND_EVAL	100	3	4	4	9	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	cash_out	SHOP	113	4	4	4	9	0	0	j_golden:-:6:0:0:0;j_zany:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	set_dollars:100	SHOP	100	4	4	4	9	0	0	j_golden:-:6:0:0:0;j_zany:-:4:0:0:0	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	4	end_shop	BLIND_SELECT	100	4	4	4	9	0	0	-	j_faceless:-:2:0:0:0:0:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	start	BLIND_SELECT	4	4	3	1	0	0	0	-	-
+T	AAAAAAAA	7	select_blind	SELECTING_HAND	4	4	3	1	1	300	0	-	-
+T	AAAAAAAA	7	play	ROUND_EVAL	4	3	3	1	1	0	0	-	-
+T	AAAAAAAA	7	cash_out	SHOP	7	4	3	1	1	0	0	j_bull:-:6:0:0:0;j_faceless:-:4:0:1:0	-
+T	AAAAAAAA	7	set_dollars:100	SHOP	100	4	3	1	1	0	0	j_bull:-:6:0:0:0;j_faceless:-:4:0:1:0	-
+T	AAAAAAAA	7	buy_joker:1	SHOP	96	4	3	1	1	0	0	j_bull:-:6:0:0:0	j_faceless:-:2:0:1:0:5:0
+T	AAAAAAAA	7	end_shop	BLIND_SELECT	96	4	3	1	1	0	0	-	j_faceless:-:2:0:1:0:5:0
+T	AAAAAAAA	7	select_blind	SELECTING_HAND	96	4	3	1	2	450	4	-	j_faceless:-:2:0:1:0:5:0
+T	AAAAAAAA	7	play	ROUND_EVAL	96	3	3	1	2	0	0	-	j_faceless:-:2:0:1:0:4:0
+T	AAAAAAAA	7	cash_out	SHOP	108	4	3	1	2	0	0	j_misprint:-:4:0:0:0;c_sun:-:3:0:0:0	j_faceless:-:2:0:1:0:4:0
+T	AAAAAAAA	7	set_dollars:100	SHOP	100	4	3	1	2	0	0	j_misprint:-:4:0:0:0;c_sun:-:3:0:0:0	j_faceless:-:2:0:1:0:4:0
+T	AAAAAAAA	7	buy_joker:0	SHOP	96	4	3	1	2	0	0	c_sun:-:3:0:0:0	j_faceless:-:2:0:1:0:4:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	7	end_shop	BLIND_SELECT	96	4	3	1	2	0	0	-	j_faceless:-:2:0:1:0:4:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	7	select_blind	SELECTING_HAND	96	4	3	1	3	600	5	-	j_faceless:-:2:0:1:0:4:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	7	play	ROUND_EVAL	96	3	3	2	3	0	0	-	j_faceless:-:2:0:1:0:3:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	7	cash_out	SHOP	109	4	3	2	3	0	0	j_marble:-:6:0:0:0;j_abstract:-:4:1:0:0	j_faceless:-:2:0:1:0:3:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	7	set_dollars:100	SHOP	100	4	3	2	3	0	0	j_marble:-:6:0:0:0;j_abstract:-:4:1:0:0	j_faceless:-:2:0:1:0:3:0;j_misprint:-:2:0:0:0:0:0
+T	AAAAAAAA	7	buy_joker:1	SHOP	96	4	3	2	3	0	0	j_marble:-:6:0:0:0	j_faceless:-:2:0:1:0:3:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	7	end_shop	BLIND_SELECT	96	4	3	2	3	0	0	-	j_faceless:-:2:0:1:0:3:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	7	select_blind	SELECTING_HAND	96	4	3	2	4	1000	0	-	j_faceless:-:2:0:1:0:3:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	7	play	ROUND_EVAL	96	3	3	2	4	0	0	-	j_faceless:-:2:0:1:0:2:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	7	cash_out	SHOP	104	4	3	2	4	0	0	j_ceremonial:-:6:0:0:0;j_mad:-:4:1:0:0	j_faceless:-:2:0:1:0:2:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	7	set_dollars:100	SHOP	100	4	3	2	4	0	0	j_ceremonial:-:6:0:0:0;j_mad:-:4:1:0:0	j_faceless:-:2:0:1:0:2:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	7	buy_joker:1	SHOP	96	4	3	2	4	0	0	j_ceremonial:-:6:0:0:0	j_faceless:-:2:0:1:0:2:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	7	end_shop	BLIND_SELECT	96	4	3	2	4	0	0	-	j_faceless:-:2:0:1:0:2:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	7	select_blind	SELECTING_HAND	96	4	3	2	5	1500	4	-	j_faceless:-:2:0:1:0:2:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	7	play	ROUND_EVAL	96	3	3	2	5	0	0	-	j_faceless:-:2:0:1:0:1:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	7	cash_out	SHOP	108	4	3	2	5	0	0	j_green_joker:-:4:0:0:0;j_mystic_summit:-:5:0:1:0	j_faceless:-:2:0:1:0:1:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	7	set_dollars:100	SHOP	100	4	3	2	5	0	0	j_green_joker:-:4:0:0:0;j_mystic_summit:-:5:0:1:0	j_faceless:-:2:0:1:0:1:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	7	buy_joker:0	SHOP	96	4	3	2	5	0	0	j_mystic_summit:-:5:0:1:0	j_faceless:-:2:0:1:0:1:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	end_shop	BLIND_SELECT	96	4	3	2	5	0	0	-	j_faceless:-:2:0:1:0:1:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	select_blind	SELECTING_HAND	96	4	3	2	6	2000	5	-	j_faceless:-:2:0:1:0:1:0;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	play	ROUND_EVAL	96	3	3	3	6	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	cash_out	SHOP	109	4	3	3	6	0	0	j_selzer:-:6:0:0:0;c_magician:-:3:0:0:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	set_dollars:100	SHOP	100	4	3	3	6	0	0	j_selzer:-:6:0:0:0;c_magician:-:3:0:0:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	end_shop	BLIND_SELECT	100	4	3	3	6	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	select_blind	SELECTING_HAND	100	4	3	3	7	3200	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	play	ROUND_EVAL	100	3	3	3	7	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	cash_out	SHOP	108	4	3	3	7	0	0	c_mars:-:3:0:0:0;j_seance:-:6:0:0:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	set_dollars:100	SHOP	100	4	3	3	7	0	0	c_mars:-:3:0:0:0;j_seance:-:6:0:0:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	end_shop	BLIND_SELECT	100	4	3	3	7	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	select_blind	SELECTING_HAND	100	4	3	3	8	4800	4	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	play	ROUND_EVAL	100	3	3	3	8	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	cash_out	SHOP	112	4	3	3	8	0	0	j_droll:-:4:1:0:0;j_even_steven:-:4:0:1:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	set_dollars:100	SHOP	100	4	3	3	8	0	0	j_droll:-:4:1:0:0;j_even_steven:-:4:0:1:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	end_shop	BLIND_SELECT	100	4	3	3	8	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	select_blind	SELECTING_HAND	100	4	3	3	9	6400	5	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	play	ROUND_EVAL	100	3	3	4	9	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	cash_out	SHOP	113	4	3	4	9	0	0	j_golden:-:6:0:0:0;j_zany:-:4:0:1:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	set_dollars:100	SHOP	100	4	3	4	9	0	0	j_golden:-:6:0:0:0;j_zany:-:4:0:1:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	7	end_shop	BLIND_SELECT	100	4	3	4	9	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:2:0:0:0:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_green_joker:-:2:0:0:0:0:0
+T	AAAAAAAA	8	start	BLIND_SELECT	4	4	3	1	0	0	0	-	-
+T	AAAAAAAA	8	select_blind	SELECTING_HAND	4	4	3	1	1	300	0	-	-
+T	AAAAAAAA	8	play	ROUND_EVAL	4	3	3	1	1	0	0	-	-
+T	AAAAAAAA	8	cash_out	SHOP	7	4	3	1	1	0	0	j_bull:-:6:0:0:0;j_faceless:-:4:0:1:0	-
+T	AAAAAAAA	8	set_dollars:100	SHOP	100	4	3	1	1	0	0	j_bull:-:6:0:0:0;j_faceless:-:4:0:1:0	-
+T	AAAAAAAA	8	buy_joker:1	SHOP	96	4	3	1	1	0	0	j_bull:-:6:0:0:0	j_faceless:-:2:0:1:0:5:0
+T	AAAAAAAA	8	end_shop	BLIND_SELECT	96	4	3	1	1	0	0	-	j_faceless:-:2:0:1:0:5:0
+T	AAAAAAAA	8	select_blind	SELECTING_HAND	96	4	3	1	2	450	4	-	j_faceless:-:2:0:1:0:5:0
+T	AAAAAAAA	8	play	ROUND_EVAL	96	3	3	1	2	0	0	-	j_faceless:-:2:0:1:0:4:0
+T	AAAAAAAA	8	cash_out	SHOP	108	4	3	1	2	0	0	j_misprint:-:1:0:0:1;c_sun:-:3:0:0:0	j_faceless:-:2:0:1:0:4:0
+T	AAAAAAAA	8	set_dollars:100	SHOP	100	4	3	1	2	0	0	j_misprint:-:1:0:0:1;c_sun:-:3:0:0:0	j_faceless:-:2:0:1:0:4:0
+T	AAAAAAAA	8	buy_joker:0	SHOP	99	4	3	1	2	0	0	c_sun:-:3:0:0:0	j_faceless:-:2:0:1:0:4:0;j_misprint:-:1:0:0:1:0:0
+T	AAAAAAAA	8	end_shop	BLIND_SELECT	99	4	3	1	2	0	0	-	j_faceless:-:2:0:1:0:4:0;j_misprint:-:1:0:0:1:0:0
+T	AAAAAAAA	8	select_blind	SELECTING_HAND	99	4	3	1	3	600	5	-	j_faceless:-:2:0:1:0:4:0;j_misprint:-:1:0:0:1:0:0
+T	AAAAAAAA	8	play	ROUND_EVAL	96	3	3	2	3	0	0	-	j_faceless:-:2:0:1:0:3:0;j_misprint:-:1:0:0:1:0:0
+T	AAAAAAAA	8	cash_out	SHOP	109	4	3	2	3	0	0	j_marble:-:1:0:0:1;j_abstract:-:4:1:0:0	j_faceless:-:2:0:1:0:3:0;j_misprint:-:1:0:0:1:0:0
+T	AAAAAAAA	8	set_dollars:100	SHOP	100	4	3	2	3	0	0	j_marble:-:1:0:0:1;j_abstract:-:4:1:0:0	j_faceless:-:2:0:1:0:3:0;j_misprint:-:1:0:0:1:0:0
+T	AAAAAAAA	8	buy_joker:1	SHOP	96	4	3	2	3	0	0	j_marble:-:1:0:0:1	j_faceless:-:2:0:1:0:3:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	8	end_shop	BLIND_SELECT	96	4	3	2	3	0	0	-	j_faceless:-:2:0:1:0:3:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	8	select_blind	SELECTING_HAND	96	4	3	2	4	1000	0	-	j_faceless:-:2:0:1:0:3:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	8	play	ROUND_EVAL	93	3	3	2	4	0	0	-	j_faceless:-:2:0:1:0:2:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	8	cash_out	SHOP	101	4	3	2	4	0	0	j_ceremonial:-:6:0:0:0;j_mad:-:4:1:0:0	j_faceless:-:2:0:1:0:2:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	8	set_dollars:100	SHOP	100	4	3	2	4	0	0	j_ceremonial:-:6:0:0:0;j_mad:-:4:1:0:0	j_faceless:-:2:0:1:0:2:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0
+T	AAAAAAAA	8	buy_joker:1	SHOP	96	4	3	2	4	0	0	j_ceremonial:-:6:0:0:0	j_faceless:-:2:0:1:0:2:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	8	end_shop	BLIND_SELECT	96	4	3	2	4	0	0	-	j_faceless:-:2:0:1:0:2:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	8	select_blind	SELECTING_HAND	96	4	3	2	5	1500	4	-	j_faceless:-:2:0:1:0:2:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	8	play	ROUND_EVAL	93	3	3	2	5	0	0	-	j_faceless:-:2:0:1:0:1:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	8	cash_out	SHOP	105	4	3	2	5	0	0	j_green_joker:-:4:0:0:0;j_mystic_summit:-:1:0:1:1	j_faceless:-:2:0:1:0:1:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	8	set_dollars:100	SHOP	100	4	3	2	5	0	0	j_green_joker:-:4:0:0:0;j_mystic_summit:-:1:0:1:1	j_faceless:-:2:0:1:0:1:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	AAAAAAAA	8	buy_joker:1	SHOP	99	4	3	2	5	0	0	j_green_joker:-:4:0:0:0	j_faceless:-:2:0:1:0:1:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:5:0
+T	AAAAAAAA	8	end_shop	BLIND_SELECT	99	4	3	2	5	0	0	-	j_faceless:-:2:0:1:0:1:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:5:0
+T	AAAAAAAA	8	select_blind	SELECTING_HAND	99	4	3	2	6	2000	5	-	j_faceless:-:2:0:1:0:1:0;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:5:0
+T	AAAAAAAA	8	play	ROUND_EVAL	93	3	3	3	6	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:4:0
+T	AAAAAAAA	8	cash_out	SHOP	106	4	3	3	6	0	0	j_selzer:-:6:0:0:0;c_magician:-:3:0:0:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:4:0
+T	AAAAAAAA	8	set_dollars:100	SHOP	100	4	3	3	6	0	0	j_selzer:-:6:0:0:0;c_magician:-:3:0:0:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:4:0
+T	AAAAAAAA	8	end_shop	BLIND_SELECT	100	4	3	3	6	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:4:0
+T	AAAAAAAA	8	select_blind	SELECTING_HAND	100	4	3	3	7	3200	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:4:0
+T	AAAAAAAA	8	play	ROUND_EVAL	94	3	3	3	7	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:3:0
+T	AAAAAAAA	8	cash_out	SHOP	102	4	3	3	7	0	0	c_mars:-:3:0:0:0;j_seance:-:6:0:0:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:3:0
+T	AAAAAAAA	8	set_dollars:100	SHOP	100	4	3	3	7	0	0	c_mars:-:3:0:0:0;j_seance:-:6:0:0:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:3:0
+T	AAAAAAAA	8	end_shop	BLIND_SELECT	100	4	3	3	7	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:3:0
+T	AAAAAAAA	8	select_blind	SELECTING_HAND	100	4	3	3	8	4800	4	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:3:0
+T	AAAAAAAA	8	play	ROUND_EVAL	94	3	3	3	8	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:2:0
+T	AAAAAAAA	8	cash_out	SHOP	106	4	3	3	8	0	0	j_droll:-:1:1:0:1;j_even_steven:-:4:0:1:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:2:0
+T	AAAAAAAA	8	set_dollars:100	SHOP	100	4	3	3	8	0	0	j_droll:-:1:1:0:1;j_even_steven:-:4:0:1:0	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:2:0
+T	AAAAAAAA	8	end_shop	BLIND_SELECT	100	4	3	3	8	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:2:0
+T	AAAAAAAA	8	select_blind	SELECTING_HAND	100	4	3	3	9	6400	5	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:2:0
+T	AAAAAAAA	8	play	ROUND_EVAL	94	3	3	4	9	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:1:0
+T	AAAAAAAA	8	cash_out	SHOP	107	4	3	4	9	0	0	j_golden:-:1:0:0:1;j_zany:-:1:0:1:1	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:1:0
+T	AAAAAAAA	8	set_dollars:100	SHOP	100	4	3	4	9	0	0	j_golden:-:1:0:0:1;j_zany:-:1:0:1:1	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:1:0
+T	AAAAAAAA	8	end_shop	BLIND_SELECT	100	4	3	4	9	0	0	-	j_faceless:-:2:0:1:0:0:1;j_misprint:-:1:0:0:1:0:0;j_abstract:-:2:1:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_mystic_summit:-:1:0:1:1:1:0
+T	7NPU2LVS	1	start	BLIND_SELECT	4	4	4	1	0	0	0	-	-
+T	7NPU2LVS	1	select_blind	SELECTING_HAND	4	4	4	1	1	300	3	-	-
+T	7NPU2LVS	1	play	ROUND_EVAL	4	3	4	1	1	0	0	-	-
+T	7NPU2LVS	1	cash_out	SHOP	10	4	4	1	1	0	0	c_justice:-:3:0:0:0;c_empress:-:3:0:0:0	-
+T	7NPU2LVS	1	set_dollars:100	SHOP	100	4	4	1	1	0	0	c_justice:-:3:0:0:0;c_empress:-:3:0:0:0	-
+T	7NPU2LVS	1	end_shop	BLIND_SELECT	100	4	4	1	1	0	0	-	-
+T	7NPU2LVS	1	select_blind	SELECTING_HAND	100	4	4	1	2	450	4	-	-
+T	7NPU2LVS	1	play	ROUND_EVAL	100	3	4	1	2	0	0	-	-
+T	7NPU2LVS	1	cash_out	SHOP	112	4	4	1	2	0	0	j_greedy_joker:-:5:0:0:0;j_walkie_talkie:-:4:0:0:0	-
+T	7NPU2LVS	1	set_dollars:100	SHOP	100	4	4	1	2	0	0	j_greedy_joker:-:5:0:0:0;j_walkie_talkie:-:4:0:0:0	-
+T	7NPU2LVS	1	buy_joker:1	SHOP	96	4	4	1	2	0	0	j_greedy_joker:-:5:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	end_shop	BLIND_SELECT	96	4	4	1	2	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	select_blind	SELECTING_HAND	96	4	4	1	3	600	5	-	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	play	ROUND_EVAL	96	3	4	2	3	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	cash_out	SHOP	109	4	4	2	3	0	0	c_justice:-:3:0:0:0;j_mail:-:4:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	set_dollars:100	SHOP	100	4	4	2	3	0	0	c_justice:-:3:0:0:0;j_mail:-:4:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	end_shop	BLIND_SELECT	100	4	4	2	3	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	select_blind	SELECTING_HAND	100	4	4	2	4	800	3	-	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	play	ROUND_EVAL	100	3	4	2	4	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	cash_out	SHOP	111	4	4	2	4	0	0	j_blue_joker:-:5:0:0:0;j_half:-:5:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	set_dollars:100	SHOP	100	4	4	2	4	0	0	j_blue_joker:-:5:0:0:0;j_half:-:5:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0
+T	7NPU2LVS	1	buy_joker:1	SHOP	95	4	4	2	4	0	0	j_blue_joker:-:5:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	1	end_shop	BLIND_SELECT	95	4	4	2	4	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	1	select_blind	SELECTING_HAND	95	4	4	2	5	1200	4	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	1	play	ROUND_EVAL	95	3	4	2	5	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	1	cash_out	SHOP	107	4	4	2	5	0	0	c_mars:-:3:0:0:0;j_drunkard:-:4:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	1	set_dollars:100	SHOP	100	4	4	2	5	0	0	c_mars:-:3:0:0:0;j_drunkard:-:4:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	1	buy_joker:1	SHOP	96	4	5	2	5	0	0	c_mars:-:3:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	end_shop	BLIND_SELECT	96	4	5	2	5	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	select_blind	SELECTING_HAND	96	4	5	2	6	1600	5	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	play	ROUND_EVAL	96	3	5	3	6	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	cash_out	SHOP	109	4	5	3	6	0	0	c_fool:-:3:0:0:0;c_chariot:-:3:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	set_dollars:100	SHOP	100	4	5	3	6	0	0	c_fool:-:3:0:0:0;c_chariot:-:3:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	end_shop	BLIND_SELECT	100	4	5	3	6	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	select_blind	SELECTING_HAND	100	4	5	3	7	2000	3	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	play	ROUND_EVAL	100	3	5	3	7	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	cash_out	SHOP	111	4	5	3	7	0	0	j_lusty_joker:-:5:0:0:0;c_venus:-:3:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	set_dollars:100	SHOP	100	4	5	3	7	0	0	j_lusty_joker:-:5:0:0:0;c_venus:-:3:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0
+T	7NPU2LVS	1	buy_joker:0	SHOP	95	4	5	3	7	0	0	c_venus:-:3:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0
+T	7NPU2LVS	1	end_shop	BLIND_SELECT	95	4	5	3	7	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0
+T	7NPU2LVS	1	select_blind	SELECTING_HAND	95	4	5	3	8	3000	4	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0
+T	7NPU2LVS	1	play	ROUND_EVAL	95	3	5	3	8	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0
+T	7NPU2LVS	1	cash_out	SHOP	107	4	5	3	8	0	0	j_ride_the_bus:-:6:0:0:0;c_jupiter:-:3:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0
+T	7NPU2LVS	1	set_dollars:100	SHOP	100	4	5	3	8	0	0	j_ride_the_bus:-:6:0:0:0;c_jupiter:-:3:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0
+T	7NPU2LVS	1	buy_joker:0	SHOP	94	4	5	3	8	0	0	c_jupiter:-:3:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	1	end_shop	BLIND_SELECT	94	4	5	3	8	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	1	select_blind	SELECTING_HAND	94	4	5	3	9	4000	5	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	1	play	ROUND_EVAL	94	3	5	4	9	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	1	cash_out	SHOP	107	4	5	4	9	0	0	j_stencil:-:8:0:0:0;j_scary_face:-:4:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	1	set_dollars:100	SHOP	100	4	5	4	9	0	0	j_stencil:-:8:0:0:0;j_scary_face:-:4:0:0:0	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	1	end_shop	BLIND_SELECT	100	4	5	4	9	0	0	-	j_walkie_talkie:-:2:0:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:0:0:0:0:0;j_lusty_joker:-:2:0:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	4	start	BLIND_SELECT	4	4	4	1	0	0	0	-	-
+T	7NPU2LVS	4	select_blind	SELECTING_HAND	4	4	4	1	1	300	0	-	-
+T	7NPU2LVS	4	play	ROUND_EVAL	4	3	4	1	1	0	0	-	-
+T	7NPU2LVS	4	cash_out	SHOP	7	4	4	1	1	0	0	c_justice:-:3:0:0:0;c_empress:-:3:0:0:0	-
+T	7NPU2LVS	4	set_dollars:100	SHOP	100	4	4	1	1	0	0	c_justice:-:3:0:0:0;c_empress:-:3:0:0:0	-
+T	7NPU2LVS	4	end_shop	BLIND_SELECT	100	4	4	1	1	0	0	-	-
+T	7NPU2LVS	4	select_blind	SELECTING_HAND	100	4	4	1	2	450	4	-	-
+T	7NPU2LVS	4	play	ROUND_EVAL	100	3	4	1	2	0	0	-	-
+T	7NPU2LVS	4	cash_out	SHOP	112	4	4	1	2	0	0	j_greedy_joker:-:5:1:0:0;j_walkie_talkie:-:4:1:0:0	-
+T	7NPU2LVS	4	set_dollars:100	SHOP	100	4	4	1	2	0	0	j_greedy_joker:-:5:1:0:0;j_walkie_talkie:-:4:1:0:0	-
+T	7NPU2LVS	4	buy_joker:1	SHOP	96	4	4	1	2	0	0	j_greedy_joker:-:5:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	end_shop	BLIND_SELECT	96	4	4	1	2	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	select_blind	SELECTING_HAND	96	4	4	1	3	600	5	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	play	ROUND_EVAL	96	3	4	2	3	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	cash_out	SHOP	109	4	4	2	3	0	0	c_justice:-:3:0:0:0;j_mail:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	set_dollars:100	SHOP	100	4	4	2	3	0	0	c_justice:-:3:0:0:0;j_mail:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	end_shop	BLIND_SELECT	100	4	4	2	3	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	select_blind	SELECTING_HAND	100	4	4	2	4	900	0	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	play	ROUND_EVAL	100	3	4	2	4	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	cash_out	SHOP	108	4	4	2	4	0	0	j_blue_joker:-:5:0:0:0;j_half:-:5:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	set_dollars:100	SHOP	100	4	4	2	4	0	0	j_blue_joker:-:5:0:0:0;j_half:-:5:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	4	buy_joker:1	SHOP	95	4	4	2	4	0	0	j_blue_joker:-:5:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	4	end_shop	BLIND_SELECT	95	4	4	2	4	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	4	select_blind	SELECTING_HAND	95	4	4	2	5	1350	4	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	4	play	ROUND_EVAL	95	3	4	2	5	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	4	cash_out	SHOP	107	4	4	2	5	0	0	c_mars:-:3:0:0:0;j_drunkard:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	4	set_dollars:100	SHOP	100	4	4	2	5	0	0	c_mars:-:3:0:0:0;j_drunkard:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	4	buy_joker:1	SHOP	96	4	5	2	5	0	0	c_mars:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	end_shop	BLIND_SELECT	96	4	5	2	5	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	select_blind	SELECTING_HAND	96	4	5	2	6	1800	5	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	play	ROUND_EVAL	96	3	5	3	6	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	cash_out	SHOP	109	4	5	3	6	0	0	c_fool:-:3:0:0:0;c_chariot:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	set_dollars:100	SHOP	100	4	5	3	6	0	0	c_fool:-:3:0:0:0;c_chariot:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	end_shop	BLIND_SELECT	100	4	5	3	6	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	select_blind	SELECTING_HAND	100	4	5	3	7	2600	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	play	ROUND_EVAL	100	3	5	3	7	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	cash_out	SHOP	108	4	5	3	7	0	0	j_lusty_joker:-:5:1:0:0;c_venus:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	set_dollars:100	SHOP	100	4	5	3	7	0	0	j_lusty_joker:-:5:1:0:0;c_venus:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	4	buy_joker:0	SHOP	95	4	5	3	7	0	0	c_venus:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	4	end_shop	BLIND_SELECT	95	4	5	3	7	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	4	select_blind	SELECTING_HAND	95	4	5	3	8	3900	4	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	4	play	ROUND_EVAL	95	3	5	3	8	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	4	cash_out	SHOP	107	4	5	3	8	0	0	j_ride_the_bus:-:6:0:0:0;c_jupiter:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	4	set_dollars:100	SHOP	100	4	5	3	8	0	0	j_ride_the_bus:-:6:0:0:0;c_jupiter:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	4	buy_joker:0	SHOP	94	4	5	3	8	0	0	c_jupiter:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	4	end_shop	BLIND_SELECT	94	4	5	3	8	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	4	select_blind	SELECTING_HAND	94	4	5	3	9	5200	5	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	4	play	ROUND_EVAL	94	3	5	4	9	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	4	cash_out	SHOP	107	4	5	4	9	0	0	j_stencil:-:8:0:0:0;j_scary_face:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	4	set_dollars:100	SHOP	100	4	5	4	9	0	0	j_stencil:-:8:0:0:0;j_scary_face:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	4	end_shop	BLIND_SELECT	100	4	5	4	9	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	7	start	BLIND_SELECT	4	4	3	1	0	0	0	-	-
+T	7NPU2LVS	7	select_blind	SELECTING_HAND	4	4	3	1	1	300	0	-	-
+T	7NPU2LVS	7	play	ROUND_EVAL	4	3	3	1	1	0	0	-	-
+T	7NPU2LVS	7	cash_out	SHOP	7	4	3	1	1	0	0	c_justice:-:3:0:0:0;c_empress:-:3:0:0:0	-
+T	7NPU2LVS	7	set_dollars:100	SHOP	100	4	3	1	1	0	0	c_justice:-:3:0:0:0;c_empress:-:3:0:0:0	-
+T	7NPU2LVS	7	end_shop	BLIND_SELECT	100	4	3	1	1	0	0	-	-
+T	7NPU2LVS	7	select_blind	SELECTING_HAND	100	4	3	1	2	450	4	-	-
+T	7NPU2LVS	7	play	ROUND_EVAL	100	3	3	1	2	0	0	-	-
+T	7NPU2LVS	7	cash_out	SHOP	112	4	3	1	2	0	0	j_greedy_joker:-:5:1:0:0;j_walkie_talkie:-:4:1:0:0	-
+T	7NPU2LVS	7	set_dollars:100	SHOP	100	4	3	1	2	0	0	j_greedy_joker:-:5:1:0:0;j_walkie_talkie:-:4:1:0:0	-
+T	7NPU2LVS	7	buy_joker:1	SHOP	96	4	3	1	2	0	0	j_greedy_joker:-:5:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	end_shop	BLIND_SELECT	96	4	3	1	2	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	select_blind	SELECTING_HAND	96	4	3	1	3	600	5	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	play	ROUND_EVAL	96	3	3	2	3	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	cash_out	SHOP	109	4	3	2	3	0	0	c_justice:-:3:0:0:0;j_mail:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	set_dollars:100	SHOP	100	4	3	2	3	0	0	c_justice:-:3:0:0:0;j_mail:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	end_shop	BLIND_SELECT	100	4	3	2	3	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	select_blind	SELECTING_HAND	100	4	3	2	4	1000	0	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	play	ROUND_EVAL	100	3	3	2	4	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	cash_out	SHOP	108	4	3	2	4	0	0	j_blue_joker:-:5:0:1:0;j_half:-:5:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	set_dollars:100	SHOP	100	4	3	2	4	0	0	j_blue_joker:-:5:0:1:0;j_half:-:5:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0
+T	7NPU2LVS	7	buy_joker:1	SHOP	95	4	3	2	4	0	0	j_blue_joker:-:5:0:1:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	7	end_shop	BLIND_SELECT	95	4	3	2	4	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	7	select_blind	SELECTING_HAND	95	4	3	2	5	1500	4	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	7	play	ROUND_EVAL	95	3	3	2	5	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	7	cash_out	SHOP	107	4	3	2	5	0	0	c_mars:-:3:0:0:0;j_drunkard:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	7	set_dollars:100	SHOP	100	4	3	2	5	0	0	c_mars:-:3:0:0:0;j_drunkard:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	7	buy_joker:1	SHOP	96	4	4	2	5	0	0	c_mars:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	end_shop	BLIND_SELECT	96	4	4	2	5	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	select_blind	SELECTING_HAND	96	4	4	2	6	2000	5	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	play	ROUND_EVAL	96	3	4	3	6	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	cash_out	SHOP	109	4	4	3	6	0	0	c_fool:-:3:0:0:0;c_chariot:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	set_dollars:100	SHOP	100	4	4	3	6	0	0	c_fool:-:3:0:0:0;c_chariot:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	end_shop	BLIND_SELECT	100	4	4	3	6	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	select_blind	SELECTING_HAND	100	4	4	3	7	3200	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	play	ROUND_EVAL	100	3	4	3	7	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	cash_out	SHOP	108	4	4	3	7	0	0	j_lusty_joker:-:5:1:0:0;c_venus:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	set_dollars:100	SHOP	100	4	4	3	7	0	0	j_lusty_joker:-:5:1:0:0;c_venus:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	7	buy_joker:0	SHOP	95	4	4	3	7	0	0	c_venus:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	7	end_shop	BLIND_SELECT	95	4	4	3	7	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	7	select_blind	SELECTING_HAND	95	4	4	3	8	4800	4	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	7	play	ROUND_EVAL	95	3	4	3	8	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	7	cash_out	SHOP	107	4	4	3	8	0	0	j_ride_the_bus:-:6:0:0:0;c_jupiter:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	7	set_dollars:100	SHOP	100	4	4	3	8	0	0	j_ride_the_bus:-:6:0:0:0;c_jupiter:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0
+T	7NPU2LVS	7	buy_joker:0	SHOP	94	4	4	3	8	0	0	c_jupiter:-:3:0:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	7	end_shop	BLIND_SELECT	94	4	4	3	8	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	7	select_blind	SELECTING_HAND	94	4	4	3	9	6400	5	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	7	play	ROUND_EVAL	94	3	4	4	9	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	7	cash_out	SHOP	107	4	4	4	9	0	0	j_stencil:-:8:0:0:0;j_scary_face:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	7	set_dollars:100	SHOP	100	4	4	4	9	0	0	j_stencil:-:8:0:0:0;j_scary_face:-:4:1:0:0	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	7	end_shop	BLIND_SELECT	100	4	4	4	9	0	0	-	j_walkie_talkie:-:2:1:0:0:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:2:1:0:0:0:0;j_ride_the_bus:-:3:0:0:0:0:0
+T	7NPU2LVS	8	start	BLIND_SELECT	4	4	3	1	0	0	0	-	-
+T	7NPU2LVS	8	select_blind	SELECTING_HAND	4	4	3	1	1	300	0	-	-
+T	7NPU2LVS	8	play	ROUND_EVAL	4	3	3	1	1	0	0	-	-
+T	7NPU2LVS	8	cash_out	SHOP	7	4	3	1	1	0	0	c_justice:-:3:0:0:0;c_empress:-:3:0:0:0	-
+T	7NPU2LVS	8	set_dollars:100	SHOP	100	4	3	1	1	0	0	c_justice:-:3:0:0:0;c_empress:-:3:0:0:0	-
+T	7NPU2LVS	8	end_shop	BLIND_SELECT	100	4	3	1	1	0	0	-	-
+T	7NPU2LVS	8	select_blind	SELECTING_HAND	100	4	3	1	2	450	4	-	-
+T	7NPU2LVS	8	play	ROUND_EVAL	100	3	3	1	2	0	0	-	-
+T	7NPU2LVS	8	cash_out	SHOP	112	4	3	1	2	0	0	j_greedy_joker:-:5:1:0:0;j_walkie_talkie:-:1:1:0:1	-
+T	7NPU2LVS	8	set_dollars:100	SHOP	100	4	3	1	2	0	0	j_greedy_joker:-:5:1:0:0;j_walkie_talkie:-:1:1:0:1	-
+T	7NPU2LVS	8	buy_joker:1	SHOP	99	4	3	1	2	0	0	j_greedy_joker:-:5:1:0:0	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	end_shop	BLIND_SELECT	99	4	3	1	2	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	select_blind	SELECTING_HAND	99	4	3	1	3	600	5	-	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	play	ROUND_EVAL	96	3	3	2	3	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	cash_out	SHOP	109	4	3	2	3	0	0	c_justice:-:3:0:0:0;j_mail:-:4:1:0:0	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	set_dollars:100	SHOP	100	4	3	2	3	0	0	c_justice:-:3:0:0:0;j_mail:-:4:1:0:0	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	end_shop	BLIND_SELECT	100	4	3	2	3	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	select_blind	SELECTING_HAND	100	4	3	2	4	1000	0	-	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	play	ROUND_EVAL	97	3	3	2	4	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	cash_out	SHOP	105	4	3	2	4	0	0	j_blue_joker:-:5:0:1:0;j_half:-:5:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	set_dollars:100	SHOP	100	4	3	2	4	0	0	j_blue_joker:-:5:0:1:0;j_half:-:5:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0
+T	7NPU2LVS	8	buy_joker:1	SHOP	95	4	3	2	4	0	0	j_blue_joker:-:5:0:1:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	8	end_shop	BLIND_SELECT	95	4	3	2	4	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	8	select_blind	SELECTING_HAND	95	4	3	2	5	1500	4	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	8	play	ROUND_EVAL	92	3	3	2	5	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	8	cash_out	SHOP	104	4	3	2	5	0	0	c_mars:-:3:0:0:0;j_drunkard:-:4:1:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	8	set_dollars:100	SHOP	100	4	3	2	5	0	0	c_mars:-:3:0:0:0;j_drunkard:-:4:1:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0
+T	7NPU2LVS	8	buy_joker:1	SHOP	96	4	4	2	5	0	0	c_mars:-:3:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	end_shop	BLIND_SELECT	96	4	4	2	5	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	select_blind	SELECTING_HAND	96	4	4	2	6	2000	5	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	play	ROUND_EVAL	93	3	4	3	6	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	cash_out	SHOP	106	4	4	3	6	0	0	c_fool:-:3:0:0:0;c_chariot:-:3:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	set_dollars:100	SHOP	100	4	4	3	6	0	0	c_fool:-:3:0:0:0;c_chariot:-:3:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	end_shop	BLIND_SELECT	100	4	4	3	6	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	select_blind	SELECTING_HAND	100	4	4	3	7	3200	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	play	ROUND_EVAL	97	3	4	3	7	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	cash_out	SHOP	105	4	4	3	7	0	0	j_lusty_joker:-:1:1:0:1;c_venus:-:3:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	set_dollars:100	SHOP	100	4	4	3	7	0	0	j_lusty_joker:-:1:1:0:1;c_venus:-:3:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0
+T	7NPU2LVS	8	buy_joker:0	SHOP	99	4	4	3	7	0	0	c_venus:-:3:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0
+T	7NPU2LVS	8	end_shop	BLIND_SELECT	99	4	4	3	7	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0
+T	7NPU2LVS	8	select_blind	SELECTING_HAND	99	4	4	3	8	4800	4	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0
+T	7NPU2LVS	8	play	ROUND_EVAL	93	3	4	3	8	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0
+T	7NPU2LVS	8	cash_out	SHOP	105	4	4	3	8	0	0	j_ride_the_bus:-:1:0:0:1;c_jupiter:-:3:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0
+T	7NPU2LVS	8	set_dollars:100	SHOP	100	4	4	3	8	0	0	j_ride_the_bus:-:1:0:0:1;c_jupiter:-:3:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0
+T	7NPU2LVS	8	buy_joker:0	SHOP	99	4	4	3	8	0	0	c_jupiter:-:3:0:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0;j_ride_the_bus:-:1:0:0:1:0:0
+T	7NPU2LVS	8	end_shop	BLIND_SELECT	99	4	4	3	8	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0;j_ride_the_bus:-:1:0:0:1:0:0
+T	7NPU2LVS	8	select_blind	SELECTING_HAND	99	4	4	3	9	6400	5	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0;j_ride_the_bus:-:1:0:0:1:0:0
+T	7NPU2LVS	8	play	ROUND_EVAL	90	3	4	4	9	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0;j_ride_the_bus:-:1:0:0:1:0:0
+T	7NPU2LVS	8	cash_out	SHOP	103	4	4	4	9	0	0	j_stencil:-:8:0:0:0;j_scary_face:-:4:1:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0;j_ride_the_bus:-:1:0:0:1:0:0
+T	7NPU2LVS	8	set_dollars:100	SHOP	100	4	4	4	9	0	0	j_stencil:-:8:0:0:0;j_scary_face:-:4:1:0:0	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0;j_ride_the_bus:-:1:0:0:1:0:0
+T	7NPU2LVS	8	end_shop	BLIND_SELECT	100	4	4	4	9	0	0	-	j_walkie_talkie:-:1:1:0:1:0:0;j_half:-:2:0:0:0:0:0;j_drunkard:-:2:1:0:0:0:0;j_lusty_joker:-:1:1:0:1:0:0;j_ride_the_bus:-:1:0:0:1:0:0
+T	ALEEB7HB	1	start	BLIND_SELECT	4	4	4	1	0	0	0	-	-
+T	ALEEB7HB	1	select_blind	SELECTING_HAND	4	4	4	1	1	300	3	-	-
+T	ALEEB7HB	1	play	ROUND_EVAL	4	3	4	1	1	0	0	-	-
+T	ALEEB7HB	1	cash_out	SHOP	10	4	4	1	1	0	0	j_dna:-:8:0:0:0;c_death:-:3:0:0:0	-
+T	ALEEB7HB	1	set_dollars:100	SHOP	100	4	4	1	1	0	0	j_dna:-:8:0:0:0;c_death:-:3:0:0:0	-
+T	ALEEB7HB	1	end_shop	BLIND_SELECT	100	4	4	1	1	0	0	-	-
+T	ALEEB7HB	1	select_blind	SELECTING_HAND	100	4	4	1	2	450	4	-	-
+T	ALEEB7HB	1	play	ROUND_EVAL	100	3	4	1	2	0	0	-	-
+T	ALEEB7HB	1	cash_out	SHOP	112	4	4	1	2	0	0	j_luchador:-:5:0:0:0;j_banner:-:5:0:0:0	-
+T	ALEEB7HB	1	set_dollars:100	SHOP	100	4	4	1	2	0	0	j_luchador:-:5:0:0:0;j_banner:-:5:0:0:0	-
+T	ALEEB7HB	1	buy_joker:1	SHOP	95	4	4	1	2	0	0	j_luchador:-:5:0:0:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	1	end_shop	BLIND_SELECT	95	4	4	1	2	0	0	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	1	select_blind	SELECTING_HAND	95	4	4	1	3	600	5	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	1	play	ROUND_EVAL	95	3	4	2	3	0	0	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	1	cash_out	SHOP	108	4	4	2	3	0	0	j_gift:-:6:0:0:0;j_mad:-:4:0:0:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	1	set_dollars:100	SHOP	100	4	4	2	3	0	0	j_gift:-:6:0:0:0;j_mad:-:4:0:0:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	1	buy_joker:1	SHOP	96	4	4	2	3	0	0	j_gift:-:6:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	end_shop	BLIND_SELECT	96	4	4	2	3	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	select_blind	SELECTING_HAND	96	4	4	2	4	800	3	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	play	ROUND_EVAL	96	3	4	2	4	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	cash_out	SHOP	107	4	4	2	4	0	0	c_mars:-:3:0:0:0;j_campfire:-:9:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	set_dollars:100	SHOP	100	4	4	2	4	0	0	c_mars:-:3:0:0:0;j_campfire:-:9:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	end_shop	BLIND_SELECT	100	4	4	2	4	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	select_blind	SELECTING_HAND	100	4	4	2	5	1200	4	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	play	ROUND_EVAL	100	3	4	2	5	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	cash_out	SHOP	112	4	4	2	5	0	0	c_world:-:3:0:0:0;j_stencil:-:8:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	set_dollars:100	SHOP	100	4	4	2	5	0	0	c_world:-:3:0:0:0;j_stencil:-:8:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	end_shop	BLIND_SELECT	100	4	4	2	5	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	select_blind	SELECTING_HAND	100	4	4	2	6	1600	5	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	play	ROUND_EVAL	100	3	4	3	6	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	cash_out	SHOP	113	4	4	3	6	0	0	c_mars:-:3:0:0:0;j_smiley:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	set_dollars:100	SHOP	100	4	4	3	6	0	0	c_mars:-:3:0:0:0;j_smiley:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0
+T	ALEEB7HB	1	buy_joker:1	SHOP	96	4	4	3	6	0	0	c_mars:-:3:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	1	end_shop	BLIND_SELECT	96	4	4	3	6	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	1	select_blind	SELECTING_HAND	96	4	4	3	7	2000	3	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	1	play	ROUND_EVAL	96	3	4	3	7	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	1	cash_out	SHOP	107	4	4	3	7	0	0	j_golden:-:6:0:0:0;j_blue_joker:-:5:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	1	set_dollars:100	SHOP	100	4	4	3	7	0	0	j_golden:-:6:0:0:0;j_blue_joker:-:5:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	1	buy_joker:0	SHOP	94	4	4	3	7	0	0	j_blue_joker:-:5:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	end_shop	BLIND_SELECT	94	4	4	3	7	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	select_blind	SELECTING_HAND	94	4	4	3	8	3000	4	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	play	ROUND_EVAL	94	3	4	3	8	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	cash_out	SHOP	110	4	4	3	8	0	0	j_card_sharp:-:6:0:0:0;j_todo_list:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	set_dollars:100	SHOP	100	4	4	3	8	0	0	j_card_sharp:-:6:0:0:0;j_todo_list:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	end_shop	BLIND_SELECT	100	4	4	3	8	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	select_blind	SELECTING_HAND	100	4	4	3	9	4000	5	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	play	ROUND_EVAL	100	3	4	4	9	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	cash_out	SHOP	117	4	4	4	9	0	0	c_emperor:-:3:0:0:0;j_zany:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	set_dollars:100	SHOP	100	4	4	4	9	0	0	c_emperor:-:3:0:0:0;j_zany:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0
+T	ALEEB7HB	1	buy_joker:1	SHOP	96	4	4	4	9	0	0	c_emperor:-:3:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0;j_zany:-:2:0:0:0:0:0
+T	ALEEB7HB	1	end_shop	BLIND_SELECT	96	4	4	4	9	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:0:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:0:0:0:0:0;j_zany:-:2:0:0:0:0:0
+T	ALEEB7HB	4	start	BLIND_SELECT	4	4	4	1	0	0	0	-	-
+T	ALEEB7HB	4	select_blind	SELECTING_HAND	4	4	4	1	1	300	0	-	-
+T	ALEEB7HB	4	play	ROUND_EVAL	4	3	4	1	1	0	0	-	-
+T	ALEEB7HB	4	cash_out	SHOP	7	4	4	1	1	0	0	j_dna:-:8:0:0:0;c_death:-:3:0:0:0	-
+T	ALEEB7HB	4	set_dollars:100	SHOP	100	4	4	1	1	0	0	j_dna:-:8:0:0:0;c_death:-:3:0:0:0	-
+T	ALEEB7HB	4	end_shop	BLIND_SELECT	100	4	4	1	1	0	0	-	-
+T	ALEEB7HB	4	select_blind	SELECTING_HAND	100	4	4	1	2	450	4	-	-
+T	ALEEB7HB	4	play	ROUND_EVAL	100	3	4	1	2	0	0	-	-
+T	ALEEB7HB	4	cash_out	SHOP	112	4	4	1	2	0	0	j_luchador:-:5:0:0:0;j_banner:-:5:0:0:0	-
+T	ALEEB7HB	4	set_dollars:100	SHOP	100	4	4	1	2	0	0	j_luchador:-:5:0:0:0;j_banner:-:5:0:0:0	-
+T	ALEEB7HB	4	buy_joker:1	SHOP	95	4	4	1	2	0	0	j_luchador:-:5:0:0:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	4	end_shop	BLIND_SELECT	95	4	4	1	2	0	0	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	4	select_blind	SELECTING_HAND	95	4	4	1	3	600	5	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	4	play	ROUND_EVAL	95	3	4	2	3	0	0	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	4	cash_out	SHOP	108	4	4	2	3	0	0	j_gift:-:6:0:0:0;j_mad:-:4:1:0:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	4	set_dollars:100	SHOP	100	4	4	2	3	0	0	j_gift:-:6:0:0:0;j_mad:-:4:1:0:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	4	buy_joker:1	SHOP	96	4	4	2	3	0	0	j_gift:-:6:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	end_shop	BLIND_SELECT	96	4	4	2	3	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	select_blind	SELECTING_HAND	96	4	4	2	4	900	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	play	ROUND_EVAL	96	3	4	2	4	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	cash_out	SHOP	104	4	4	2	4	0	0	c_mars:-:3:0:0:0;j_campfire:-:9:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	set_dollars:100	SHOP	100	4	4	2	4	0	0	c_mars:-:3:0:0:0;j_campfire:-:9:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	end_shop	BLIND_SELECT	100	4	4	2	4	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	select_blind	SELECTING_HAND	100	4	4	2	5	1350	4	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	play	ROUND_EVAL	100	3	4	2	5	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	cash_out	SHOP	112	4	4	2	5	0	0	c_world:-:3:0:0:0;j_stencil:-:8:1:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	set_dollars:100	SHOP	100	4	4	2	5	0	0	c_world:-:3:0:0:0;j_stencil:-:8:1:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	end_shop	BLIND_SELECT	100	4	4	2	5	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	select_blind	SELECTING_HAND	100	4	4	2	6	1800	5	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	play	ROUND_EVAL	100	3	4	3	6	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	cash_out	SHOP	113	4	4	3	6	0	0	c_mars:-:3:0:0:0;j_smiley:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	set_dollars:100	SHOP	100	4	4	3	6	0	0	c_mars:-:3:0:0:0;j_smiley:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	4	buy_joker:1	SHOP	96	4	4	3	6	0	0	c_mars:-:3:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	4	end_shop	BLIND_SELECT	96	4	4	3	6	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	4	select_blind	SELECTING_HAND	96	4	4	3	7	2600	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	4	play	ROUND_EVAL	96	3	4	3	7	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	4	cash_out	SHOP	104	4	4	3	7	0	0	j_golden:-:6:1:0:0;j_blue_joker:-:5:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	4	set_dollars:100	SHOP	100	4	4	3	7	0	0	j_golden:-:6:1:0:0;j_blue_joker:-:5:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0
+T	ALEEB7HB	4	buy_joker:0	SHOP	94	4	4	3	7	0	0	j_blue_joker:-:5:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	end_shop	BLIND_SELECT	94	4	4	3	7	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	select_blind	SELECTING_HAND	94	4	4	3	8	3900	4	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	play	ROUND_EVAL	94	3	4	3	8	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	cash_out	SHOP	110	4	4	3	8	0	0	j_card_sharp:-:6:0:0:0;j_todo_list:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	set_dollars:100	SHOP	100	4	4	3	8	0	0	j_card_sharp:-:6:0:0:0;j_todo_list:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	end_shop	BLIND_SELECT	100	4	4	3	8	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	select_blind	SELECTING_HAND	100	4	4	3	9	5200	5	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	play	ROUND_EVAL	100	3	4	4	9	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	cash_out	SHOP	117	4	4	4	9	0	0	c_emperor:-:3:0:0:0;j_zany:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	set_dollars:100	SHOP	100	4	4	4	9	0	0	c_emperor:-:3:0:0:0;j_zany:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	4	buy_joker:1	SHOP	96	4	4	4	9	0	0	c_emperor:-:3:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0;j_zany:-:2:0:0:0:0:0
+T	ALEEB7HB	4	end_shop	BLIND_SELECT	96	4	4	4	9	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:0:0:0:0;j_golden:-:3:1:0:0:0:0;j_zany:-:2:0:0:0:0:0
+T	ALEEB7HB	7	start	BLIND_SELECT	4	4	3	1	0	0	0	-	-
+T	ALEEB7HB	7	select_blind	SELECTING_HAND	4	4	3	1	1	300	0	-	-
+T	ALEEB7HB	7	play	ROUND_EVAL	4	3	3	1	1	0	0	-	-
+T	ALEEB7HB	7	cash_out	SHOP	7	4	3	1	1	0	0	j_dna:-:8:0:1:0;c_death:-:3:0:0:0	-
+T	ALEEB7HB	7	set_dollars:100	SHOP	100	4	3	1	1	0	0	j_dna:-:8:0:1:0;c_death:-:3:0:0:0	-
+T	ALEEB7HB	7	end_shop	BLIND_SELECT	100	4	3	1	1	0	0	-	-
+T	ALEEB7HB	7	select_blind	SELECTING_HAND	100	4	3	1	2	450	4	-	-
+T	ALEEB7HB	7	play	ROUND_EVAL	100	3	3	1	2	0	0	-	-
+T	ALEEB7HB	7	cash_out	SHOP	112	4	3	1	2	0	0	j_luchador:-:5:0:1:0;j_banner:-:5:0:0:0	-
+T	ALEEB7HB	7	set_dollars:100	SHOP	100	4	3	1	2	0	0	j_luchador:-:5:0:1:0;j_banner:-:5:0:0:0	-
+T	ALEEB7HB	7	buy_joker:1	SHOP	95	4	3	1	2	0	0	j_luchador:-:5:0:1:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	7	end_shop	BLIND_SELECT	95	4	3	1	2	0	0	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	7	select_blind	SELECTING_HAND	95	4	3	1	3	600	5	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	7	play	ROUND_EVAL	95	3	3	2	3	0	0	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	7	cash_out	SHOP	108	4	3	2	3	0	0	j_gift:-:6:0:0:0;j_mad:-:4:1:0:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	7	set_dollars:100	SHOP	100	4	3	2	3	0	0	j_gift:-:6:0:0:0;j_mad:-:4:1:0:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	7	buy_joker:1	SHOP	96	4	3	2	3	0	0	j_gift:-:6:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	end_shop	BLIND_SELECT	96	4	3	2	3	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	select_blind	SELECTING_HAND	96	4	3	2	4	1000	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	play	ROUND_EVAL	96	3	3	2	4	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	cash_out	SHOP	104	4	3	2	4	0	0	c_mars:-:3:0:0:0;j_campfire:-:9:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	set_dollars:100	SHOP	100	4	3	2	4	0	0	c_mars:-:3:0:0:0;j_campfire:-:9:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	end_shop	BLIND_SELECT	100	4	3	2	4	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	select_blind	SELECTING_HAND	100	4	3	2	5	1500	4	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	play	ROUND_EVAL	100	3	3	2	5	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	cash_out	SHOP	112	4	3	2	5	0	0	c_world:-:3:0:0:0;j_stencil:-:8:1:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	set_dollars:100	SHOP	100	4	3	2	5	0	0	c_world:-:3:0:0:0;j_stencil:-:8:1:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	end_shop	BLIND_SELECT	100	4	3	2	5	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	select_blind	SELECTING_HAND	100	4	3	2	6	2000	5	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	play	ROUND_EVAL	100	3	3	3	6	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	cash_out	SHOP	113	4	3	3	6	0	0	c_mars:-:3:0:0:0;j_smiley:-:4:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	set_dollars:100	SHOP	100	4	3	3	6	0	0	c_mars:-:3:0:0:0;j_smiley:-:4:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	7	buy_joker:1	SHOP	96	4	3	3	6	0	0	c_mars:-:3:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:5:0
+T	ALEEB7HB	7	end_shop	BLIND_SELECT	96	4	3	3	6	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:5:0
+T	ALEEB7HB	7	select_blind	SELECTING_HAND	96	4	3	3	7	3200	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:5:0
+T	ALEEB7HB	7	play	ROUND_EVAL	96	3	3	3	7	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0
+T	ALEEB7HB	7	cash_out	SHOP	104	4	3	3	7	0	0	j_golden:-:6:1:0:0;j_blue_joker:-:5:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0
+T	ALEEB7HB	7	set_dollars:100	SHOP	100	4	3	3	7	0	0	j_golden:-:6:1:0:0;j_blue_joker:-:5:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0
+T	ALEEB7HB	7	buy_joker:0	SHOP	94	4	3	3	7	0	0	j_blue_joker:-:5:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	end_shop	BLIND_SELECT	94	4	3	3	7	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	select_blind	SELECTING_HAND	94	4	3	3	8	4800	4	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	play	ROUND_EVAL	94	3	3	3	8	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:3:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	cash_out	SHOP	110	4	3	3	8	0	0	j_card_sharp:-:6:0:1:0;j_todo_list:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:3:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	set_dollars:100	SHOP	100	4	3	3	8	0	0	j_card_sharp:-:6:0:1:0;j_todo_list:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:3:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	end_shop	BLIND_SELECT	100	4	3	3	8	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:3:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	select_blind	SELECTING_HAND	100	4	3	3	9	6400	5	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:3:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	play	ROUND_EVAL	100	3	3	4	9	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:2:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	cash_out	SHOP	117	4	3	4	9	0	0	c_emperor:-:3:0:0:0;j_zany:-:4:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:2:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	set_dollars:100	SHOP	100	4	3	4	9	0	0	c_emperor:-:3:0:0:0;j_zany:-:4:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:2:0;j_golden:-:3:1:0:0:0:0
+T	ALEEB7HB	7	buy_joker:1	SHOP	96	4	3	4	9	0	0	c_emperor:-:3:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:2:0;j_golden:-:3:1:0:0:0:0;j_zany:-:2:0:1:0:5:0
+T	ALEEB7HB	7	end_shop	BLIND_SELECT	96	4	3	4	9	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:2:0;j_golden:-:3:1:0:0:0:0;j_zany:-:2:0:1:0:5:0
+T	ALEEB7HB	8	start	BLIND_SELECT	4	4	3	1	0	0	0	-	-
+T	ALEEB7HB	8	select_blind	SELECTING_HAND	4	4	3	1	1	300	0	-	-
+T	ALEEB7HB	8	play	ROUND_EVAL	4	3	3	1	1	0	0	-	-
+T	ALEEB7HB	8	cash_out	SHOP	7	4	3	1	1	0	0	j_dna:-:1:0:1:1;c_death:-:3:0:0:0	-
+T	ALEEB7HB	8	set_dollars:100	SHOP	100	4	3	1	1	0	0	j_dna:-:1:0:1:1;c_death:-:3:0:0:0	-
+T	ALEEB7HB	8	end_shop	BLIND_SELECT	100	4	3	1	1	0	0	-	-
+T	ALEEB7HB	8	select_blind	SELECTING_HAND	100	4	3	1	2	450	4	-	-
+T	ALEEB7HB	8	play	ROUND_EVAL	100	3	3	1	2	0	0	-	-
+T	ALEEB7HB	8	cash_out	SHOP	112	4	3	1	2	0	0	j_luchador:-:5:0:1:0;j_banner:-:5:0:0:0	-
+T	ALEEB7HB	8	set_dollars:100	SHOP	100	4	3	1	2	0	0	j_luchador:-:5:0:1:0;j_banner:-:5:0:0:0	-
+T	ALEEB7HB	8	buy_joker:1	SHOP	95	4	3	1	2	0	0	j_luchador:-:5:0:1:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	8	end_shop	BLIND_SELECT	95	4	3	1	2	0	0	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	8	select_blind	SELECTING_HAND	95	4	3	1	3	600	5	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	8	play	ROUND_EVAL	95	3	3	2	3	0	0	-	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	8	cash_out	SHOP	108	4	3	2	3	0	0	j_gift:-:6:0:0:0;j_mad:-:4:1:0:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	8	set_dollars:100	SHOP	100	4	3	2	3	0	0	j_gift:-:6:0:0:0;j_mad:-:4:1:0:0	j_banner:-:2:0:0:0:0:0
+T	ALEEB7HB	8	buy_joker:1	SHOP	96	4	3	2	3	0	0	j_gift:-:6:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	end_shop	BLIND_SELECT	96	4	3	2	3	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	select_blind	SELECTING_HAND	96	4	3	2	4	1000	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	play	ROUND_EVAL	96	3	3	2	4	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	cash_out	SHOP	104	4	3	2	4	0	0	c_mars:-:3:0:0:0;j_campfire:-:1:0:0:1	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	set_dollars:100	SHOP	100	4	3	2	4	0	0	c_mars:-:3:0:0:0;j_campfire:-:1:0:0:1	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	end_shop	BLIND_SELECT	100	4	3	2	4	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	select_blind	SELECTING_HAND	100	4	3	2	5	1500	4	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	play	ROUND_EVAL	100	3	3	2	5	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	cash_out	SHOP	112	4	3	2	5	0	0	c_world:-:3:0:0:0;j_stencil:-:8:1:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	set_dollars:100	SHOP	100	4	3	2	5	0	0	c_world:-:3:0:0:0;j_stencil:-:8:1:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	end_shop	BLIND_SELECT	100	4	3	2	5	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	select_blind	SELECTING_HAND	100	4	3	2	6	2000	5	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	play	ROUND_EVAL	100	3	3	3	6	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	cash_out	SHOP	113	4	3	3	6	0	0	c_mars:-:3:0:0:0;j_smiley:-:4:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	set_dollars:100	SHOP	100	4	3	3	6	0	0	c_mars:-:3:0:0:0;j_smiley:-:4:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0
+T	ALEEB7HB	8	buy_joker:1	SHOP	96	4	3	3	6	0	0	c_mars:-:3:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:5:0
+T	ALEEB7HB	8	end_shop	BLIND_SELECT	96	4	3	3	6	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:5:0
+T	ALEEB7HB	8	select_blind	SELECTING_HAND	96	4	3	3	7	3200	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:5:0
+T	ALEEB7HB	8	play	ROUND_EVAL	96	3	3	3	7	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0
+T	ALEEB7HB	8	cash_out	SHOP	104	4	3	3	7	0	0	j_golden:-:1:1:0:1;j_blue_joker:-:5:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0
+T	ALEEB7HB	8	set_dollars:100	SHOP	100	4	3	3	7	0	0	j_golden:-:1:1:0:1;j_blue_joker:-:5:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0
+T	ALEEB7HB	8	buy_joker:0	SHOP	99	4	3	3	7	0	0	j_blue_joker:-:5:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	end_shop	BLIND_SELECT	99	4	3	3	7	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	select_blind	SELECTING_HAND	99	4	3	3	8	4800	4	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:4:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	play	ROUND_EVAL	96	3	3	3	8	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:3:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	cash_out	SHOP	112	4	3	3	8	0	0	j_card_sharp:-:6:0:1:0;j_todo_list:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:3:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	set_dollars:100	SHOP	100	4	3	3	8	0	0	j_card_sharp:-:6:0:1:0;j_todo_list:-:4:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:3:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	end_shop	BLIND_SELECT	100	4	3	3	8	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:3:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	select_blind	SELECTING_HAND	100	4	3	3	9	6400	5	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:3:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	play	ROUND_EVAL	97	3	3	4	9	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:2:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	cash_out	SHOP	114	4	3	4	9	0	0	c_emperor:-:3:0:0:0;j_zany:-:4:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:2:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	set_dollars:100	SHOP	100	4	3	4	9	0	0	c_emperor:-:3:0:0:0;j_zany:-:4:0:1:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:2:0;j_golden:-:1:1:0:1:0:0
+T	ALEEB7HB	8	buy_joker:1	SHOP	96	4	3	4	9	0	0	c_emperor:-:3:0:0:0	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:2:0;j_golden:-:1:1:0:1:0:0;j_zany:-:2:0:1:0:5:0
+T	ALEEB7HB	8	end_shop	BLIND_SELECT	96	4	3	4	9	0	0	-	j_banner:-:2:0:0:0:0:0;j_mad:-:2:1:0:0:0:0;j_smiley:-:2:0:1:0:2:0;j_golden:-:1:1:0:1:0:0;j_zany:-:2:0:1:0:5:0
+T	BALATRO1	1	start	BLIND_SELECT	4	4	4	1	0	0	0	-	-
+T	BALATRO1	1	select_blind	SELECTING_HAND	4	4	4	1	1	300	3	-	-
+T	BALATRO1	1	play	ROUND_EVAL	4	3	4	1	1	0	0	-	-
+T	BALATRO1	1	cash_out	SHOP	10	4	4	1	1	0	0	c_death:-:3:0:0:0;c_chariot:-:3:0:0:0	-
+T	BALATRO1	1	set_dollars:100	SHOP	100	4	4	1	1	0	0	c_death:-:3:0:0:0;c_chariot:-:3:0:0:0	-
+T	BALATRO1	1	end_shop	BLIND_SELECT	100	4	4	1	1	0	0	-	-
+T	BALATRO1	1	select_blind	SELECTING_HAND	100	4	4	1	2	450	4	-	-
+T	BALATRO1	1	play	ROUND_EVAL	100	3	4	1	2	0	0	-	-
+T	BALATRO1	1	cash_out	SHOP	112	4	4	1	2	0	0	c_neptune:-:3:0:0:0;j_zany:-:4:0:0:0	-
+T	BALATRO1	1	set_dollars:100	SHOP	100	4	4	1	2	0	0	c_neptune:-:3:0:0:0;j_zany:-:4:0:0:0	-
+T	BALATRO1	1	buy_joker:1	SHOP	96	4	4	1	2	0	0	c_neptune:-:3:0:0:0	j_zany:-:2:0:0:0:0:0
+T	BALATRO1	1	end_shop	BLIND_SELECT	96	4	4	1	2	0	0	-	j_zany:-:2:0:0:0:0:0
+T	BALATRO1	1	select_blind	SELECTING_HAND	96	4	4	1	3	600	5	-	j_zany:-:2:0:0:0:0:0
+T	BALATRO1	1	play	ROUND_EVAL	96	3	4	2	3	0	0	-	j_zany:-:2:0:0:0:0:0
+T	BALATRO1	1	cash_out	SHOP	109	4	4	2	3	0	0	j_odd_todd:-:4:0:0:0;j_joker:-:2:0:0:0	j_zany:-:2:0:0:0:0:0
+T	BALATRO1	1	set_dollars:100	SHOP	100	4	4	2	3	0	0	j_odd_todd:-:4:0:0:0;j_joker:-:2:0:0:0	j_zany:-:2:0:0:0:0:0
+T	BALATRO1	1	buy_joker:1	SHOP	98	4	4	2	3	0	0	j_odd_todd:-:4:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0
+T	BALATRO1	1	end_shop	BLIND_SELECT	98	4	4	2	3	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0
+T	BALATRO1	1	select_blind	SELECTING_HAND	98	4	4	2	4	800	3	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0
+T	BALATRO1	1	play	ROUND_EVAL	98	3	4	2	4	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0
+T	BALATRO1	1	cash_out	SHOP	109	4	4	2	4	0	0	j_scholar:-:4:0:0:0;c_earth:-:3:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0
+T	BALATRO1	1	set_dollars:100	SHOP	100	4	4	2	4	0	0	j_scholar:-:4:0:0:0;c_earth:-:3:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0
+T	BALATRO1	1	buy_joker:0	SHOP	96	4	4	2	4	0	0	c_earth:-:3:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	1	end_shop	BLIND_SELECT	96	4	4	2	4	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	1	select_blind	SELECTING_HAND	96	4	4	2	5	1200	4	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	1	play	ROUND_EVAL	96	3	4	2	5	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	1	cash_out	SHOP	108	4	4	2	5	0	0	j_credit_card:-:1:0:0:0;j_ramen:-:6:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	1	set_dollars:100	SHOP	100	4	4	2	5	0	0	j_credit_card:-:1:0:0:0;j_ramen:-:6:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	1	buy_joker:0	SHOP	99	4	4	2	5	0	0	j_ramen:-:6:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	end_shop	BLIND_SELECT	99	4	4	2	5	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	select_blind	SELECTING_HAND	99	4	4	2	6	3200	5	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	play	ROUND_EVAL	99	3	4	3	6	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	cash_out	SHOP	112	4	4	3	6	0	0	c_justice:-:3:0:0:0;j_red_card:-:5:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	set_dollars:100	SHOP	100	4	4	3	6	0	0	c_justice:-:3:0:0:0;j_red_card:-:5:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	end_shop	BLIND_SELECT	100	4	4	3	6	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	select_blind	SELECTING_HAND	100	4	4	3	7	2000	3	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	play	ROUND_EVAL	100	3	4	3	7	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	cash_out	SHOP	111	4	4	3	7	0	0	c_venus:-:3:0:0:0;j_mail:-:4:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	set_dollars:100	SHOP	100	4	4	3	7	0	0	c_venus:-:3:0:0:0;j_mail:-:4:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	end_shop	BLIND_SELECT	100	4	4	3	7	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	select_blind	SELECTING_HAND	100	4	4	3	8	3000	4	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	play	ROUND_EVAL	100	3	4	3	8	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	cash_out	SHOP	112	4	4	3	8	0	0	j_turtle_bean:-:6:0:0:0;j_business:-:4:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	set_dollars:100	SHOP	100	4	4	3	8	0	0	j_turtle_bean:-:6:0:0:0;j_business:-:4:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	1	buy_joker:1	SHOP	96	4	4	3	8	0	0	j_turtle_bean:-:6:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	1	end_shop	BLIND_SELECT	96	4	4	3	8	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	1	select_blind	SELECTING_HAND	96	4	4	3	9	4000	5	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	1	play	ROUND_EVAL	96	3	4	4	9	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	1	cash_out	SHOP	109	4	4	4	9	0	0	j_egg:-:4:0:0:0;c_hermit:-:3:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	1	set_dollars:100	SHOP	100	4	4	4	9	0	0	j_egg:-:4:0:0:0;c_hermit:-:3:0:0:0	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	1	end_shop	BLIND_SELECT	100	4	4	4	9	0	0	-	j_zany:-:2:0:0:0:0:0;j_joker:-:1:0:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	4	start	BLIND_SELECT	4	4	4	1	0	0	0	-	-
+T	BALATRO1	4	select_blind	SELECTING_HAND	4	4	4	1	1	300	0	-	-
+T	BALATRO1	4	play	ROUND_EVAL	4	3	4	1	1	0	0	-	-
+T	BALATRO1	4	cash_out	SHOP	7	4	4	1	1	0	0	c_death:-:3:0:0:0;c_chariot:-:3:0:0:0	-
+T	BALATRO1	4	set_dollars:100	SHOP	100	4	4	1	1	0	0	c_death:-:3:0:0:0;c_chariot:-:3:0:0:0	-
+T	BALATRO1	4	end_shop	BLIND_SELECT	100	4	4	1	1	0	0	-	-
+T	BALATRO1	4	select_blind	SELECTING_HAND	100	4	4	1	2	450	4	-	-
+T	BALATRO1	4	play	ROUND_EVAL	100	3	4	1	2	0	0	-	-
+T	BALATRO1	4	cash_out	SHOP	112	4	4	1	2	0	0	c_neptune:-:3:0:0:0;j_zany:-:4:1:0:0	-
+T	BALATRO1	4	set_dollars:100	SHOP	100	4	4	1	2	0	0	c_neptune:-:3:0:0:0;j_zany:-:4:1:0:0	-
+T	BALATRO1	4	buy_joker:1	SHOP	96	4	4	1	2	0	0	c_neptune:-:3:0:0:0	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	4	end_shop	BLIND_SELECT	96	4	4	1	2	0	0	-	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	4	select_blind	SELECTING_HAND	96	4	4	1	3	600	5	-	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	4	play	ROUND_EVAL	96	3	4	2	3	0	0	-	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	4	cash_out	SHOP	109	4	4	2	3	0	0	j_odd_todd:-:4:0:0:0;j_joker:-:2:1:0:0	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	4	set_dollars:100	SHOP	100	4	4	2	3	0	0	j_odd_todd:-:4:0:0:0;j_joker:-:2:1:0:0	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	4	buy_joker:1	SHOP	98	4	4	2	3	0	0	j_odd_todd:-:4:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	4	end_shop	BLIND_SELECT	98	4	4	2	3	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	4	select_blind	SELECTING_HAND	98	4	4	2	4	900	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	4	play	ROUND_EVAL	98	3	4	2	4	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	4	cash_out	SHOP	106	4	4	2	4	0	0	j_scholar:-:4:0:0:0;c_earth:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	4	set_dollars:100	SHOP	100	4	4	2	4	0	0	j_scholar:-:4:0:0:0;c_earth:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	4	buy_joker:0	SHOP	96	4	4	2	4	0	0	c_earth:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	4	end_shop	BLIND_SELECT	96	4	4	2	4	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	4	select_blind	SELECTING_HAND	96	4	4	2	5	1350	4	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	4	play	ROUND_EVAL	96	3	4	2	5	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	4	cash_out	SHOP	108	4	4	2	5	0	0	j_credit_card:-:1:0:0:0;j_ramen:-:6:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	4	set_dollars:100	SHOP	100	4	4	2	5	0	0	j_credit_card:-:1:0:0:0;j_ramen:-:6:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	4	buy_joker:0	SHOP	99	4	4	2	5	0	0	j_ramen:-:6:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	end_shop	BLIND_SELECT	99	4	4	2	5	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	select_blind	SELECTING_HAND	99	4	4	2	6	3600	5	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	play	ROUND_EVAL	99	3	4	3	6	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	cash_out	SHOP	112	4	4	3	6	0	0	c_justice:-:3:0:0:0;j_red_card:-:5:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	set_dollars:100	SHOP	100	4	4	3	6	0	0	c_justice:-:3:0:0:0;j_red_card:-:5:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	end_shop	BLIND_SELECT	100	4	4	3	6	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	select_blind	SELECTING_HAND	100	4	4	3	7	2600	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	play	ROUND_EVAL	100	3	4	3	7	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	cash_out	SHOP	108	4	4	3	7	0	0	c_venus:-:3:0:0:0;j_mail:-:4:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	set_dollars:100	SHOP	100	4	4	3	7	0	0	c_venus:-:3:0:0:0;j_mail:-:4:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	end_shop	BLIND_SELECT	100	4	4	3	7	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	select_blind	SELECTING_HAND	100	4	4	3	8	3900	4	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	play	ROUND_EVAL	100	3	4	3	8	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	cash_out	SHOP	112	4	4	3	8	0	0	j_turtle_bean:-:6:0:0:0;j_business:-:4:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	set_dollars:100	SHOP	100	4	4	3	8	0	0	j_turtle_bean:-:6:0:0:0;j_business:-:4:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	4	buy_joker:1	SHOP	96	4	4	3	8	0	0	j_turtle_bean:-:6:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	4	end_shop	BLIND_SELECT	96	4	4	3	8	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	4	select_blind	SELECTING_HAND	96	4	4	3	9	5200	5	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	4	play	ROUND_EVAL	96	3	4	4	9	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	4	cash_out	SHOP	109	4	4	4	9	0	0	j_egg:-:4:0:0:0;c_hermit:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	4	set_dollars:100	SHOP	100	4	4	4	9	0	0	j_egg:-:4:0:0:0;c_hermit:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	4	end_shop	BLIND_SELECT	100	4	4	4	9	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	7	start	BLIND_SELECT	4	4	3	1	0	0	0	-	-
+T	BALATRO1	7	select_blind	SELECTING_HAND	4	4	3	1	1	300	0	-	-
+T	BALATRO1	7	play	ROUND_EVAL	4	3	3	1	1	0	0	-	-
+T	BALATRO1	7	cash_out	SHOP	7	4	3	1	1	0	0	c_death:-:3:0:0:0;c_chariot:-:3:0:0:0	-
+T	BALATRO1	7	set_dollars:100	SHOP	100	4	3	1	1	0	0	c_death:-:3:0:0:0;c_chariot:-:3:0:0:0	-
+T	BALATRO1	7	end_shop	BLIND_SELECT	100	4	3	1	1	0	0	-	-
+T	BALATRO1	7	select_blind	SELECTING_HAND	100	4	3	1	2	450	4	-	-
+T	BALATRO1	7	play	ROUND_EVAL	100	3	3	1	2	0	0	-	-
+T	BALATRO1	7	cash_out	SHOP	112	4	3	1	2	0	0	c_neptune:-:3:0:0:0;j_zany:-:4:1:0:0	-
+T	BALATRO1	7	set_dollars:100	SHOP	100	4	3	1	2	0	0	c_neptune:-:3:0:0:0;j_zany:-:4:1:0:0	-
+T	BALATRO1	7	buy_joker:1	SHOP	96	4	3	1	2	0	0	c_neptune:-:3:0:0:0	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	7	end_shop	BLIND_SELECT	96	4	3	1	2	0	0	-	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	7	select_blind	SELECTING_HAND	96	4	3	1	3	600	5	-	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	7	play	ROUND_EVAL	96	3	3	2	3	0	0	-	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	7	cash_out	SHOP	109	4	3	2	3	0	0	j_odd_todd:-:4:0:1:0;j_joker:-:2:1:0:0	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	7	set_dollars:100	SHOP	100	4	3	2	3	0	0	j_odd_todd:-:4:0:1:0;j_joker:-:2:1:0:0	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	7	buy_joker:1	SHOP	98	4	3	2	3	0	0	j_odd_todd:-:4:0:1:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	7	end_shop	BLIND_SELECT	98	4	3	2	3	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	7	select_blind	SELECTING_HAND	98	4	3	2	4	1000	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	7	play	ROUND_EVAL	98	3	3	2	4	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	7	cash_out	SHOP	106	4	3	2	4	0	0	j_scholar:-:4:0:0:0;c_earth:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	7	set_dollars:100	SHOP	100	4	3	2	4	0	0	j_scholar:-:4:0:0:0;c_earth:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	7	buy_joker:0	SHOP	96	4	3	2	4	0	0	c_earth:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	7	end_shop	BLIND_SELECT	96	4	3	2	4	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	7	select_blind	SELECTING_HAND	96	4	3	2	5	1500	4	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	7	play	ROUND_EVAL	96	3	3	2	5	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	7	cash_out	SHOP	108	4	3	2	5	0	0	j_credit_card:-:1:0:0:0;j_ramen:-:6:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	7	set_dollars:100	SHOP	100	4	3	2	5	0	0	j_credit_card:-:1:0:0:0;j_ramen:-:6:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	7	buy_joker:0	SHOP	99	4	3	2	5	0	0	j_ramen:-:6:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	end_shop	BLIND_SELECT	99	4	3	2	5	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	select_blind	SELECTING_HAND	99	4	3	2	6	4000	5	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	play	ROUND_EVAL	99	3	3	3	6	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	cash_out	SHOP	112	4	3	3	6	0	0	c_justice:-:3:0:0:0;j_red_card:-:5:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	set_dollars:100	SHOP	100	4	3	3	6	0	0	c_justice:-:3:0:0:0;j_red_card:-:5:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	end_shop	BLIND_SELECT	100	4	3	3	6	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	select_blind	SELECTING_HAND	100	4	3	3	7	3200	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	play	ROUND_EVAL	100	3	3	3	7	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	cash_out	SHOP	108	4	3	3	7	0	0	c_venus:-:3:0:0:0;j_mail:-:4:0:1:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	set_dollars:100	SHOP	100	4	3	3	7	0	0	c_venus:-:3:0:0:0;j_mail:-:4:0:1:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	end_shop	BLIND_SELECT	100	4	3	3	7	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	select_blind	SELECTING_HAND	100	4	3	3	8	4800	4	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	play	ROUND_EVAL	100	3	3	3	8	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	cash_out	SHOP	112	4	3	3	8	0	0	j_turtle_bean:-:6:0:1:0;j_business:-:4:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	set_dollars:100	SHOP	100	4	3	3	8	0	0	j_turtle_bean:-:6:0:1:0;j_business:-:4:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	7	buy_joker:1	SHOP	96	4	3	3	8	0	0	j_turtle_bean:-:6:0:1:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	7	end_shop	BLIND_SELECT	96	4	3	3	8	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	7	select_blind	SELECTING_HAND	96	4	3	3	9	6400	5	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	7	play	ROUND_EVAL	96	3	3	4	9	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	7	cash_out	SHOP	109	4	3	4	9	0	0	j_egg:-:4:0:0:0;c_hermit:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	7	set_dollars:100	SHOP	100	4	3	4	9	0	0	j_egg:-:4:0:0:0;c_hermit:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	7	end_shop	BLIND_SELECT	100	4	3	4	9	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	8	start	BLIND_SELECT	4	4	3	1	0	0	0	-	-
+T	BALATRO1	8	select_blind	SELECTING_HAND	4	4	3	1	1	300	0	-	-
+T	BALATRO1	8	play	ROUND_EVAL	4	3	3	1	1	0	0	-	-
+T	BALATRO1	8	cash_out	SHOP	7	4	3	1	1	0	0	c_death:-:3:0:0:0;c_chariot:-:3:0:0:0	-
+T	BALATRO1	8	set_dollars:100	SHOP	100	4	3	1	1	0	0	c_death:-:3:0:0:0;c_chariot:-:3:0:0:0	-
+T	BALATRO1	8	end_shop	BLIND_SELECT	100	4	3	1	1	0	0	-	-
+T	BALATRO1	8	select_blind	SELECTING_HAND	100	4	3	1	2	450	4	-	-
+T	BALATRO1	8	play	ROUND_EVAL	100	3	3	1	2	0	0	-	-
+T	BALATRO1	8	cash_out	SHOP	112	4	3	1	2	0	0	c_neptune:-:3:0:0:0;j_zany:-:4:1:0:0	-
+T	BALATRO1	8	set_dollars:100	SHOP	100	4	3	1	2	0	0	c_neptune:-:3:0:0:0;j_zany:-:4:1:0:0	-
+T	BALATRO1	8	buy_joker:1	SHOP	96	4	3	1	2	0	0	c_neptune:-:3:0:0:0	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	8	end_shop	BLIND_SELECT	96	4	3	1	2	0	0	-	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	8	select_blind	SELECTING_HAND	96	4	3	1	3	600	5	-	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	8	play	ROUND_EVAL	96	3	3	2	3	0	0	-	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	8	cash_out	SHOP	109	4	3	2	3	0	0	j_odd_todd:-:4:0:1:0;j_joker:-:2:1:0:0	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	8	set_dollars:100	SHOP	100	4	3	2	3	0	0	j_odd_todd:-:4:0:1:0;j_joker:-:2:1:0:0	j_zany:-:2:1:0:0:0:0
+T	BALATRO1	8	buy_joker:1	SHOP	98	4	3	2	3	0	0	j_odd_todd:-:4:0:1:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	8	end_shop	BLIND_SELECT	98	4	3	2	3	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	8	select_blind	SELECTING_HAND	98	4	3	2	4	1000	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	8	play	ROUND_EVAL	98	3	3	2	4	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	8	cash_out	SHOP	106	4	3	2	4	0	0	j_scholar:-:4:0:0:0;c_earth:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	8	set_dollars:100	SHOP	100	4	3	2	4	0	0	j_scholar:-:4:0:0:0;c_earth:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0
+T	BALATRO1	8	buy_joker:0	SHOP	96	4	3	2	4	0	0	c_earth:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	8	end_shop	BLIND_SELECT	96	4	3	2	4	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	8	select_blind	SELECTING_HAND	96	4	3	2	5	1500	4	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	8	play	ROUND_EVAL	96	3	3	2	5	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	8	cash_out	SHOP	108	4	3	2	5	0	0	j_credit_card:-:1:0:0:0;j_ramen:-:6:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	8	set_dollars:100	SHOP	100	4	3	2	5	0	0	j_credit_card:-:1:0:0:0;j_ramen:-:6:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0
+T	BALATRO1	8	buy_joker:0	SHOP	99	4	3	2	5	0	0	j_ramen:-:6:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	end_shop	BLIND_SELECT	99	4	3	2	5	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	select_blind	SELECTING_HAND	99	4	3	2	6	4000	5	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	play	ROUND_EVAL	99	3	3	3	6	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	cash_out	SHOP	112	4	3	3	6	0	0	c_justice:-:3:0:0:0;j_red_card:-:5:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	set_dollars:100	SHOP	100	4	3	3	6	0	0	c_justice:-:3:0:0:0;j_red_card:-:5:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	end_shop	BLIND_SELECT	100	4	3	3	6	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	select_blind	SELECTING_HAND	100	4	3	3	7	3200	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	play	ROUND_EVAL	100	3	3	3	7	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	cash_out	SHOP	108	4	3	3	7	0	0	c_venus:-:3:0:0:0;j_mail:-:4:0:1:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	set_dollars:100	SHOP	100	4	3	3	7	0	0	c_venus:-:3:0:0:0;j_mail:-:4:0:1:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	end_shop	BLIND_SELECT	100	4	3	3	7	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	select_blind	SELECTING_HAND	100	4	3	3	8	4800	4	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	play	ROUND_EVAL	100	3	3	3	8	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	cash_out	SHOP	112	4	3	3	8	0	0	j_turtle_bean:-:6:0:1:0;j_business:-:4:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	set_dollars:100	SHOP	100	4	3	3	8	0	0	j_turtle_bean:-:6:0:1:0;j_business:-:4:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0
+T	BALATRO1	8	buy_joker:1	SHOP	96	4	3	3	8	0	0	j_turtle_bean:-:6:0:1:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	8	end_shop	BLIND_SELECT	96	4	3	3	8	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	8	select_blind	SELECTING_HAND	96	4	3	3	9	6400	5	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	8	play	ROUND_EVAL	96	3	3	4	9	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	8	cash_out	SHOP	109	4	3	4	9	0	0	j_egg:-:4:0:0:0;c_hermit:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	8	set_dollars:100	SHOP	100	4	3	4	9	0	0	j_egg:-:4:0:0:0;c_hermit:-:3:0:0:0	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0
+T	BALATRO1	8	end_shop	BLIND_SELECT	100	4	3	4	9	0	0	-	j_zany:-:2:1:0:0:0:0;j_joker:-:1:1:0:0:0:0;j_scholar:-:2:0:0:0:0:0;j_credit_card:-:1:0:0:0:0:0;j_business:-:2:0:0:0:0:0

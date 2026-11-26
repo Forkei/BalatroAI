@@ -1,0 +1,68 @@
+[package]
+name = "balatro-engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[features]
+# DIAGNOSTIC ONLY. Restores the pre-sort_id behavior of every random pick over
+# Jokers/consumables and of the Amber Acorn shuffle (slot order stands in for
+# creation order). Used to prove that the golden digest changes only where one
+# of those picks fired with slot order != creation order. Never ship with it.
+legacy_slot_order = []
+# DIAGNOSTIC ONLY. Thread-local log of every joker/consumable pick and whether
+# its creation-ordered pool differs from slot order (see src/pick_trace.rs).
+pick_trace = []
+# DIAGNOSTIC ONLY. Restores the pre-fix assignment of playing-card sort_ids for
+# Standard-pack / shop playing cards (at buy/pick time instead of when the pack
+# or shop is filled). Used to attribute golden-digest changes to that fix.
+legacy_playing_card_ids = []
+# DIAGNOSTIC ONLY. Restores the pre-tag-wave behavior: the 16 tags that used to
+# be silent no-ops (Uncommon, Rare, Negative, Foil, Holographic, Polychrome,
+# Charm, Meteor, Ethereal, Standard, Buffoon, Boss, Voucher, Coupon, D6,
+# Top-up) stay untouched on the tag list, and Observatory does nothing. Used to
+# prove the golden digest changes only in episodes that hold such a tag or the
+# Observatory voucher.
+legacy_tag_noops = []
+# DIAGNOSTIC ONLY. Restores the pre-"joker-branch sweep" behavior of every fix
+# made by that pass (Bootstraps inert, Matador never pays, Caino blind to
+# consumable destruction, The Wheel ignoring probabilities.normal, ...). Used to
+# prove the golden digest changes only where one of those fixes fired.
+legacy_sweep_fixes = []
+# DIAGNOSTIC ONLY. Restores the behavior before the adversarial-review fixes:
+# The Plant ignoring Pareidolia, boss card debuffs not refreshed after a joker
+# add/remove or a card base/ability change, a re-added Turtle Bean restoring the
+# full +5 hand size. Used to prove the golden digest and to show the teeth of
+# review_scenarios_full.tsv.
+legacy_review_fixes = ["legacy_review_plant_pareidolia", "legacy_review_debuff_refresh", "legacy_review_bean", "legacy_review_played_mark"]
+# ... each of the four review fixes on its own (attribution of a changed episode / recording):
+legacy_review_plant_pareidolia = []
+legacy_review_debuff_refresh = []
+legacy_review_bean = []
+legacy_review_played_mark = []
+# DIAGNOSTIC ONLY. Restores the behaviour before the hand-size-at-zero fix (the development log 29.24): the
+# hand size is floored at 0 at every change (what the old usize arithmetic did in a debug build; a release
+# build wrapped), a draw with a hand size of zero or less and an empty hand does not end the run, and a
+# disabled Manacle always draws two cards. Used to attribute a changed digest and to show the teeth of
+# tests/fixtures/handsize_scenarios_full.tsv.
+legacy_hand_size_fix = []
+# DIAGNOSTIC ONLY. Restores the behaviour before the cash-out hands fix (the development log 29.26, package 2):
+# `cash_out` restored `hands_left = round_resets.hands` without the `max(1, ...)` of button_callbacks.lua:2930
+# (reachable when round_resets.hands is 0: Golden Needle's single hand and a Hieroglyph).
+legacy_cash_out_hands = []
+# DIAGNOSTIC ONLY. Restores the behaviour before the Astronomer shop fix (the development log 29.26, package 2): a shop
+# opened while an Astronomer is held priced its Planet cards and Celestial packs normally (only a purchase or a
+# reroll re-priced them to 0).
+legacy_astronomer_shop = []
+# DIAGNOSTIC ONLY. Restores the behaviour before the empty-deal fix (the development log 29.26, package 4): a blind selected with no card
+# left in the deck (Fragile's shattered glass cards) left the player in SelectingHand with an empty hand instead of ending the round.
+legacy_empty_deal = []
+# the cash-out bonus of a joker the Crimson Heart debuffed on the last hand (29.26 Review): the old engine paid it
+legacy_crimson_dollars = []
+# Amber Acorn shuffles BEFORE the setting_blind joker pass (Ceremonial Dagger / Madness victims chosen after the shuffle; 29.26 Review)
+legacy_acorn_order = []
+# `blind.triggered` set by a debuffed scoring card in ANY blind (Matador under Double or Nothing; 29.26 Review)
+legacy_matador_debuff = []
+# the losing round of a run ends with the perishable tally counted down (29.28): the old engine skipped it
+legacy_gameover_ticks = []

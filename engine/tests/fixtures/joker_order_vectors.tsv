@@ -1,0 +1,1206 @@
+JO	1	addmul	j_joker+j_cavendish+j_jolly	H_9,S_9,H_5,S_2,C_7	2	Pair	728
+JO	2	addmul	j_joker+j_jolly+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1176
+JO	3	addmul	j_cavendish+j_joker+j_jolly	H_9,S_9,H_5,S_2,C_7	2	Pair	504
+JO	4	addmul	j_cavendish+j_jolly+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	504
+JO	5	addmul	j_jolly+j_joker+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1176
+JO	6	addmul	j_jolly+j_cavendish+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	952
+JO	7	copy_photo	j_blueprint+j_brainstorm+j_photograph+j_greedy_joker+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	330
+JO	8	copy_photo	j_blueprint+j_brainstorm+j_photograph+j_joker+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	330
+JO	9	copy_photo	j_blueprint+j_brainstorm+j_greedy_joker+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	420
+JO	10	copy_photo	j_blueprint+j_brainstorm+j_greedy_joker+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	420
+JO	11	copy_photo	j_blueprint+j_brainstorm+j_joker+j_photograph+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	330
+JO	12	copy_photo	j_blueprint+j_brainstorm+j_joker+j_greedy_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	420
+JO	13	copy_photo	j_blueprint+j_photograph+j_brainstorm+j_greedy_joker+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	690
+JO	14	copy_photo	j_blueprint+j_photograph+j_brainstorm+j_joker+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	690
+JO	15	copy_photo	j_blueprint+j_photograph+j_greedy_joker+j_brainstorm+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	780
+JO	16	copy_photo	j_blueprint+j_photograph+j_greedy_joker+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	780
+JO	17	copy_photo	j_blueprint+j_photograph+j_joker+j_brainstorm+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	690
+JO	18	copy_photo	j_blueprint+j_photograph+j_joker+j_greedy_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	780
+JO	19	copy_photo	j_blueprint+j_greedy_joker+j_brainstorm+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	780
+JO	20	copy_photo	j_blueprint+j_greedy_joker+j_brainstorm+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	780
+JO	21	copy_photo	j_blueprint+j_greedy_joker+j_photograph+j_brainstorm+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	690
+JO	22	copy_photo	j_blueprint+j_greedy_joker+j_photograph+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	690
+JO	23	copy_photo	j_blueprint+j_greedy_joker+j_joker+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	780
+JO	24	copy_photo	j_blueprint+j_greedy_joker+j_joker+j_photograph+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	690
+JO	25	copy_photo	j_blueprint+j_joker+j_brainstorm+j_photograph+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	26	copy_photo	j_blueprint+j_joker+j_brainstorm+j_greedy_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	660
+JO	27	copy_photo	j_blueprint+j_joker+j_photograph+j_brainstorm+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	28	copy_photo	j_blueprint+j_joker+j_photograph+j_greedy_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	29	copy_photo	j_blueprint+j_joker+j_greedy_joker+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	660
+JO	30	copy_photo	j_blueprint+j_joker+j_greedy_joker+j_photograph+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	660
+JO	31	copy_photo	j_brainstorm+j_blueprint+j_photograph+j_greedy_joker+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	32	copy_photo	j_brainstorm+j_blueprint+j_photograph+j_joker+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	33	copy_photo	j_brainstorm+j_blueprint+j_greedy_joker+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	600
+JO	34	copy_photo	j_brainstorm+j_blueprint+j_greedy_joker+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	600
+JO	35	copy_photo	j_brainstorm+j_blueprint+j_joker+j_photograph+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	36	copy_photo	j_brainstorm+j_blueprint+j_joker+j_greedy_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	37	copy_photo	j_brainstorm+j_photograph+j_blueprint+j_greedy_joker+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	420
+JO	38	copy_photo	j_brainstorm+j_photograph+j_blueprint+j_joker+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	39	copy_photo	j_brainstorm+j_photograph+j_greedy_joker+j_blueprint+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	40	copy_photo	j_brainstorm+j_photograph+j_greedy_joker+j_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	330
+JO	41	copy_photo	j_brainstorm+j_photograph+j_joker+j_blueprint+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	420
+JO	42	copy_photo	j_brainstorm+j_photograph+j_joker+j_greedy_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	330
+JO	43	copy_photo	j_brainstorm+j_greedy_joker+j_blueprint+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	44	copy_photo	j_brainstorm+j_greedy_joker+j_blueprint+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	45	copy_photo	j_brainstorm+j_greedy_joker+j_photograph+j_blueprint+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	46	copy_photo	j_brainstorm+j_greedy_joker+j_photograph+j_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	420
+JO	47	copy_photo	j_brainstorm+j_greedy_joker+j_joker+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	48	copy_photo	j_brainstorm+j_greedy_joker+j_joker+j_photograph+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	420
+JO	49	copy_photo	j_brainstorm+j_joker+j_blueprint+j_photograph+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	50	copy_photo	j_brainstorm+j_joker+j_blueprint+j_greedy_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	600
+JO	51	copy_photo	j_brainstorm+j_joker+j_photograph+j_blueprint+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	420
+JO	52	copy_photo	j_brainstorm+j_joker+j_photograph+j_greedy_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	330
+JO	53	copy_photo	j_brainstorm+j_joker+j_greedy_joker+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	54	copy_photo	j_brainstorm+j_joker+j_greedy_joker+j_photograph+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	420
+JO	55	copy_photo	j_photograph+j_blueprint+j_brainstorm+j_greedy_joker+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	690
+JO	56	copy_photo	j_photograph+j_blueprint+j_brainstorm+j_joker+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	690
+JO	57	copy_photo	j_photograph+j_blueprint+j_greedy_joker+j_brainstorm+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	58	copy_photo	j_photograph+j_blueprint+j_greedy_joker+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	59	copy_photo	j_photograph+j_blueprint+j_joker+j_brainstorm+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	60	copy_photo	j_photograph+j_blueprint+j_joker+j_greedy_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	660
+JO	61	copy_photo	j_photograph+j_brainstorm+j_blueprint+j_greedy_joker+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	62	copy_photo	j_photograph+j_brainstorm+j_blueprint+j_joker+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	63	copy_photo	j_photograph+j_brainstorm+j_greedy_joker+j_blueprint+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	64	copy_photo	j_photograph+j_brainstorm+j_greedy_joker+j_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	65	copy_photo	j_photograph+j_brainstorm+j_joker+j_blueprint+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	66	copy_photo	j_photograph+j_brainstorm+j_joker+j_greedy_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	67	copy_photo	j_photograph+j_greedy_joker+j_blueprint+j_brainstorm+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	960
+JO	68	copy_photo	j_photograph+j_greedy_joker+j_blueprint+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	660
+JO	69	copy_photo	j_photograph+j_greedy_joker+j_brainstorm+j_blueprint+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	660
+JO	70	copy_photo	j_photograph+j_greedy_joker+j_brainstorm+j_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	71	copy_photo	j_photograph+j_greedy_joker+j_joker+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	960
+JO	72	copy_photo	j_photograph+j_greedy_joker+j_joker+j_brainstorm+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	73	copy_photo	j_photograph+j_joker+j_blueprint+j_brainstorm+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	690
+JO	74	copy_photo	j_photograph+j_joker+j_blueprint+j_greedy_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	75	copy_photo	j_photograph+j_joker+j_brainstorm+j_blueprint+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	76	copy_photo	j_photograph+j_joker+j_brainstorm+j_greedy_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	77	copy_photo	j_photograph+j_joker+j_greedy_joker+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	960
+JO	78	copy_photo	j_photograph+j_joker+j_greedy_joker+j_brainstorm+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	79	copy_photo	j_greedy_joker+j_blueprint+j_brainstorm+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	780
+JO	80	copy_photo	j_greedy_joker+j_blueprint+j_brainstorm+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	780
+JO	81	copy_photo	j_greedy_joker+j_blueprint+j_photograph+j_brainstorm+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	810
+JO	82	copy_photo	j_greedy_joker+j_blueprint+j_photograph+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	810
+JO	83	copy_photo	j_greedy_joker+j_blueprint+j_joker+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	84	copy_photo	j_greedy_joker+j_blueprint+j_joker+j_photograph+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	630
+JO	85	copy_photo	j_greedy_joker+j_brainstorm+j_blueprint+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	1080
+JO	86	copy_photo	j_greedy_joker+j_brainstorm+j_blueprint+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	87	copy_photo	j_greedy_joker+j_brainstorm+j_photograph+j_blueprint+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	88	copy_photo	j_greedy_joker+j_brainstorm+j_photograph+j_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	600
+JO	89	copy_photo	j_greedy_joker+j_brainstorm+j_joker+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1080
+JO	90	copy_photo	j_greedy_joker+j_brainstorm+j_joker+j_photograph+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	600
+JO	91	copy_photo	j_greedy_joker+j_photograph+j_blueprint+j_brainstorm+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	600
+JO	92	copy_photo	j_greedy_joker+j_photograph+j_blueprint+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	630
+JO	93	copy_photo	j_greedy_joker+j_photograph+j_brainstorm+j_blueprint+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	630
+JO	94	copy_photo	j_greedy_joker+j_photograph+j_brainstorm+j_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	510
+JO	95	copy_photo	j_greedy_joker+j_photograph+j_joker+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	600
+JO	96	copy_photo	j_greedy_joker+j_photograph+j_joker+j_brainstorm+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	510
+JO	97	copy_photo	j_greedy_joker+j_joker+j_blueprint+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	780
+JO	98	copy_photo	j_greedy_joker+j_joker+j_blueprint+j_photograph+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	810
+JO	99	copy_photo	j_greedy_joker+j_joker+j_brainstorm+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1080
+JO	100	copy_photo	j_greedy_joker+j_joker+j_brainstorm+j_photograph+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	600
+JO	101	copy_photo	j_greedy_joker+j_joker+j_photograph+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	600
+JO	102	copy_photo	j_greedy_joker+j_joker+j_photograph+j_brainstorm+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	510
+JO	103	copy_photo	j_joker+j_blueprint+j_brainstorm+j_photograph+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	104	copy_photo	j_joker+j_blueprint+j_brainstorm+j_greedy_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	660
+JO	105	copy_photo	j_joker+j_blueprint+j_photograph+j_brainstorm+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	106	copy_photo	j_joker+j_blueprint+j_photograph+j_greedy_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	107	copy_photo	j_joker+j_blueprint+j_greedy_joker+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	108	copy_photo	j_joker+j_blueprint+j_greedy_joker+j_photograph+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	109	copy_photo	j_joker+j_brainstorm+j_blueprint+j_photograph+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	110	copy_photo	j_joker+j_brainstorm+j_blueprint+j_greedy_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	111	copy_photo	j_joker+j_brainstorm+j_photograph+j_blueprint+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	112	copy_photo	j_joker+j_brainstorm+j_photograph+j_greedy_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	113	copy_photo	j_joker+j_brainstorm+j_greedy_joker+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	840
+JO	114	copy_photo	j_joker+j_brainstorm+j_greedy_joker+j_photograph+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	115	copy_photo	j_joker+j_photograph+j_blueprint+j_brainstorm+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	116	copy_photo	j_joker+j_photograph+j_blueprint+j_greedy_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	117	copy_photo	j_joker+j_photograph+j_brainstorm+j_blueprint+j_greedy_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	118	copy_photo	j_joker+j_photograph+j_brainstorm+j_greedy_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	119	copy_photo	j_joker+j_photograph+j_greedy_joker+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	570
+JO	120	copy_photo	j_joker+j_photograph+j_greedy_joker+j_brainstorm+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	450
+JO	121	copy_photo	j_joker+j_greedy_joker+j_blueprint+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	660
+JO	122	copy_photo	j_joker+j_greedy_joker+j_blueprint+j_photograph+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	840
+JO	123	copy_photo	j_joker+j_greedy_joker+j_brainstorm+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	840
+JO	124	copy_photo	j_joker+j_greedy_joker+j_brainstorm+j_photograph+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	125	copy_photo	j_joker+j_greedy_joker+j_photograph+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	660
+JO	126	copy_photo	j_joker+j_greedy_joker+j_photograph+j_brainstorm+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	540
+JO	127	baseball	j_baseball+j_flower_pot+j_fibonacci+j_joker+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23343
+JO	128	baseball	j_baseball+j_flower_pot+j_fibonacci+j_cavendish+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	129	baseball	j_baseball+j_flower_pot+j_joker+j_fibonacci+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	130	baseball	j_baseball+j_flower_pot+j_joker+j_cavendish+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	131	baseball	j_baseball+j_flower_pot+j_cavendish+j_fibonacci+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	132	baseball	j_baseball+j_flower_pot+j_cavendish+j_joker+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22971
+JO	133	baseball	j_baseball+j_fibonacci+j_flower_pot+j_joker+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23343
+JO	134	baseball	j_baseball+j_fibonacci+j_flower_pot+j_cavendish+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	135	baseball	j_baseball+j_fibonacci+j_joker+j_flower_pot+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	25947
+JO	136	baseball	j_baseball+j_fibonacci+j_joker+j_cavendish+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	25947
+JO	137	baseball	j_baseball+j_fibonacci+j_cavendish+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	138	baseball	j_baseball+j_fibonacci+j_cavendish+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	139	baseball	j_baseball+j_joker+j_flower_pot+j_fibonacci+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	140	baseball	j_baseball+j_joker+j_flower_pot+j_cavendish+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	141	baseball	j_baseball+j_joker+j_fibonacci+j_flower_pot+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	142	baseball	j_baseball+j_joker+j_fibonacci+j_cavendish+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	143	baseball	j_baseball+j_joker+j_cavendish+j_flower_pot+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	144	baseball	j_baseball+j_joker+j_cavendish+j_fibonacci+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	145	baseball	j_baseball+j_cavendish+j_flower_pot+j_fibonacci+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	146	baseball	j_baseball+j_cavendish+j_flower_pot+j_joker+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22971
+JO	147	baseball	j_baseball+j_cavendish+j_fibonacci+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	148	baseball	j_baseball+j_cavendish+j_fibonacci+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	149	baseball	j_baseball+j_cavendish+j_joker+j_flower_pot+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	24273
+JO	150	baseball	j_baseball+j_cavendish+j_joker+j_fibonacci+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	24273
+JO	151	baseball	j_flower_pot+j_baseball+j_fibonacci+j_joker+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23343
+JO	152	baseball	j_flower_pot+j_baseball+j_fibonacci+j_cavendish+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	153	baseball	j_flower_pot+j_baseball+j_joker+j_fibonacci+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	154	baseball	j_flower_pot+j_baseball+j_joker+j_cavendish+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	155	baseball	j_flower_pot+j_baseball+j_cavendish+j_fibonacci+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	156	baseball	j_flower_pot+j_baseball+j_cavendish+j_joker+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22971
+JO	157	baseball	j_flower_pot+j_fibonacci+j_baseball+j_joker+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23343
+JO	158	baseball	j_flower_pot+j_fibonacci+j_baseball+j_cavendish+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	159	baseball	j_flower_pot+j_fibonacci+j_joker+j_baseball+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23343
+JO	160	baseball	j_flower_pot+j_fibonacci+j_joker+j_cavendish+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23343
+JO	161	baseball	j_flower_pot+j_fibonacci+j_cavendish+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	162	baseball	j_flower_pot+j_fibonacci+j_cavendish+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	163	baseball	j_flower_pot+j_joker+j_baseball+j_fibonacci+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	164	baseball	j_flower_pot+j_joker+j_baseball+j_cavendish+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	165	baseball	j_flower_pot+j_joker+j_fibonacci+j_baseball+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	166	baseball	j_flower_pot+j_joker+j_fibonacci+j_cavendish+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	167	baseball	j_flower_pot+j_joker+j_cavendish+j_baseball+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	168	baseball	j_flower_pot+j_joker+j_cavendish+j_fibonacci+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	169	baseball	j_flower_pot+j_cavendish+j_baseball+j_fibonacci+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	170	baseball	j_flower_pot+j_cavendish+j_baseball+j_joker+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22971
+JO	171	baseball	j_flower_pot+j_cavendish+j_fibonacci+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	172	baseball	j_flower_pot+j_cavendish+j_fibonacci+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	173	baseball	j_flower_pot+j_cavendish+j_joker+j_baseball+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22971
+JO	174	baseball	j_flower_pot+j_cavendish+j_joker+j_fibonacci+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22971
+JO	175	baseball	j_fibonacci+j_baseball+j_flower_pot+j_joker+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23343
+JO	176	baseball	j_fibonacci+j_baseball+j_flower_pot+j_cavendish+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	177	baseball	j_fibonacci+j_baseball+j_joker+j_flower_pot+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	25947
+JO	178	baseball	j_fibonacci+j_baseball+j_joker+j_cavendish+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	25947
+JO	179	baseball	j_fibonacci+j_baseball+j_cavendish+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	180	baseball	j_fibonacci+j_baseball+j_cavendish+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	181	baseball	j_fibonacci+j_flower_pot+j_baseball+j_joker+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23343
+JO	182	baseball	j_fibonacci+j_flower_pot+j_baseball+j_cavendish+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	183	baseball	j_fibonacci+j_flower_pot+j_joker+j_baseball+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23343
+JO	184	baseball	j_fibonacci+j_flower_pot+j_joker+j_cavendish+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23343
+JO	185	baseball	j_fibonacci+j_flower_pot+j_cavendish+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	186	baseball	j_fibonacci+j_flower_pot+j_cavendish+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	187	baseball	j_fibonacci+j_joker+j_baseball+j_flower_pot+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	25947
+JO	188	baseball	j_fibonacci+j_joker+j_baseball+j_cavendish+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	25947
+JO	189	baseball	j_fibonacci+j_joker+j_flower_pot+j_baseball+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	25947
+JO	190	baseball	j_fibonacci+j_joker+j_flower_pot+j_cavendish+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	25947
+JO	191	baseball	j_fibonacci+j_joker+j_cavendish+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	25947
+JO	192	baseball	j_fibonacci+j_joker+j_cavendish+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	25947
+JO	193	baseball	j_fibonacci+j_cavendish+j_baseball+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	194	baseball	j_fibonacci+j_cavendish+j_baseball+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	195	baseball	j_fibonacci+j_cavendish+j_flower_pot+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	196	baseball	j_fibonacci+j_cavendish+j_flower_pot+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	197	baseball	j_fibonacci+j_cavendish+j_joker+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	198	baseball	j_fibonacci+j_cavendish+j_joker+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	199	baseball	j_joker+j_baseball+j_flower_pot+j_fibonacci+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	200	baseball	j_joker+j_baseball+j_flower_pot+j_cavendish+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	201	baseball	j_joker+j_baseball+j_fibonacci+j_flower_pot+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	202	baseball	j_joker+j_baseball+j_fibonacci+j_cavendish+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	203	baseball	j_joker+j_baseball+j_cavendish+j_flower_pot+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	204	baseball	j_joker+j_baseball+j_cavendish+j_fibonacci+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	205	baseball	j_joker+j_flower_pot+j_baseball+j_fibonacci+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	206	baseball	j_joker+j_flower_pot+j_baseball+j_cavendish+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	207	baseball	j_joker+j_flower_pot+j_fibonacci+j_baseball+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	208	baseball	j_joker+j_flower_pot+j_fibonacci+j_cavendish+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	209	baseball	j_joker+j_flower_pot+j_cavendish+j_baseball+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	210	baseball	j_joker+j_flower_pot+j_cavendish+j_fibonacci+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	211	baseball	j_joker+j_fibonacci+j_baseball+j_flower_pot+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	212	baseball	j_joker+j_fibonacci+j_baseball+j_cavendish+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	213	baseball	j_joker+j_fibonacci+j_flower_pot+j_baseball+j_cavendish	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	214	baseball	j_joker+j_fibonacci+j_flower_pot+j_cavendish+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	215	baseball	j_joker+j_fibonacci+j_cavendish+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	216	baseball	j_joker+j_fibonacci+j_cavendish+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	217	baseball	j_joker+j_cavendish+j_baseball+j_flower_pot+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	218	baseball	j_joker+j_cavendish+j_baseball+j_fibonacci+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	219	baseball	j_joker+j_cavendish+j_flower_pot+j_baseball+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	220	baseball	j_joker+j_cavendish+j_flower_pot+j_fibonacci+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	221	baseball	j_joker+j_cavendish+j_fibonacci+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	222	baseball	j_joker+j_cavendish+j_fibonacci+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	27621
+JO	223	baseball	j_cavendish+j_baseball+j_flower_pot+j_fibonacci+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	224	baseball	j_cavendish+j_baseball+j_flower_pot+j_joker+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22971
+JO	225	baseball	j_cavendish+j_baseball+j_fibonacci+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	226	baseball	j_cavendish+j_baseball+j_fibonacci+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	227	baseball	j_cavendish+j_baseball+j_joker+j_flower_pot+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	24273
+JO	228	baseball	j_cavendish+j_baseball+j_joker+j_fibonacci+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	24273
+JO	229	baseball	j_cavendish+j_flower_pot+j_baseball+j_fibonacci+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	230	baseball	j_cavendish+j_flower_pot+j_baseball+j_joker+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22971
+JO	231	baseball	j_cavendish+j_flower_pot+j_fibonacci+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	232	baseball	j_cavendish+j_flower_pot+j_fibonacci+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	233	baseball	j_cavendish+j_flower_pot+j_joker+j_baseball+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22971
+JO	234	baseball	j_cavendish+j_flower_pot+j_joker+j_fibonacci+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22971
+JO	235	baseball	j_cavendish+j_fibonacci+j_baseball+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	236	baseball	j_cavendish+j_fibonacci+j_baseball+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	237	baseball	j_cavendish+j_fibonacci+j_flower_pot+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	238	baseball	j_cavendish+j_fibonacci+j_flower_pot+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	22847
+JO	239	baseball	j_cavendish+j_fibonacci+j_joker+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	240	baseball	j_cavendish+j_fibonacci+j_joker+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	23715
+JO	241	baseball	j_cavendish+j_joker+j_baseball+j_flower_pot+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	24273
+JO	242	baseball	j_cavendish+j_joker+j_baseball+j_fibonacci+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	24273
+JO	243	baseball	j_cavendish+j_joker+j_flower_pot+j_baseball+j_fibonacci	H_A,S_A,C_K,D_K,H_2	5	Two Pair	24273
+JO	244	baseball	j_cavendish+j_joker+j_flower_pot+j_fibonacci+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	24273
+JO	245	baseball	j_cavendish+j_joker+j_fibonacci+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	24273
+JO	246	baseball	j_cavendish+j_joker+j_fibonacci+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	24273
+JO	247	held	j_baron+j_shoot_the_moon+j_raised_fist+j_joker+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	248	held	j_baron+j_shoot_the_moon+j_raised_fist+j_blackboard+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	249	held	j_baron+j_shoot_the_moon+j_joker+j_raised_fist+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	250	held	j_baron+j_shoot_the_moon+j_joker+j_blackboard+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	251	held	j_baron+j_shoot_the_moon+j_blackboard+j_raised_fist+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	252	held	j_baron+j_shoot_the_moon+j_blackboard+j_joker+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	253	held	j_baron+j_raised_fist+j_shoot_the_moon+j_joker+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	254	held	j_baron+j_raised_fist+j_shoot_the_moon+j_blackboard+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	255	held	j_baron+j_raised_fist+j_joker+j_shoot_the_moon+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	256	held	j_baron+j_raised_fist+j_joker+j_blackboard+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	257	held	j_baron+j_raised_fist+j_blackboard+j_shoot_the_moon+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	258	held	j_baron+j_raised_fist+j_blackboard+j_joker+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	259	held	j_baron+j_joker+j_shoot_the_moon+j_raised_fist+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	260	held	j_baron+j_joker+j_shoot_the_moon+j_blackboard+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	261	held	j_baron+j_joker+j_raised_fist+j_shoot_the_moon+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	262	held	j_baron+j_joker+j_raised_fist+j_blackboard+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	263	held	j_baron+j_joker+j_blackboard+j_shoot_the_moon+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	264	held	j_baron+j_joker+j_blackboard+j_raised_fist+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	265	held	j_baron+j_blackboard+j_shoot_the_moon+j_raised_fist+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	266	held	j_baron+j_blackboard+j_shoot_the_moon+j_joker+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	267	held	j_baron+j_blackboard+j_raised_fist+j_shoot_the_moon+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	268	held	j_baron+j_blackboard+j_raised_fist+j_joker+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	269	held	j_baron+j_blackboard+j_joker+j_shoot_the_moon+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	270	held	j_baron+j_blackboard+j_joker+j_raised_fist+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	271	held	j_shoot_the_moon+j_baron+j_raised_fist+j_joker+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	272	held	j_shoot_the_moon+j_baron+j_raised_fist+j_blackboard+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	273	held	j_shoot_the_moon+j_baron+j_joker+j_raised_fist+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	274	held	j_shoot_the_moon+j_baron+j_joker+j_blackboard+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	275	held	j_shoot_the_moon+j_baron+j_blackboard+j_raised_fist+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	276	held	j_shoot_the_moon+j_baron+j_blackboard+j_joker+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	277	held	j_shoot_the_moon+j_raised_fist+j_baron+j_joker+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	278	held	j_shoot_the_moon+j_raised_fist+j_baron+j_blackboard+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	279	held	j_shoot_the_moon+j_raised_fist+j_joker+j_baron+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	280	held	j_shoot_the_moon+j_raised_fist+j_joker+j_blackboard+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	281	held	j_shoot_the_moon+j_raised_fist+j_blackboard+j_baron+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	282	held	j_shoot_the_moon+j_raised_fist+j_blackboard+j_joker+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	283	held	j_shoot_the_moon+j_joker+j_baron+j_raised_fist+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	284	held	j_shoot_the_moon+j_joker+j_baron+j_blackboard+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	285	held	j_shoot_the_moon+j_joker+j_raised_fist+j_baron+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	286	held	j_shoot_the_moon+j_joker+j_raised_fist+j_blackboard+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	287	held	j_shoot_the_moon+j_joker+j_blackboard+j_baron+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	288	held	j_shoot_the_moon+j_joker+j_blackboard+j_raised_fist+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	289	held	j_shoot_the_moon+j_blackboard+j_baron+j_raised_fist+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	290	held	j_shoot_the_moon+j_blackboard+j_baron+j_joker+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	291	held	j_shoot_the_moon+j_blackboard+j_raised_fist+j_baron+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	292	held	j_shoot_the_moon+j_blackboard+j_raised_fist+j_joker+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	293	held	j_shoot_the_moon+j_blackboard+j_joker+j_baron+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	294	held	j_shoot_the_moon+j_blackboard+j_joker+j_raised_fist+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	295	held	j_raised_fist+j_baron+j_shoot_the_moon+j_joker+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	296	held	j_raised_fist+j_baron+j_shoot_the_moon+j_blackboard+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	297	held	j_raised_fist+j_baron+j_joker+j_shoot_the_moon+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	298	held	j_raised_fist+j_baron+j_joker+j_blackboard+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	299	held	j_raised_fist+j_baron+j_blackboard+j_shoot_the_moon+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	300	held	j_raised_fist+j_baron+j_blackboard+j_joker+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	301	held	j_raised_fist+j_shoot_the_moon+j_baron+j_joker+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	302	held	j_raised_fist+j_shoot_the_moon+j_baron+j_blackboard+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	303	held	j_raised_fist+j_shoot_the_moon+j_joker+j_baron+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	304	held	j_raised_fist+j_shoot_the_moon+j_joker+j_blackboard+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	305	held	j_raised_fist+j_shoot_the_moon+j_blackboard+j_baron+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	306	held	j_raised_fist+j_shoot_the_moon+j_blackboard+j_joker+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	307	held	j_raised_fist+j_joker+j_baron+j_shoot_the_moon+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	308	held	j_raised_fist+j_joker+j_baron+j_blackboard+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	309	held	j_raised_fist+j_joker+j_shoot_the_moon+j_baron+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	310	held	j_raised_fist+j_joker+j_shoot_the_moon+j_blackboard+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	311	held	j_raised_fist+j_joker+j_blackboard+j_baron+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	312	held	j_raised_fist+j_joker+j_blackboard+j_shoot_the_moon+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	313	held	j_raised_fist+j_blackboard+j_baron+j_shoot_the_moon+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	314	held	j_raised_fist+j_blackboard+j_baron+j_joker+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	315	held	j_raised_fist+j_blackboard+j_shoot_the_moon+j_baron+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	316	held	j_raised_fist+j_blackboard+j_shoot_the_moon+j_joker+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	317	held	j_raised_fist+j_blackboard+j_joker+j_baron+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	318	held	j_raised_fist+j_blackboard+j_joker+j_shoot_the_moon+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	319	held	j_joker+j_baron+j_shoot_the_moon+j_raised_fist+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	320	held	j_joker+j_baron+j_shoot_the_moon+j_blackboard+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	321	held	j_joker+j_baron+j_raised_fist+j_shoot_the_moon+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	322	held	j_joker+j_baron+j_raised_fist+j_blackboard+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	323	held	j_joker+j_baron+j_blackboard+j_shoot_the_moon+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	324	held	j_joker+j_baron+j_blackboard+j_raised_fist+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	325	held	j_joker+j_shoot_the_moon+j_baron+j_raised_fist+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	326	held	j_joker+j_shoot_the_moon+j_baron+j_blackboard+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	327	held	j_joker+j_shoot_the_moon+j_raised_fist+j_baron+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	328	held	j_joker+j_shoot_the_moon+j_raised_fist+j_blackboard+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	329	held	j_joker+j_shoot_the_moon+j_blackboard+j_baron+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	330	held	j_joker+j_shoot_the_moon+j_blackboard+j_raised_fist+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	331	held	j_joker+j_raised_fist+j_baron+j_shoot_the_moon+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	332	held	j_joker+j_raised_fist+j_baron+j_blackboard+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	333	held	j_joker+j_raised_fist+j_shoot_the_moon+j_baron+j_blackboard	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	334	held	j_joker+j_raised_fist+j_shoot_the_moon+j_blackboard+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	335	held	j_joker+j_raised_fist+j_blackboard+j_baron+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	336	held	j_joker+j_raised_fist+j_blackboard+j_shoot_the_moon+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	337	held	j_joker+j_blackboard+j_baron+j_shoot_the_moon+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	338	held	j_joker+j_blackboard+j_baron+j_raised_fist+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	339	held	j_joker+j_blackboard+j_shoot_the_moon+j_baron+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	340	held	j_joker+j_blackboard+j_shoot_the_moon+j_raised_fist+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	341	held	j_joker+j_blackboard+j_raised_fist+j_baron+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	342	held	j_joker+j_blackboard+j_raised_fist+j_shoot_the_moon+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	2145
+JO	343	held	j_blackboard+j_baron+j_shoot_the_moon+j_raised_fist+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	344	held	j_blackboard+j_baron+j_shoot_the_moon+j_joker+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	345	held	j_blackboard+j_baron+j_raised_fist+j_shoot_the_moon+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	346	held	j_blackboard+j_baron+j_raised_fist+j_joker+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	347	held	j_blackboard+j_baron+j_joker+j_shoot_the_moon+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	348	held	j_blackboard+j_baron+j_joker+j_raised_fist+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	349	held	j_blackboard+j_shoot_the_moon+j_baron+j_raised_fist+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	350	held	j_blackboard+j_shoot_the_moon+j_baron+j_joker+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	351	held	j_blackboard+j_shoot_the_moon+j_raised_fist+j_baron+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	352	held	j_blackboard+j_shoot_the_moon+j_raised_fist+j_joker+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	353	held	j_blackboard+j_shoot_the_moon+j_joker+j_baron+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	354	held	j_blackboard+j_shoot_the_moon+j_joker+j_raised_fist+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	355	held	j_blackboard+j_raised_fist+j_baron+j_shoot_the_moon+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	356	held	j_blackboard+j_raised_fist+j_baron+j_joker+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	357	held	j_blackboard+j_raised_fist+j_shoot_the_moon+j_baron+j_joker	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	358	held	j_blackboard+j_raised_fist+j_shoot_the_moon+j_joker+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	359	held	j_blackboard+j_raised_fist+j_joker+j_baron+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	360	held	j_blackboard+j_raised_fist+j_joker+j_shoot_the_moon+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	361	held	j_blackboard+j_joker+j_baron+j_shoot_the_moon+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	362	held	j_blackboard+j_joker+j_baron+j_raised_fist+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	363	held	j_blackboard+j_joker+j_shoot_the_moon+j_baron+j_raised_fist	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	364	held	j_blackboard+j_joker+j_shoot_the_moon+j_raised_fist+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	365	held	j_blackboard+j_joker+j_raised_fist+j_baron+j_shoot_the_moon	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	366	held	j_blackboard+j_joker+j_raised_fist+j_shoot_the_moon+j_baron	H_8,S_8,C_K:m_steel,S_Q,C_3	2	Pair	1937
+JO	367	held2	j_baron+j_raised_fist+j_mime+j_joker+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	368	held2	j_baron+j_raised_fist+j_mime+j_cavendish+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	369	held2	j_baron+j_raised_fist+j_joker+j_mime+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	370	held2	j_baron+j_raised_fist+j_joker+j_cavendish+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	371	held2	j_baron+j_raised_fist+j_cavendish+j_mime+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	372	held2	j_baron+j_raised_fist+j_cavendish+j_joker+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	373	held2	j_baron+j_mime+j_raised_fist+j_joker+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	374	held2	j_baron+j_mime+j_raised_fist+j_cavendish+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	375	held2	j_baron+j_mime+j_joker+j_raised_fist+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	376	held2	j_baron+j_mime+j_joker+j_cavendish+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	377	held2	j_baron+j_mime+j_cavendish+j_raised_fist+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	378	held2	j_baron+j_mime+j_cavendish+j_joker+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	379	held2	j_baron+j_joker+j_raised_fist+j_mime+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	380	held2	j_baron+j_joker+j_raised_fist+j_cavendish+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	381	held2	j_baron+j_joker+j_mime+j_raised_fist+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	382	held2	j_baron+j_joker+j_mime+j_cavendish+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	383	held2	j_baron+j_joker+j_cavendish+j_raised_fist+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	384	held2	j_baron+j_joker+j_cavendish+j_mime+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	385	held2	j_baron+j_cavendish+j_raised_fist+j_mime+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	386	held2	j_baron+j_cavendish+j_raised_fist+j_joker+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	387	held2	j_baron+j_cavendish+j_mime+j_raised_fist+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	388	held2	j_baron+j_cavendish+j_mime+j_joker+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	389	held2	j_baron+j_cavendish+j_joker+j_raised_fist+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	390	held2	j_baron+j_cavendish+j_joker+j_mime+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	391	held2	j_raised_fist+j_baron+j_mime+j_joker+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	392	held2	j_raised_fist+j_baron+j_mime+j_cavendish+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	393	held2	j_raised_fist+j_baron+j_joker+j_mime+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	394	held2	j_raised_fist+j_baron+j_joker+j_cavendish+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	395	held2	j_raised_fist+j_baron+j_cavendish+j_mime+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	396	held2	j_raised_fist+j_baron+j_cavendish+j_joker+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	397	held2	j_raised_fist+j_mime+j_baron+j_joker+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	398	held2	j_raised_fist+j_mime+j_baron+j_cavendish+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	399	held2	j_raised_fist+j_mime+j_joker+j_baron+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	400	held2	j_raised_fist+j_mime+j_joker+j_cavendish+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	401	held2	j_raised_fist+j_mime+j_cavendish+j_baron+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	402	held2	j_raised_fist+j_mime+j_cavendish+j_joker+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	403	held2	j_raised_fist+j_joker+j_baron+j_mime+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	404	held2	j_raised_fist+j_joker+j_baron+j_cavendish+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	405	held2	j_raised_fist+j_joker+j_mime+j_baron+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	406	held2	j_raised_fist+j_joker+j_mime+j_cavendish+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	407	held2	j_raised_fist+j_joker+j_cavendish+j_baron+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	408	held2	j_raised_fist+j_joker+j_cavendish+j_mime+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	409	held2	j_raised_fist+j_cavendish+j_baron+j_mime+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	410	held2	j_raised_fist+j_cavendish+j_baron+j_joker+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	411	held2	j_raised_fist+j_cavendish+j_mime+j_baron+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	412	held2	j_raised_fist+j_cavendish+j_mime+j_joker+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	413	held2	j_raised_fist+j_cavendish+j_joker+j_baron+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	414	held2	j_raised_fist+j_cavendish+j_joker+j_mime+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	415	held2	j_mime+j_baron+j_raised_fist+j_joker+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	416	held2	j_mime+j_baron+j_raised_fist+j_cavendish+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	417	held2	j_mime+j_baron+j_joker+j_raised_fist+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	418	held2	j_mime+j_baron+j_joker+j_cavendish+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	419	held2	j_mime+j_baron+j_cavendish+j_raised_fist+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	420	held2	j_mime+j_baron+j_cavendish+j_joker+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	421	held2	j_mime+j_raised_fist+j_baron+j_joker+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	422	held2	j_mime+j_raised_fist+j_baron+j_cavendish+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	423	held2	j_mime+j_raised_fist+j_joker+j_baron+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	424	held2	j_mime+j_raised_fist+j_joker+j_cavendish+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	425	held2	j_mime+j_raised_fist+j_cavendish+j_baron+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	426	held2	j_mime+j_raised_fist+j_cavendish+j_joker+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	427	held2	j_mime+j_joker+j_baron+j_raised_fist+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	428	held2	j_mime+j_joker+j_baron+j_cavendish+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	429	held2	j_mime+j_joker+j_raised_fist+j_baron+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	430	held2	j_mime+j_joker+j_raised_fist+j_cavendish+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	431	held2	j_mime+j_joker+j_cavendish+j_baron+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	432	held2	j_mime+j_joker+j_cavendish+j_raised_fist+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	433	held2	j_mime+j_cavendish+j_baron+j_raised_fist+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	434	held2	j_mime+j_cavendish+j_baron+j_joker+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	435	held2	j_mime+j_cavendish+j_raised_fist+j_baron+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	436	held2	j_mime+j_cavendish+j_raised_fist+j_joker+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	437	held2	j_mime+j_cavendish+j_joker+j_baron+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	438	held2	j_mime+j_cavendish+j_joker+j_raised_fist+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	439	held2	j_joker+j_baron+j_raised_fist+j_mime+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	440	held2	j_joker+j_baron+j_raised_fist+j_cavendish+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	441	held2	j_joker+j_baron+j_mime+j_raised_fist+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	442	held2	j_joker+j_baron+j_mime+j_cavendish+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	443	held2	j_joker+j_baron+j_cavendish+j_raised_fist+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	444	held2	j_joker+j_baron+j_cavendish+j_mime+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	445	held2	j_joker+j_raised_fist+j_baron+j_mime+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	446	held2	j_joker+j_raised_fist+j_baron+j_cavendish+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	447	held2	j_joker+j_raised_fist+j_mime+j_baron+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	448	held2	j_joker+j_raised_fist+j_mime+j_cavendish+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	449	held2	j_joker+j_raised_fist+j_cavendish+j_baron+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	450	held2	j_joker+j_raised_fist+j_cavendish+j_mime+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	451	held2	j_joker+j_mime+j_baron+j_raised_fist+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	452	held2	j_joker+j_mime+j_baron+j_cavendish+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	453	held2	j_joker+j_mime+j_raised_fist+j_baron+j_cavendish	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	454	held2	j_joker+j_mime+j_raised_fist+j_cavendish+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	455	held2	j_joker+j_mime+j_cavendish+j_baron+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	456	held2	j_joker+j_mime+j_cavendish+j_raised_fist+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	457	held2	j_joker+j_cavendish+j_baron+j_raised_fist+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	458	held2	j_joker+j_cavendish+j_baron+j_mime+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	459	held2	j_joker+j_cavendish+j_raised_fist+j_baron+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	460	held2	j_joker+j_cavendish+j_raised_fist+j_mime+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	461	held2	j_joker+j_cavendish+j_mime+j_baron+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	14283
+JO	462	held2	j_joker+j_cavendish+j_mime+j_raised_fist+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	18333
+JO	463	held2	j_cavendish+j_baron+j_raised_fist+j_mime+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	464	held2	j_cavendish+j_baron+j_raised_fist+j_joker+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	465	held2	j_cavendish+j_baron+j_mime+j_raised_fist+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	466	held2	j_cavendish+j_baron+j_mime+j_joker+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	467	held2	j_cavendish+j_baron+j_joker+j_raised_fist+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	468	held2	j_cavendish+j_baron+j_joker+j_mime+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	469	held2	j_cavendish+j_raised_fist+j_baron+j_mime+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	470	held2	j_cavendish+j_raised_fist+j_baron+j_joker+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	471	held2	j_cavendish+j_raised_fist+j_mime+j_baron+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	472	held2	j_cavendish+j_raised_fist+j_mime+j_joker+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	473	held2	j_cavendish+j_raised_fist+j_joker+j_baron+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	474	held2	j_cavendish+j_raised_fist+j_joker+j_mime+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	475	held2	j_cavendish+j_mime+j_baron+j_raised_fist+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	476	held2	j_cavendish+j_mime+j_baron+j_joker+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	477	held2	j_cavendish+j_mime+j_raised_fist+j_baron+j_joker	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	478	held2	j_cavendish+j_mime+j_raised_fist+j_joker+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	479	held2	j_cavendish+j_mime+j_joker+j_baron+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	480	held2	j_cavendish+j_mime+j_joker+j_raised_fist+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	481	held2	j_cavendish+j_joker+j_baron+j_raised_fist+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	482	held2	j_cavendish+j_joker+j_baron+j_mime+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	483	held2	j_cavendish+j_joker+j_raised_fist+j_baron+j_mime	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	484	held2	j_cavendish+j_joker+j_raised_fist+j_mime+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	485	held2	j_cavendish+j_joker+j_mime+j_baron+j_raised_fist	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	13851
+JO	486	held2	j_cavendish+j_joker+j_mime+j_raised_fist+j_baron	H_8,S_8,D_8,C_K:m_steel,S_K	3	Three of a Kind	17901
+JO	487	retrigger	j_hack+j_sock_and_buskin+j_photograph+j_greedy_joker+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	488	retrigger	j_hack+j_sock_and_buskin+j_photograph+j_hanging_chad+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	489	retrigger	j_hack+j_sock_and_buskin+j_greedy_joker+j_photograph+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	490	retrigger	j_hack+j_sock_and_buskin+j_greedy_joker+j_hanging_chad+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	491	retrigger	j_hack+j_sock_and_buskin+j_hanging_chad+j_photograph+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	492	retrigger	j_hack+j_sock_and_buskin+j_hanging_chad+j_greedy_joker+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	493	retrigger	j_hack+j_photograph+j_sock_and_buskin+j_greedy_joker+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	494	retrigger	j_hack+j_photograph+j_sock_and_buskin+j_hanging_chad+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	495	retrigger	j_hack+j_photograph+j_greedy_joker+j_sock_and_buskin+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	496	retrigger	j_hack+j_photograph+j_greedy_joker+j_hanging_chad+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	497	retrigger	j_hack+j_photograph+j_hanging_chad+j_sock_and_buskin+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	498	retrigger	j_hack+j_photograph+j_hanging_chad+j_greedy_joker+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	499	retrigger	j_hack+j_greedy_joker+j_sock_and_buskin+j_photograph+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	500	retrigger	j_hack+j_greedy_joker+j_sock_and_buskin+j_hanging_chad+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	501	retrigger	j_hack+j_greedy_joker+j_photograph+j_sock_and_buskin+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	502	retrigger	j_hack+j_greedy_joker+j_photograph+j_hanging_chad+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	503	retrigger	j_hack+j_greedy_joker+j_hanging_chad+j_sock_and_buskin+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	504	retrigger	j_hack+j_greedy_joker+j_hanging_chad+j_photograph+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	505	retrigger	j_hack+j_hanging_chad+j_sock_and_buskin+j_photograph+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	506	retrigger	j_hack+j_hanging_chad+j_sock_and_buskin+j_greedy_joker+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	507	retrigger	j_hack+j_hanging_chad+j_photograph+j_sock_and_buskin+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	508	retrigger	j_hack+j_hanging_chad+j_photograph+j_greedy_joker+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	509	retrigger	j_hack+j_hanging_chad+j_greedy_joker+j_sock_and_buskin+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	510	retrigger	j_hack+j_hanging_chad+j_greedy_joker+j_photograph+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	511	retrigger	j_sock_and_buskin+j_hack+j_photograph+j_greedy_joker+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	512	retrigger	j_sock_and_buskin+j_hack+j_photograph+j_hanging_chad+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	513	retrigger	j_sock_and_buskin+j_hack+j_greedy_joker+j_photograph+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	514	retrigger	j_sock_and_buskin+j_hack+j_greedy_joker+j_hanging_chad+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	515	retrigger	j_sock_and_buskin+j_hack+j_hanging_chad+j_photograph+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	516	retrigger	j_sock_and_buskin+j_hack+j_hanging_chad+j_greedy_joker+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	517	retrigger	j_sock_and_buskin+j_photograph+j_hack+j_greedy_joker+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	518	retrigger	j_sock_and_buskin+j_photograph+j_hack+j_hanging_chad+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	519	retrigger	j_sock_and_buskin+j_photograph+j_greedy_joker+j_hack+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	520	retrigger	j_sock_and_buskin+j_photograph+j_greedy_joker+j_hanging_chad+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	521	retrigger	j_sock_and_buskin+j_photograph+j_hanging_chad+j_hack+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	522	retrigger	j_sock_and_buskin+j_photograph+j_hanging_chad+j_greedy_joker+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	523	retrigger	j_sock_and_buskin+j_greedy_joker+j_hack+j_photograph+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	524	retrigger	j_sock_and_buskin+j_greedy_joker+j_hack+j_hanging_chad+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	525	retrigger	j_sock_and_buskin+j_greedy_joker+j_photograph+j_hack+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	526	retrigger	j_sock_and_buskin+j_greedy_joker+j_photograph+j_hanging_chad+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	527	retrigger	j_sock_and_buskin+j_greedy_joker+j_hanging_chad+j_hack+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	528	retrigger	j_sock_and_buskin+j_greedy_joker+j_hanging_chad+j_photograph+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	529	retrigger	j_sock_and_buskin+j_hanging_chad+j_hack+j_photograph+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	530	retrigger	j_sock_and_buskin+j_hanging_chad+j_hack+j_greedy_joker+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	531	retrigger	j_sock_and_buskin+j_hanging_chad+j_photograph+j_hack+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	532	retrigger	j_sock_and_buskin+j_hanging_chad+j_photograph+j_greedy_joker+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	533	retrigger	j_sock_and_buskin+j_hanging_chad+j_greedy_joker+j_hack+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	534	retrigger	j_sock_and_buskin+j_hanging_chad+j_greedy_joker+j_photograph+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	535	retrigger	j_photograph+j_hack+j_sock_and_buskin+j_greedy_joker+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	536	retrigger	j_photograph+j_hack+j_sock_and_buskin+j_hanging_chad+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	537	retrigger	j_photograph+j_hack+j_greedy_joker+j_sock_and_buskin+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	538	retrigger	j_photograph+j_hack+j_greedy_joker+j_hanging_chad+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	539	retrigger	j_photograph+j_hack+j_hanging_chad+j_sock_and_buskin+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	540	retrigger	j_photograph+j_hack+j_hanging_chad+j_greedy_joker+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	541	retrigger	j_photograph+j_sock_and_buskin+j_hack+j_greedy_joker+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	542	retrigger	j_photograph+j_sock_and_buskin+j_hack+j_hanging_chad+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	543	retrigger	j_photograph+j_sock_and_buskin+j_greedy_joker+j_hack+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	544	retrigger	j_photograph+j_sock_and_buskin+j_greedy_joker+j_hanging_chad+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	545	retrigger	j_photograph+j_sock_and_buskin+j_hanging_chad+j_hack+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	546	retrigger	j_photograph+j_sock_and_buskin+j_hanging_chad+j_greedy_joker+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	547	retrigger	j_photograph+j_greedy_joker+j_hack+j_sock_and_buskin+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	548	retrigger	j_photograph+j_greedy_joker+j_hack+j_hanging_chad+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	549	retrigger	j_photograph+j_greedy_joker+j_sock_and_buskin+j_hack+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	550	retrigger	j_photograph+j_greedy_joker+j_sock_and_buskin+j_hanging_chad+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	551	retrigger	j_photograph+j_greedy_joker+j_hanging_chad+j_hack+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	552	retrigger	j_photograph+j_greedy_joker+j_hanging_chad+j_sock_and_buskin+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	553	retrigger	j_photograph+j_hanging_chad+j_hack+j_sock_and_buskin+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	554	retrigger	j_photograph+j_hanging_chad+j_hack+j_greedy_joker+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	555	retrigger	j_photograph+j_hanging_chad+j_sock_and_buskin+j_hack+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	556	retrigger	j_photograph+j_hanging_chad+j_sock_and_buskin+j_greedy_joker+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	557	retrigger	j_photograph+j_hanging_chad+j_greedy_joker+j_hack+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	558	retrigger	j_photograph+j_hanging_chad+j_greedy_joker+j_sock_and_buskin+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	559	retrigger	j_greedy_joker+j_hack+j_sock_and_buskin+j_photograph+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	560	retrigger	j_greedy_joker+j_hack+j_sock_and_buskin+j_hanging_chad+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	561	retrigger	j_greedy_joker+j_hack+j_photograph+j_sock_and_buskin+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	562	retrigger	j_greedy_joker+j_hack+j_photograph+j_hanging_chad+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	563	retrigger	j_greedy_joker+j_hack+j_hanging_chad+j_sock_and_buskin+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	564	retrigger	j_greedy_joker+j_hack+j_hanging_chad+j_photograph+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	565	retrigger	j_greedy_joker+j_sock_and_buskin+j_hack+j_photograph+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	566	retrigger	j_greedy_joker+j_sock_and_buskin+j_hack+j_hanging_chad+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	567	retrigger	j_greedy_joker+j_sock_and_buskin+j_photograph+j_hack+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	568	retrigger	j_greedy_joker+j_sock_and_buskin+j_photograph+j_hanging_chad+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	569	retrigger	j_greedy_joker+j_sock_and_buskin+j_hanging_chad+j_hack+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	570	retrigger	j_greedy_joker+j_sock_and_buskin+j_hanging_chad+j_photograph+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	571	retrigger	j_greedy_joker+j_photograph+j_hack+j_sock_and_buskin+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	572	retrigger	j_greedy_joker+j_photograph+j_hack+j_hanging_chad+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	573	retrigger	j_greedy_joker+j_photograph+j_sock_and_buskin+j_hack+j_hanging_chad	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	574	retrigger	j_greedy_joker+j_photograph+j_sock_and_buskin+j_hanging_chad+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	575	retrigger	j_greedy_joker+j_photograph+j_hanging_chad+j_hack+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	576	retrigger	j_greedy_joker+j_photograph+j_hanging_chad+j_sock_and_buskin+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	577	retrigger	j_greedy_joker+j_hanging_chad+j_hack+j_sock_and_buskin+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	578	retrigger	j_greedy_joker+j_hanging_chad+j_hack+j_photograph+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	579	retrigger	j_greedy_joker+j_hanging_chad+j_sock_and_buskin+j_hack+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	580	retrigger	j_greedy_joker+j_hanging_chad+j_sock_and_buskin+j_photograph+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	581	retrigger	j_greedy_joker+j_hanging_chad+j_photograph+j_hack+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	582	retrigger	j_greedy_joker+j_hanging_chad+j_photograph+j_sock_and_buskin+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	583	retrigger	j_hanging_chad+j_hack+j_sock_and_buskin+j_photograph+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	584	retrigger	j_hanging_chad+j_hack+j_sock_and_buskin+j_greedy_joker+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	585	retrigger	j_hanging_chad+j_hack+j_photograph+j_sock_and_buskin+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	586	retrigger	j_hanging_chad+j_hack+j_photograph+j_greedy_joker+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	587	retrigger	j_hanging_chad+j_hack+j_greedy_joker+j_sock_and_buskin+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	588	retrigger	j_hanging_chad+j_hack+j_greedy_joker+j_photograph+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	589	retrigger	j_hanging_chad+j_sock_and_buskin+j_hack+j_photograph+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	590	retrigger	j_hanging_chad+j_sock_and_buskin+j_hack+j_greedy_joker+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	591	retrigger	j_hanging_chad+j_sock_and_buskin+j_photograph+j_hack+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	592	retrigger	j_hanging_chad+j_sock_and_buskin+j_photograph+j_greedy_joker+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	593	retrigger	j_hanging_chad+j_sock_and_buskin+j_greedy_joker+j_hack+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	594	retrigger	j_hanging_chad+j_sock_and_buskin+j_greedy_joker+j_photograph+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	595	retrigger	j_hanging_chad+j_photograph+j_hack+j_sock_and_buskin+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	596	retrigger	j_hanging_chad+j_photograph+j_hack+j_greedy_joker+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	597	retrigger	j_hanging_chad+j_photograph+j_sock_and_buskin+j_hack+j_greedy_joker	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	598	retrigger	j_hanging_chad+j_photograph+j_sock_and_buskin+j_greedy_joker+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	599	retrigger	j_hanging_chad+j_photograph+j_greedy_joker+j_hack+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	600	retrigger	j_hanging_chad+j_photograph+j_greedy_joker+j_sock_and_buskin+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	7968
+JO	601	retrigger	j_hanging_chad+j_greedy_joker+j_hack+j_sock_and_buskin+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	602	retrigger	j_hanging_chad+j_greedy_joker+j_hack+j_photograph+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	603	retrigger	j_hanging_chad+j_greedy_joker+j_sock_and_buskin+j_hack+j_photograph	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	604	retrigger	j_hanging_chad+j_greedy_joker+j_sock_and_buskin+j_photograph+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	605	retrigger	j_hanging_chad+j_greedy_joker+j_photograph+j_hack+j_sock_and_buskin	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	606	retrigger	j_hanging_chad+j_greedy_joker+j_photograph+j_sock_and_buskin+j_hack	D_K,H_K,D_4,S_4,C_9	5	Two Pair	12288
+JO	607	editions	j_joker@foil+j_jolly@holo+j_cavendish@polychrome+j_zany+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	12574
+JO	608	editions	j_joker@foil+j_jolly@holo+j_cavendish@polychrome+j_baseball+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	12574
+JO	609	editions	j_joker@foil+j_jolly@holo+j_zany+j_cavendish@polychrome+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	610	editions	j_joker@foil+j_jolly@holo+j_zany+j_baseball+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	611	editions	j_joker@foil+j_jolly@holo+j_baseball+j_cavendish@polychrome+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	12574
+JO	612	editions	j_joker@foil+j_jolly@holo+j_baseball+j_zany+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	613	editions	j_joker@foil+j_cavendish@polychrome+j_jolly@holo+j_zany+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	6211
+JO	614	editions	j_joker@foil+j_cavendish@polychrome+j_jolly@holo+j_baseball+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	6211
+JO	615	editions	j_joker@foil+j_cavendish@polychrome+j_zany+j_jolly@holo+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	6211
+JO	616	editions	j_joker@foil+j_cavendish@polychrome+j_zany+j_baseball+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	6211
+JO	617	editions	j_joker@foil+j_cavendish@polychrome+j_baseball+j_jolly@holo+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	6211
+JO	618	editions	j_joker@foil+j_cavendish@polychrome+j_baseball+j_zany+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	6211
+JO	619	editions	j_joker@foil+j_zany+j_jolly@holo+j_cavendish@polychrome+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	620	editions	j_joker@foil+j_zany+j_jolly@holo+j_baseball+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	621	editions	j_joker@foil+j_zany+j_cavendish@polychrome+j_jolly@holo+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	10453
+JO	622	editions	j_joker@foil+j_zany+j_cavendish@polychrome+j_baseball+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	10453
+JO	623	editions	j_joker@foil+j_zany+j_baseball+j_jolly@holo+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	624	editions	j_joker@foil+j_zany+j_baseball+j_cavendish@polychrome+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	10453
+JO	625	editions	j_joker@foil+j_baseball+j_jolly@holo+j_cavendish@polychrome+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	12574
+JO	626	editions	j_joker@foil+j_baseball+j_jolly@holo+j_zany+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	627	editions	j_joker@foil+j_baseball+j_cavendish@polychrome+j_jolly@holo+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	6211
+JO	628	editions	j_joker@foil+j_baseball+j_cavendish@polychrome+j_zany+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	6211
+JO	629	editions	j_joker@foil+j_baseball+j_zany+j_jolly@holo+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	630	editions	j_joker@foil+j_baseball+j_zany+j_cavendish@polychrome+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	10453
+JO	631	editions	j_jolly@holo+j_joker@foil+j_cavendish@polychrome+j_zany+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	12574
+JO	632	editions	j_jolly@holo+j_joker@foil+j_cavendish@polychrome+j_baseball+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	12574
+JO	633	editions	j_jolly@holo+j_joker@foil+j_zany+j_cavendish@polychrome+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	634	editions	j_jolly@holo+j_joker@foil+j_zany+j_baseball+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	635	editions	j_jolly@holo+j_joker@foil+j_baseball+j_cavendish@polychrome+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	12574
+JO	636	editions	j_jolly@holo+j_joker@foil+j_baseball+j_zany+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	637	editions	j_jolly@holo+j_cavendish@polychrome+j_joker@foil+j_zany+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	11160
+JO	638	editions	j_jolly@holo+j_cavendish@polychrome+j_joker@foil+j_baseball+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	11160
+JO	639	editions	j_jolly@holo+j_cavendish@polychrome+j_zany+j_joker@foil+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	11160
+JO	640	editions	j_jolly@holo+j_cavendish@polychrome+j_zany+j_baseball+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	11160
+JO	641	editions	j_jolly@holo+j_cavendish@polychrome+j_baseball+j_joker@foil+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	11160
+JO	642	editions	j_jolly@holo+j_cavendish@polychrome+j_baseball+j_zany+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	11160
+JO	643	editions	j_jolly@holo+j_zany+j_joker@foil+j_cavendish@polychrome+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	644	editions	j_jolly@holo+j_zany+j_joker@foil+j_baseball+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	645	editions	j_jolly@holo+j_zany+j_cavendish@polychrome+j_joker@foil+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	15402
+JO	646	editions	j_jolly@holo+j_zany+j_cavendish@polychrome+j_baseball+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	15402
+JO	647	editions	j_jolly@holo+j_zany+j_baseball+j_joker@foil+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	648	editions	j_jolly@holo+j_zany+j_baseball+j_cavendish@polychrome+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	15402
+JO	649	editions	j_jolly@holo+j_baseball+j_joker@foil+j_cavendish@polychrome+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	12574
+JO	650	editions	j_jolly@holo+j_baseball+j_joker@foil+j_zany+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	651	editions	j_jolly@holo+j_baseball+j_cavendish@polychrome+j_joker@foil+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	11160
+JO	652	editions	j_jolly@holo+j_baseball+j_cavendish@polychrome+j_zany+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	11160
+JO	653	editions	j_jolly@holo+j_baseball+j_zany+j_joker@foil+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	654	editions	j_jolly@holo+j_baseball+j_zany+j_cavendish@polychrome+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	15402
+JO	655	editions	j_cavendish@polychrome+j_joker@foil+j_jolly@holo+j_zany+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	656	editions	j_cavendish@polychrome+j_joker@foil+j_jolly@holo+j_baseball+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	657	editions	j_cavendish@polychrome+j_joker@foil+j_zany+j_jolly@holo+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	658	editions	j_cavendish@polychrome+j_joker@foil+j_zany+j_baseball+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	659	editions	j_cavendish@polychrome+j_joker@foil+j_baseball+j_jolly@holo+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	660	editions	j_cavendish@polychrome+j_joker@foil+j_baseball+j_zany+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	661	editions	j_cavendish@polychrome+j_jolly@holo+j_joker@foil+j_zany+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	662	editions	j_cavendish@polychrome+j_jolly@holo+j_joker@foil+j_baseball+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	663	editions	j_cavendish@polychrome+j_jolly@holo+j_zany+j_joker@foil+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	664	editions	j_cavendish@polychrome+j_jolly@holo+j_zany+j_baseball+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	665	editions	j_cavendish@polychrome+j_jolly@holo+j_baseball+j_joker@foil+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	666	editions	j_cavendish@polychrome+j_jolly@holo+j_baseball+j_zany+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	667	editions	j_cavendish@polychrome+j_zany+j_joker@foil+j_jolly@holo+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	668	editions	j_cavendish@polychrome+j_zany+j_joker@foil+j_baseball+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	669	editions	j_cavendish@polychrome+j_zany+j_jolly@holo+j_joker@foil+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	670	editions	j_cavendish@polychrome+j_zany+j_jolly@holo+j_baseball+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	671	editions	j_cavendish@polychrome+j_zany+j_baseball+j_joker@foil+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	672	editions	j_cavendish@polychrome+j_zany+j_baseball+j_jolly@holo+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	673	editions	j_cavendish@polychrome+j_baseball+j_joker@foil+j_jolly@holo+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	674	editions	j_cavendish@polychrome+j_baseball+j_joker@foil+j_zany+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	675	editions	j_cavendish@polychrome+j_baseball+j_jolly@holo+j_joker@foil+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	676	editions	j_cavendish@polychrome+j_baseball+j_jolly@holo+j_zany+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	677	editions	j_cavendish@polychrome+j_baseball+j_zany+j_joker@foil+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	678	editions	j_cavendish@polychrome+j_baseball+j_zany+j_jolly@holo+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	679	editions	j_zany+j_joker@foil+j_jolly@holo+j_cavendish@polychrome+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	680	editions	j_zany+j_joker@foil+j_jolly@holo+j_baseball+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	681	editions	j_zany+j_joker@foil+j_cavendish@polychrome+j_jolly@holo+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	10453
+JO	682	editions	j_zany+j_joker@foil+j_cavendish@polychrome+j_baseball+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	10453
+JO	683	editions	j_zany+j_joker@foil+j_baseball+j_jolly@holo+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	684	editions	j_zany+j_joker@foil+j_baseball+j_cavendish@polychrome+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	10453
+JO	685	editions	j_zany+j_jolly@holo+j_joker@foil+j_cavendish@polychrome+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	686	editions	j_zany+j_jolly@holo+j_joker@foil+j_baseball+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	687	editions	j_zany+j_jolly@holo+j_cavendish@polychrome+j_joker@foil+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	15402
+JO	688	editions	j_zany+j_jolly@holo+j_cavendish@polychrome+j_baseball+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	15402
+JO	689	editions	j_zany+j_jolly@holo+j_baseball+j_joker@foil+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	690	editions	j_zany+j_jolly@holo+j_baseball+j_cavendish@polychrome+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	15402
+JO	691	editions	j_zany+j_cavendish@polychrome+j_joker@foil+j_jolly@holo+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	9039
+JO	692	editions	j_zany+j_cavendish@polychrome+j_joker@foil+j_baseball+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	9039
+JO	693	editions	j_zany+j_cavendish@polychrome+j_jolly@holo+j_joker@foil+j_baseball	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	9039
+JO	694	editions	j_zany+j_cavendish@polychrome+j_jolly@holo+j_baseball+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	9039
+JO	695	editions	j_zany+j_cavendish@polychrome+j_baseball+j_joker@foil+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	9039
+JO	696	editions	j_zany+j_cavendish@polychrome+j_baseball+j_jolly@holo+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	9039
+JO	697	editions	j_zany+j_baseball+j_joker@foil+j_jolly@holo+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	698	editions	j_zany+j_baseball+j_joker@foil+j_cavendish@polychrome+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	10453
+JO	699	editions	j_zany+j_baseball+j_jolly@holo+j_joker@foil+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	700	editions	j_zany+j_baseball+j_jolly@holo+j_cavendish@polychrome+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	15402
+JO	701	editions	j_zany+j_baseball+j_cavendish@polychrome+j_joker@foil+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	9039
+JO	702	editions	j_zany+j_baseball+j_cavendish@polychrome+j_jolly@holo+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	9039
+JO	703	editions	j_baseball+j_joker@foil+j_jolly@holo+j_cavendish@polychrome+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	12574
+JO	704	editions	j_baseball+j_joker@foil+j_jolly@holo+j_zany+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	705	editions	j_baseball+j_joker@foil+j_cavendish@polychrome+j_jolly@holo+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	6211
+JO	706	editions	j_baseball+j_joker@foil+j_cavendish@polychrome+j_zany+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	6211
+JO	707	editions	j_baseball+j_joker@foil+j_zany+j_jolly@holo+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	708	editions	j_baseball+j_joker@foil+j_zany+j_cavendish@polychrome+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	10453
+JO	709	editions	j_baseball+j_jolly@holo+j_joker@foil+j_cavendish@polychrome+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	12574
+JO	710	editions	j_baseball+j_jolly@holo+j_joker@foil+j_zany+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	711	editions	j_baseball+j_jolly@holo+j_cavendish@polychrome+j_joker@foil+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	11160
+JO	712	editions	j_baseball+j_jolly@holo+j_cavendish@polychrome+j_zany+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	11160
+JO	713	editions	j_baseball+j_jolly@holo+j_zany+j_joker@foil+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	714	editions	j_baseball+j_jolly@holo+j_zany+j_cavendish@polychrome+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	15402
+JO	715	editions	j_baseball+j_cavendish@polychrome+j_joker@foil+j_jolly@holo+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	716	editions	j_baseball+j_cavendish@polychrome+j_joker@foil+j_zany+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	717	editions	j_baseball+j_cavendish@polychrome+j_jolly@holo+j_joker@foil+j_zany	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	718	editions	j_baseball+j_cavendish@polychrome+j_jolly@holo+j_zany+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	719	editions	j_baseball+j_cavendish@polychrome+j_zany+j_joker@foil+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	720	editions	j_baseball+j_cavendish@polychrome+j_zany+j_jolly@holo+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	4797
+JO	721	editions	j_baseball+j_zany+j_joker@foil+j_jolly@holo+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	722	editions	j_baseball+j_zany+j_joker@foil+j_cavendish@polychrome+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	10453
+JO	723	editions	j_baseball+j_zany+j_jolly@holo+j_joker@foil+j_cavendish@polychrome	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	16816
+JO	724	editions	j_baseball+j_zany+j_jolly@holo+j_cavendish@polychrome+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	15402
+JO	725	editions	j_baseball+j_zany+j_cavendish@polychrome+j_joker@foil+j_jolly@holo	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	9039
+JO	726	editions	j_baseball+j_zany+j_cavendish@polychrome+j_jolly@holo+j_joker@foil	H_7,S_7,C_7,D_2,H_4	3	Three of a Kind	9039
+JO	727	chains	j_blueprint+j_blueprint+j_cavendish+j_joker+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	4872
+JO	728	chains	j_blueprint+j_blueprint+j_cavendish+j_brainstorm+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	4648
+JO	729	chains	j_blueprint+j_blueprint+j_joker+j_cavendish+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	1288
+JO	730	chains	j_blueprint+j_blueprint+j_joker+j_brainstorm+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	731	chains	j_blueprint+j_blueprint+j_brainstorm+j_cavendish+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	280
+JO	732	chains	j_blueprint+j_blueprint+j_brainstorm+j_joker+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	504
+JO	733	chains	j_blueprint+j_cavendish+j_blueprint+j_joker+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	2184
+JO	734	chains	j_blueprint+j_cavendish+j_blueprint+j_brainstorm+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	4648
+JO	735	chains	j_blueprint+j_cavendish+j_joker+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	5544
+JO	736	chains	j_blueprint+j_cavendish+j_joker+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1848
+JO	737	chains	j_blueprint+j_cavendish+j_brainstorm+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	1736
+JO	738	chains	j_blueprint+j_cavendish+j_brainstorm+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1624
+JO	739	chains	j_blueprint+j_joker+j_blueprint+j_cavendish+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	2632
+JO	740	chains	j_blueprint+j_joker+j_blueprint+j_brainstorm+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	741	chains	j_blueprint+j_joker+j_cavendish+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	1064
+JO	742	chains	j_blueprint+j_joker+j_cavendish+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	952
+JO	743	chains	j_blueprint+j_joker+j_brainstorm+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	3528
+JO	744	chains	j_blueprint+j_joker+j_brainstorm+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1176
+JO	745	chains	j_blueprint+j_brainstorm+j_blueprint+j_cavendish+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	616
+JO	746	chains	j_blueprint+j_brainstorm+j_blueprint+j_joker+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	747	chains	j_blueprint+j_brainstorm+j_cavendish+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	392
+JO	748	chains	j_blueprint+j_brainstorm+j_cavendish+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	280
+JO	749	chains	j_blueprint+j_brainstorm+j_joker+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	750	chains	j_blueprint+j_brainstorm+j_joker+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	504
+JO	751	chains	j_blueprint+j_blueprint+j_cavendish+j_joker+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	4872
+JO	752	chains	j_blueprint+j_blueprint+j_cavendish+j_brainstorm+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	4648
+JO	753	chains	j_blueprint+j_blueprint+j_joker+j_cavendish+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	1288
+JO	754	chains	j_blueprint+j_blueprint+j_joker+j_brainstorm+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	755	chains	j_blueprint+j_blueprint+j_brainstorm+j_cavendish+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	280
+JO	756	chains	j_blueprint+j_blueprint+j_brainstorm+j_joker+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	504
+JO	757	chains	j_blueprint+j_cavendish+j_blueprint+j_joker+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	2184
+JO	758	chains	j_blueprint+j_cavendish+j_blueprint+j_brainstorm+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	4648
+JO	759	chains	j_blueprint+j_cavendish+j_joker+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	5544
+JO	760	chains	j_blueprint+j_cavendish+j_joker+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1848
+JO	761	chains	j_blueprint+j_cavendish+j_brainstorm+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	1736
+JO	762	chains	j_blueprint+j_cavendish+j_brainstorm+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1624
+JO	763	chains	j_blueprint+j_joker+j_blueprint+j_cavendish+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	2632
+JO	764	chains	j_blueprint+j_joker+j_blueprint+j_brainstorm+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	765	chains	j_blueprint+j_joker+j_cavendish+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	1064
+JO	766	chains	j_blueprint+j_joker+j_cavendish+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	952
+JO	767	chains	j_blueprint+j_joker+j_brainstorm+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	3528
+JO	768	chains	j_blueprint+j_joker+j_brainstorm+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1176
+JO	769	chains	j_blueprint+j_brainstorm+j_blueprint+j_cavendish+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	616
+JO	770	chains	j_blueprint+j_brainstorm+j_blueprint+j_joker+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	771	chains	j_blueprint+j_brainstorm+j_cavendish+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	392
+JO	772	chains	j_blueprint+j_brainstorm+j_cavendish+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	280
+JO	773	chains	j_blueprint+j_brainstorm+j_joker+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	774	chains	j_blueprint+j_brainstorm+j_joker+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	504
+JO	775	chains	j_cavendish+j_blueprint+j_blueprint+j_joker+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	776	chains	j_cavendish+j_blueprint+j_blueprint+j_brainstorm+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	4648
+JO	777	chains	j_cavendish+j_blueprint+j_joker+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	3528
+JO	778	chains	j_cavendish+j_blueprint+j_joker+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1176
+JO	779	chains	j_cavendish+j_blueprint+j_brainstorm+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	1736
+JO	780	chains	j_cavendish+j_blueprint+j_brainstorm+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1624
+JO	781	chains	j_cavendish+j_blueprint+j_blueprint+j_joker+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	782	chains	j_cavendish+j_blueprint+j_blueprint+j_brainstorm+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	4648
+JO	783	chains	j_cavendish+j_blueprint+j_joker+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	3528
+JO	784	chains	j_cavendish+j_blueprint+j_joker+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1176
+JO	785	chains	j_cavendish+j_blueprint+j_brainstorm+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	1736
+JO	786	chains	j_cavendish+j_blueprint+j_brainstorm+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1624
+JO	787	chains	j_cavendish+j_joker+j_blueprint+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	7560
+JO	788	chains	j_cavendish+j_joker+j_blueprint+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	2520
+JO	789	chains	j_cavendish+j_joker+j_blueprint+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	7560
+JO	790	chains	j_cavendish+j_joker+j_blueprint+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	2520
+JO	791	chains	j_cavendish+j_joker+j_brainstorm+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	792	chains	j_cavendish+j_joker+j_brainstorm+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	793	chains	j_cavendish+j_brainstorm+j_blueprint+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	794	chains	j_cavendish+j_brainstorm+j_blueprint+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	728
+JO	795	chains	j_cavendish+j_brainstorm+j_blueprint+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	796	chains	j_cavendish+j_brainstorm+j_blueprint+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	728
+JO	797	chains	j_cavendish+j_brainstorm+j_joker+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	616
+JO	798	chains	j_cavendish+j_brainstorm+j_joker+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	616
+JO	799	chains	j_joker+j_blueprint+j_blueprint+j_cavendish+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	4648
+JO	800	chains	j_joker+j_blueprint+j_blueprint+j_brainstorm+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	801	chains	j_joker+j_blueprint+j_cavendish+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	1736
+JO	802	chains	j_joker+j_blueprint+j_cavendish+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1624
+JO	803	chains	j_joker+j_blueprint+j_brainstorm+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	3528
+JO	804	chains	j_joker+j_blueprint+j_brainstorm+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1176
+JO	805	chains	j_joker+j_blueprint+j_blueprint+j_cavendish+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	4648
+JO	806	chains	j_joker+j_blueprint+j_blueprint+j_brainstorm+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	807	chains	j_joker+j_blueprint+j_cavendish+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	1736
+JO	808	chains	j_joker+j_blueprint+j_cavendish+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1624
+JO	809	chains	j_joker+j_blueprint+j_brainstorm+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	3528
+JO	810	chains	j_joker+j_blueprint+j_brainstorm+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1176
+JO	811	chains	j_joker+j_cavendish+j_blueprint+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	812	chains	j_joker+j_cavendish+j_blueprint+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	728
+JO	813	chains	j_joker+j_cavendish+j_blueprint+j_blueprint+j_brainstorm	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	814	chains	j_joker+j_cavendish+j_blueprint+j_brainstorm+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	728
+JO	815	chains	j_joker+j_cavendish+j_brainstorm+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	616
+JO	816	chains	j_joker+j_cavendish+j_brainstorm+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	616
+JO	817	chains	j_joker+j_brainstorm+j_blueprint+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	7560
+JO	818	chains	j_joker+j_brainstorm+j_blueprint+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	2520
+JO	819	chains	j_joker+j_brainstorm+j_blueprint+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	7560
+JO	820	chains	j_joker+j_brainstorm+j_blueprint+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	2520
+JO	821	chains	j_joker+j_brainstorm+j_cavendish+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	822	chains	j_joker+j_brainstorm+j_cavendish+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	823	chains	j_brainstorm+j_blueprint+j_blueprint+j_cavendish+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	1624
+JO	824	chains	j_brainstorm+j_blueprint+j_blueprint+j_joker+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1176
+JO	825	chains	j_brainstorm+j_blueprint+j_cavendish+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	728
+JO	826	chains	j_brainstorm+j_blueprint+j_cavendish+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	616
+JO	827	chains	j_brainstorm+j_blueprint+j_joker+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	2520
+JO	828	chains	j_brainstorm+j_blueprint+j_joker+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	829	chains	j_brainstorm+j_blueprint+j_blueprint+j_cavendish+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	1624
+JO	830	chains	j_brainstorm+j_blueprint+j_blueprint+j_joker+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	1176
+JO	831	chains	j_brainstorm+j_blueprint+j_cavendish+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	728
+JO	832	chains	j_brainstorm+j_blueprint+j_cavendish+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	616
+JO	833	chains	j_brainstorm+j_blueprint+j_joker+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	2520
+JO	834	chains	j_brainstorm+j_blueprint+j_joker+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	840
+JO	835	chains	j_brainstorm+j_cavendish+j_blueprint+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	504
+JO	836	chains	j_brainstorm+j_cavendish+j_blueprint+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	392
+JO	837	chains	j_brainstorm+j_cavendish+j_blueprint+j_blueprint+j_joker	H_9,S_9,H_5,S_2,C_7	2	Pair	504
+JO	838	chains	j_brainstorm+j_cavendish+j_blueprint+j_joker+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	392
+JO	839	chains	j_brainstorm+j_cavendish+j_joker+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	280
+JO	840	chains	j_brainstorm+j_cavendish+j_joker+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	280
+JO	841	chains	j_brainstorm+j_joker+j_blueprint+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	4536
+JO	842	chains	j_brainstorm+j_joker+j_blueprint+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	843	chains	j_brainstorm+j_joker+j_blueprint+j_blueprint+j_cavendish	H_9,S_9,H_5,S_2,C_7	2	Pair	4536
+JO	844	chains	j_brainstorm+j_joker+j_blueprint+j_cavendish+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	1512
+JO	845	chains	j_brainstorm+j_joker+j_cavendish+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	504
+JO	846	chains	j_brainstorm+j_joker+j_cavendish+j_blueprint+j_blueprint	H_9,S_9,H_5,S_2,C_7	2	Pair	504
+JO	847	mutate	j_midas_mask+j_vampire+j_joker+j_photograph+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	848	mutate	j_midas_mask+j_vampire+j_joker+j_cavendish+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	849	mutate	j_midas_mask+j_vampire+j_photograph+j_joker+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	850	mutate	j_midas_mask+j_vampire+j_photograph+j_cavendish+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	851	mutate	j_midas_mask+j_vampire+j_cavendish+j_joker+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	852	mutate	j_midas_mask+j_vampire+j_cavendish+j_photograph+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	853	mutate	j_midas_mask+j_joker+j_vampire+j_photograph+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	854	mutate	j_midas_mask+j_joker+j_vampire+j_cavendish+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	855	mutate	j_midas_mask+j_joker+j_photograph+j_vampire+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	856	mutate	j_midas_mask+j_joker+j_photograph+j_cavendish+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	857	mutate	j_midas_mask+j_joker+j_cavendish+j_vampire+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	858	mutate	j_midas_mask+j_joker+j_cavendish+j_photograph+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	859	mutate	j_midas_mask+j_photograph+j_vampire+j_joker+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	860	mutate	j_midas_mask+j_photograph+j_vampire+j_cavendish+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	861	mutate	j_midas_mask+j_photograph+j_joker+j_vampire+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	862	mutate	j_midas_mask+j_photograph+j_joker+j_cavendish+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	863	mutate	j_midas_mask+j_photograph+j_cavendish+j_vampire+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	864	mutate	j_midas_mask+j_photograph+j_cavendish+j_joker+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	865	mutate	j_midas_mask+j_cavendish+j_vampire+j_joker+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	866	mutate	j_midas_mask+j_cavendish+j_vampire+j_photograph+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	867	mutate	j_midas_mask+j_cavendish+j_joker+j_vampire+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	868	mutate	j_midas_mask+j_cavendish+j_joker+j_photograph+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	869	mutate	j_midas_mask+j_cavendish+j_photograph+j_vampire+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	870	mutate	j_midas_mask+j_cavendish+j_photograph+j_joker+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	871	mutate	j_vampire+j_midas_mask+j_joker+j_photograph+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	872	mutate	j_vampire+j_midas_mask+j_joker+j_cavendish+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	873	mutate	j_vampire+j_midas_mask+j_photograph+j_joker+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	874	mutate	j_vampire+j_midas_mask+j_photograph+j_cavendish+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	875	mutate	j_vampire+j_midas_mask+j_cavendish+j_joker+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	876	mutate	j_vampire+j_midas_mask+j_cavendish+j_photograph+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	877	mutate	j_vampire+j_joker+j_midas_mask+j_photograph+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	878	mutate	j_vampire+j_joker+j_midas_mask+j_cavendish+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	879	mutate	j_vampire+j_joker+j_photograph+j_midas_mask+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	880	mutate	j_vampire+j_joker+j_photograph+j_cavendish+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	881	mutate	j_vampire+j_joker+j_cavendish+j_midas_mask+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	882	mutate	j_vampire+j_joker+j_cavendish+j_photograph+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	883	mutate	j_vampire+j_photograph+j_midas_mask+j_joker+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	884	mutate	j_vampire+j_photograph+j_midas_mask+j_cavendish+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	885	mutate	j_vampire+j_photograph+j_joker+j_midas_mask+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	886	mutate	j_vampire+j_photograph+j_joker+j_cavendish+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	887	mutate	j_vampire+j_photograph+j_cavendish+j_midas_mask+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	888	mutate	j_vampire+j_photograph+j_cavendish+j_joker+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	889	mutate	j_vampire+j_cavendish+j_midas_mask+j_joker+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	890	mutate	j_vampire+j_cavendish+j_midas_mask+j_photograph+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	891	mutate	j_vampire+j_cavendish+j_joker+j_midas_mask+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	892	mutate	j_vampire+j_cavendish+j_joker+j_photograph+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	893	mutate	j_vampire+j_cavendish+j_photograph+j_midas_mask+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	894	mutate	j_vampire+j_cavendish+j_photograph+j_joker+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	895	mutate	j_joker+j_midas_mask+j_vampire+j_photograph+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	896	mutate	j_joker+j_midas_mask+j_vampire+j_cavendish+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	897	mutate	j_joker+j_midas_mask+j_photograph+j_vampire+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	898	mutate	j_joker+j_midas_mask+j_photograph+j_cavendish+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	899	mutate	j_joker+j_midas_mask+j_cavendish+j_vampire+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	900	mutate	j_joker+j_midas_mask+j_cavendish+j_photograph+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	901	mutate	j_joker+j_vampire+j_midas_mask+j_photograph+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	902	mutate	j_joker+j_vampire+j_midas_mask+j_cavendish+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	903	mutate	j_joker+j_vampire+j_photograph+j_midas_mask+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	904	mutate	j_joker+j_vampire+j_photograph+j_cavendish+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	905	mutate	j_joker+j_vampire+j_cavendish+j_midas_mask+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	906	mutate	j_joker+j_vampire+j_cavendish+j_photograph+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	907	mutate	j_joker+j_photograph+j_midas_mask+j_vampire+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	908	mutate	j_joker+j_photograph+j_midas_mask+j_cavendish+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	909	mutate	j_joker+j_photograph+j_vampire+j_midas_mask+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	910	mutate	j_joker+j_photograph+j_vampire+j_cavendish+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	911	mutate	j_joker+j_photograph+j_cavendish+j_midas_mask+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	912	mutate	j_joker+j_photograph+j_cavendish+j_vampire+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	913	mutate	j_joker+j_cavendish+j_midas_mask+j_vampire+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	914	mutate	j_joker+j_cavendish+j_midas_mask+j_photograph+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	915	mutate	j_joker+j_cavendish+j_vampire+j_midas_mask+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	916	mutate	j_joker+j_cavendish+j_vampire+j_photograph+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	917	mutate	j_joker+j_cavendish+j_photograph+j_midas_mask+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	918	mutate	j_joker+j_cavendish+j_photograph+j_vampire+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	919	mutate	j_photograph+j_midas_mask+j_vampire+j_joker+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	920	mutate	j_photograph+j_midas_mask+j_vampire+j_cavendish+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	921	mutate	j_photograph+j_midas_mask+j_joker+j_vampire+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	922	mutate	j_photograph+j_midas_mask+j_joker+j_cavendish+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	923	mutate	j_photograph+j_midas_mask+j_cavendish+j_vampire+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	924	mutate	j_photograph+j_midas_mask+j_cavendish+j_joker+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	925	mutate	j_photograph+j_vampire+j_midas_mask+j_joker+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	926	mutate	j_photograph+j_vampire+j_midas_mask+j_cavendish+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	927	mutate	j_photograph+j_vampire+j_joker+j_midas_mask+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	928	mutate	j_photograph+j_vampire+j_joker+j_cavendish+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	756
+JO	929	mutate	j_photograph+j_vampire+j_cavendish+j_midas_mask+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	930	mutate	j_photograph+j_vampire+j_cavendish+j_joker+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	931	mutate	j_photograph+j_joker+j_midas_mask+j_vampire+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	932	mutate	j_photograph+j_joker+j_midas_mask+j_cavendish+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	933	mutate	j_photograph+j_joker+j_vampire+j_midas_mask+j_cavendish	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	934	mutate	j_photograph+j_joker+j_vampire+j_cavendish+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	935	mutate	j_photograph+j_joker+j_cavendish+j_midas_mask+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	863
+JO	936	mutate	j_photograph+j_joker+j_cavendish+j_vampire+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	792
+JO	937	mutate	j_photograph+j_cavendish+j_midas_mask+j_vampire+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	938	mutate	j_photograph+j_cavendish+j_midas_mask+j_joker+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	939	mutate	j_photograph+j_cavendish+j_vampire+j_midas_mask+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	940	mutate	j_photograph+j_cavendish+j_vampire+j_joker+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	941	mutate	j_photograph+j_cavendish+j_joker+j_midas_mask+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	942	mutate	j_photograph+j_cavendish+j_joker+j_vampire+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	528
+JO	943	mutate	j_cavendish+j_midas_mask+j_vampire+j_joker+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	944	mutate	j_cavendish+j_midas_mask+j_vampire+j_photograph+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	945	mutate	j_cavendish+j_midas_mask+j_joker+j_vampire+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	946	mutate	j_cavendish+j_midas_mask+j_joker+j_photograph+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	947	mutate	j_cavendish+j_midas_mask+j_photograph+j_vampire+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	948	mutate	j_cavendish+j_midas_mask+j_photograph+j_joker+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	949	mutate	j_cavendish+j_vampire+j_midas_mask+j_joker+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	950	mutate	j_cavendish+j_vampire+j_midas_mask+j_photograph+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	951	mutate	j_cavendish+j_vampire+j_joker+j_midas_mask+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	952	mutate	j_cavendish+j_vampire+j_joker+j_photograph+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	953	mutate	j_cavendish+j_vampire+j_photograph+j_midas_mask+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	954	mutate	j_cavendish+j_vampire+j_photograph+j_joker+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	955	mutate	j_cavendish+j_joker+j_midas_mask+j_vampire+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	956	mutate	j_cavendish+j_joker+j_midas_mask+j_photograph+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	957	mutate	j_cavendish+j_joker+j_vampire+j_midas_mask+j_photograph	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	528
+JO	958	mutate	j_cavendish+j_joker+j_vampire+j_photograph+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	528
+JO	959	mutate	j_cavendish+j_joker+j_photograph+j_midas_mask+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	960	mutate	j_cavendish+j_joker+j_photograph+j_vampire+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	528
+JO	961	mutate	j_cavendish+j_photograph+j_midas_mask+j_vampire+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	552
+JO	962	mutate	j_cavendish+j_photograph+j_midas_mask+j_joker+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	963	mutate	j_cavendish+j_photograph+j_vampire+j_midas_mask+j_joker	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	964	mutate	j_cavendish+j_photograph+j_vampire+j_joker+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	516
+JO	965	mutate	j_cavendish+j_photograph+j_joker+j_midas_mask+j_vampire	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	576
+JO	966	mutate	j_cavendish+j_photograph+j_joker+j_vampire+j_midas_mask	H_K:m_mult,D_K,S_2,C_5,H_9	2	Pair	528
+JO	967	baseball_copy	j_baseball+j_blueprint+j_flower_pot+j_brainstorm+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2759
+JO	968	baseball_copy	j_baseball+j_blueprint+j_flower_pot+j_joker+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2759
+JO	969	baseball_copy	j_baseball+j_blueprint+j_brainstorm+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1503
+JO	970	baseball_copy	j_baseball+j_blueprint+j_brainstorm+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3766
+JO	971	baseball_copy	j_baseball+j_blueprint+j_joker+j_flower_pot+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	4185
+JO	972	baseball_copy	j_baseball+j_blueprint+j_joker+j_brainstorm+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	4185
+JO	973	baseball_copy	j_baseball+j_flower_pot+j_blueprint+j_brainstorm+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1503
+JO	974	baseball_copy	j_baseball+j_flower_pot+j_blueprint+j_joker+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1333
+JO	975	baseball_copy	j_baseball+j_flower_pot+j_brainstorm+j_blueprint+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1333
+JO	976	baseball_copy	j_baseball+j_flower_pot+j_brainstorm+j_joker+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1085
+JO	977	baseball_copy	j_baseball+j_flower_pot+j_joker+j_blueprint+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1503
+JO	978	baseball_copy	j_baseball+j_flower_pot+j_joker+j_brainstorm+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1085
+JO	979	baseball_copy	j_baseball+j_brainstorm+j_blueprint+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2759
+JO	980	baseball_copy	j_baseball+j_brainstorm+j_blueprint+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	4185
+JO	981	baseball_copy	j_baseball+j_brainstorm+j_flower_pot+j_blueprint+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1333
+JO	982	baseball_copy	j_baseball+j_brainstorm+j_flower_pot+j_joker+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1085
+JO	983	baseball_copy	j_baseball+j_brainstorm+j_joker+j_blueprint+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	7533
+JO	984	baseball_copy	j_baseball+j_brainstorm+j_joker+j_flower_pot+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2511
+JO	985	baseball_copy	j_baseball+j_joker+j_blueprint+j_flower_pot+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	7533
+JO	986	baseball_copy	j_baseball+j_joker+j_blueprint+j_brainstorm+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3766
+JO	987	baseball_copy	j_baseball+j_joker+j_flower_pot+j_blueprint+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3766
+JO	988	baseball_copy	j_baseball+j_joker+j_flower_pot+j_brainstorm+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2511
+JO	989	baseball_copy	j_baseball+j_joker+j_brainstorm+j_blueprint+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	7533
+JO	990	baseball_copy	j_baseball+j_joker+j_brainstorm+j_flower_pot+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2511
+JO	991	baseball_copy	j_blueprint+j_baseball+j_flower_pot+j_brainstorm+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1503
+JO	992	baseball_copy	j_blueprint+j_baseball+j_flower_pot+j_joker+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1503
+JO	993	baseball_copy	j_blueprint+j_baseball+j_brainstorm+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1503
+JO	994	baseball_copy	j_blueprint+j_baseball+j_brainstorm+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3766
+JO	995	baseball_copy	j_blueprint+j_baseball+j_joker+j_flower_pot+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3766
+JO	996	baseball_copy	j_blueprint+j_baseball+j_joker+j_brainstorm+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3766
+JO	997	baseball_copy	j_blueprint+j_flower_pot+j_baseball+j_brainstorm+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5270
+JO	998	baseball_copy	j_blueprint+j_flower_pot+j_baseball+j_joker+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5766
+JO	999	baseball_copy	j_blueprint+j_flower_pot+j_brainstorm+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5270
+JO	1000	baseball_copy	j_blueprint+j_flower_pot+j_brainstorm+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5270
+JO	1001	baseball_copy	j_blueprint+j_flower_pot+j_joker+j_baseball+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5766
+JO	1002	baseball_copy	j_blueprint+j_flower_pot+j_joker+j_brainstorm+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5766
+JO	1003	baseball_copy	j_blueprint+j_brainstorm+j_baseball+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	806
+JO	1004	baseball_copy	j_blueprint+j_brainstorm+j_baseball+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1674
+JO	1005	baseball_copy	j_blueprint+j_brainstorm+j_flower_pot+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	806
+JO	1006	baseball_copy	j_blueprint+j_brainstorm+j_flower_pot+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	806
+JO	1007	baseball_copy	j_blueprint+j_brainstorm+j_joker+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1674
+JO	1008	baseball_copy	j_blueprint+j_brainstorm+j_joker+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1674
+JO	1009	baseball_copy	j_blueprint+j_joker+j_baseball+j_flower_pot+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3038
+JO	1010	baseball_copy	j_blueprint+j_joker+j_baseball+j_brainstorm+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3906
+JO	1011	baseball_copy	j_blueprint+j_joker+j_flower_pot+j_baseball+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3038
+JO	1012	baseball_copy	j_blueprint+j_joker+j_flower_pot+j_brainstorm+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3038
+JO	1013	baseball_copy	j_blueprint+j_joker+j_brainstorm+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3906
+JO	1014	baseball_copy	j_blueprint+j_joker+j_brainstorm+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3906
+JO	1015	baseball_copy	j_flower_pot+j_baseball+j_blueprint+j_brainstorm+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5270
+JO	1016	baseball_copy	j_flower_pot+j_baseball+j_blueprint+j_joker+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3162
+JO	1017	baseball_copy	j_flower_pot+j_baseball+j_brainstorm+j_blueprint+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2170
+JO	1018	baseball_copy	j_flower_pot+j_baseball+j_brainstorm+j_joker+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1922
+JO	1019	baseball_copy	j_flower_pot+j_baseball+j_joker+j_blueprint+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	7254
+JO	1020	baseball_copy	j_flower_pot+j_baseball+j_joker+j_brainstorm+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2418
+JO	1021	baseball_copy	j_flower_pot+j_blueprint+j_baseball+j_brainstorm+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2759
+JO	1022	baseball_copy	j_flower_pot+j_blueprint+j_baseball+j_joker+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3255
+JO	1023	baseball_copy	j_flower_pot+j_blueprint+j_brainstorm+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5270
+JO	1024	baseball_copy	j_flower_pot+j_blueprint+j_brainstorm+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5270
+JO	1025	baseball_copy	j_flower_pot+j_blueprint+j_joker+j_baseball+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3162
+JO	1026	baseball_copy	j_flower_pot+j_blueprint+j_joker+j_brainstorm+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3162
+JO	1027	baseball_copy	j_flower_pot+j_brainstorm+j_baseball+j_blueprint+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2170
+JO	1028	baseball_copy	j_flower_pot+j_brainstorm+j_baseball+j_joker+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1922
+JO	1029	baseball_copy	j_flower_pot+j_brainstorm+j_blueprint+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2759
+JO	1030	baseball_copy	j_flower_pot+j_brainstorm+j_blueprint+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2170
+JO	1031	baseball_copy	j_flower_pot+j_brainstorm+j_joker+j_baseball+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1922
+JO	1032	baseball_copy	j_flower_pot+j_brainstorm+j_joker+j_blueprint+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2759
+JO	1033	baseball_copy	j_flower_pot+j_joker+j_baseball+j_blueprint+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	7254
+JO	1034	baseball_copy	j_flower_pot+j_joker+j_baseball+j_brainstorm+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2418
+JO	1035	baseball_copy	j_flower_pot+j_joker+j_blueprint+j_baseball+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3255
+JO	1036	baseball_copy	j_flower_pot+j_joker+j_blueprint+j_brainstorm+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	7254
+JO	1037	baseball_copy	j_flower_pot+j_joker+j_brainstorm+j_baseball+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2418
+JO	1038	baseball_copy	j_flower_pot+j_joker+j_brainstorm+j_blueprint+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3255
+JO	1039	baseball_copy	j_brainstorm+j_baseball+j_blueprint+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1922
+JO	1040	baseball_copy	j_brainstorm+j_baseball+j_blueprint+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2790
+JO	1041	baseball_copy	j_brainstorm+j_baseball+j_flower_pot+j_blueprint+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1054
+JO	1042	baseball_copy	j_brainstorm+j_baseball+j_flower_pot+j_joker+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	806
+JO	1043	baseball_copy	j_brainstorm+j_baseball+j_joker+j_blueprint+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5022
+JO	1044	baseball_copy	j_brainstorm+j_baseball+j_joker+j_flower_pot+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1674
+JO	1045	baseball_copy	j_brainstorm+j_blueprint+j_baseball+j_flower_pot+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1085
+JO	1046	baseball_copy	j_brainstorm+j_blueprint+j_baseball+j_joker+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2511
+JO	1047	baseball_copy	j_brainstorm+j_blueprint+j_flower_pot+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1922
+JO	1048	baseball_copy	j_brainstorm+j_blueprint+j_flower_pot+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1922
+JO	1049	baseball_copy	j_brainstorm+j_blueprint+j_joker+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2790
+JO	1050	baseball_copy	j_brainstorm+j_blueprint+j_joker+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2790
+JO	1051	baseball_copy	j_brainstorm+j_flower_pot+j_baseball+j_blueprint+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1054
+JO	1052	baseball_copy	j_brainstorm+j_flower_pot+j_baseball+j_joker+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	806
+JO	1053	baseball_copy	j_brainstorm+j_flower_pot+j_blueprint+j_baseball+j_joker	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1085
+JO	1054	baseball_copy	j_brainstorm+j_flower_pot+j_blueprint+j_joker+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1054
+JO	1055	baseball_copy	j_brainstorm+j_flower_pot+j_joker+j_baseball+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	806
+JO	1056	baseball_copy	j_brainstorm+j_flower_pot+j_joker+j_blueprint+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1085
+JO	1057	baseball_copy	j_brainstorm+j_joker+j_baseball+j_blueprint+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5022
+JO	1058	baseball_copy	j_brainstorm+j_joker+j_baseball+j_flower_pot+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1674
+JO	1059	baseball_copy	j_brainstorm+j_joker+j_blueprint+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2511
+JO	1060	baseball_copy	j_brainstorm+j_joker+j_blueprint+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5022
+JO	1061	baseball_copy	j_brainstorm+j_joker+j_flower_pot+j_baseball+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1674
+JO	1062	baseball_copy	j_brainstorm+j_joker+j_flower_pot+j_blueprint+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2511
+JO	1063	baseball_copy	j_joker+j_baseball+j_blueprint+j_flower_pot+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5270
+JO	1064	baseball_copy	j_joker+j_baseball+j_blueprint+j_brainstorm+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3906
+JO	1065	baseball_copy	j_joker+j_baseball+j_flower_pot+j_blueprint+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2170
+JO	1066	baseball_copy	j_joker+j_baseball+j_flower_pot+j_brainstorm+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1922
+JO	1067	baseball_copy	j_joker+j_baseball+j_brainstorm+j_blueprint+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	8370
+JO	1068	baseball_copy	j_joker+j_baseball+j_brainstorm+j_flower_pot+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2790
+JO	1069	baseball_copy	j_joker+j_blueprint+j_baseball+j_flower_pot+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2759
+JO	1070	baseball_copy	j_joker+j_blueprint+j_baseball+j_brainstorm+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	4185
+JO	1071	baseball_copy	j_joker+j_blueprint+j_flower_pot+j_baseball+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5270
+JO	1072	baseball_copy	j_joker+j_blueprint+j_flower_pot+j_brainstorm+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	5270
+JO	1073	baseball_copy	j_joker+j_blueprint+j_brainstorm+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3906
+JO	1074	baseball_copy	j_joker+j_blueprint+j_brainstorm+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	3906
+JO	1075	baseball_copy	j_joker+j_flower_pot+j_baseball+j_blueprint+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2170
+JO	1076	baseball_copy	j_joker+j_flower_pot+j_baseball+j_brainstorm+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1922
+JO	1077	baseball_copy	j_joker+j_flower_pot+j_blueprint+j_baseball+j_brainstorm	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2759
+JO	1078	baseball_copy	j_joker+j_flower_pot+j_blueprint+j_brainstorm+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2170
+JO	1079	baseball_copy	j_joker+j_flower_pot+j_brainstorm+j_baseball+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	1922
+JO	1080	baseball_copy	j_joker+j_flower_pot+j_brainstorm+j_blueprint+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2759
+JO	1081	baseball_copy	j_joker+j_brainstorm+j_baseball+j_blueprint+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	8370
+JO	1082	baseball_copy	j_joker+j_brainstorm+j_baseball+j_flower_pot+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2790
+JO	1083	baseball_copy	j_joker+j_brainstorm+j_blueprint+j_baseball+j_flower_pot	H_A,S_A,C_K,D_K,H_2	5	Two Pair	4185
+JO	1084	baseball_copy	j_joker+j_brainstorm+j_blueprint+j_flower_pot+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	8370
+JO	1085	baseball_copy	j_joker+j_brainstorm+j_flower_pot+j_baseball+j_blueprint	H_A,S_A,C_K,D_K,H_2	5	Two Pair	2790
+JO	1086	baseball_copy	j_joker+j_brainstorm+j_flower_pot+j_blueprint+j_baseball	H_A,S_A,C_K,D_K,H_2	5	Two Pair	4185
+JO	1087	six	j_joker+j_cavendish+j_jolly+j_blueprint+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1200
+JO	1088	six	j_joker+j_cavendish+j_blueprint+j_brainstorm+j_jolly+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1200
+JO	1089	six	j_joker+j_cavendish+j_blueprint+j_brainstorm+j_photograph+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1200
+JO	1090	six	j_joker+j_cavendish+j_brainstorm+j_photograph+j_jolly+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	1080
+JO	1091	six	j_joker+j_jolly+j_cavendish+j_blueprint+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1092	six	j_joker+j_jolly+j_cavendish+j_blueprint+j_photograph+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1920
+JO	1093	six	j_joker+j_jolly+j_blueprint+j_brainstorm+j_cavendish+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2160
+JO	1094	six	j_joker+j_jolly+j_brainstorm+j_photograph+j_cavendish+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1095	six	j_joker+j_jolly+j_brainstorm+j_photograph+j_blueprint+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	5400
+JO	1096	six	j_joker+j_blueprint+j_cavendish+j_jolly+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1097	six	j_joker+j_blueprint+j_jolly+j_brainstorm+j_cavendish+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1098	six	j_joker+j_blueprint+j_brainstorm+j_photograph+j_cavendish+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1099	six	j_joker+j_brainstorm+j_cavendish+j_jolly+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1100	six	j_joker+j_brainstorm+j_jolly+j_blueprint+j_cavendish+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	5400
+JO	1101	six	j_joker+j_brainstorm+j_blueprint+j_photograph+j_cavendish+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1102	six	j_joker+j_photograph+j_cavendish+j_jolly+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1200
+JO	1103	six	j_joker+j_photograph+j_jolly+j_blueprint+j_cavendish+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	4440
+JO	1104	six	j_joker+j_photograph+j_jolly+j_blueprint+j_brainstorm+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2160
+JO	1105	six	j_joker+j_photograph+j_blueprint+j_brainstorm+j_cavendish+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1106	six	j_cavendish+j_joker+j_jolly+j_blueprint+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	6480
+JO	1107	six	j_cavendish+j_joker+j_blueprint+j_brainstorm+j_jolly+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	4560
+JO	1108	six	j_cavendish+j_joker+j_brainstorm+j_photograph+j_jolly+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1109	six	j_cavendish+j_joker+j_brainstorm+j_photograph+j_blueprint+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1920
+JO	1110	six	j_cavendish+j_jolly+j_joker+j_blueprint+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	6480
+JO	1111	six	j_cavendish+j_jolly+j_blueprint+j_brainstorm+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	5520
+JO	1112	six	j_cavendish+j_jolly+j_blueprint+j_brainstorm+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	5520
+JO	1113	six	j_cavendish+j_jolly+j_brainstorm+j_photograph+j_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	1920
+JO	1114	six	j_cavendish+j_blueprint+j_joker+j_jolly+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1115	six	j_cavendish+j_blueprint+j_joker+j_jolly+j_photograph+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1116	six	j_cavendish+j_blueprint+j_jolly+j_brainstorm+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2640
+JO	1117	six	j_cavendish+j_blueprint+j_brainstorm+j_photograph+j_joker+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	3600
+JO	1118	six	j_cavendish+j_blueprint+j_brainstorm+j_photograph+j_jolly+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	3600
+JO	1119	six	j_cavendish+j_brainstorm+j_joker+j_jolly+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1120	six	j_cavendish+j_brainstorm+j_jolly+j_blueprint+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1560
+JO	1121	six	j_cavendish+j_brainstorm+j_blueprint+j_photograph+j_joker+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1122	six	j_cavendish+j_photograph+j_joker+j_jolly+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	6480
+JO	1123	six	j_cavendish+j_photograph+j_jolly+j_blueprint+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1124	six	j_cavendish+j_photograph+j_blueprint+j_brainstorm+j_joker+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	3600
+JO	1125	six	j_jolly+j_joker+j_cavendish+j_blueprint+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1920
+JO	1126	six	j_jolly+j_joker+j_blueprint+j_brainstorm+j_cavendish+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2880
+JO	1127	six	j_jolly+j_joker+j_blueprint+j_brainstorm+j_photograph+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2880
+JO	1128	six	j_jolly+j_joker+j_brainstorm+j_photograph+j_cavendish+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	2160
+JO	1129	six	j_jolly+j_cavendish+j_joker+j_blueprint+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1130	six	j_jolly+j_cavendish+j_joker+j_blueprint+j_photograph+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1131	six	j_jolly+j_cavendish+j_blueprint+j_brainstorm+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1132	six	j_jolly+j_cavendish+j_brainstorm+j_photograph+j_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	1440
+JO	1133	six	j_jolly+j_cavendish+j_brainstorm+j_photograph+j_blueprint+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	1560
+JO	1134	six	j_jolly+j_blueprint+j_joker+j_cavendish+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2040
+JO	1135	six	j_jolly+j_blueprint+j_cavendish+j_brainstorm+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	3600
+JO	1136	six	j_jolly+j_blueprint+j_brainstorm+j_photograph+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2880
+JO	1137	six	j_jolly+j_brainstorm+j_joker+j_cavendish+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1138	six	j_jolly+j_brainstorm+j_joker+j_cavendish+j_photograph+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	2160
+JO	1139	six	j_jolly+j_brainstorm+j_cavendish+j_blueprint+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2040
+JO	1140	six	j_jolly+j_brainstorm+j_blueprint+j_photograph+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1141	six	j_jolly+j_photograph+j_joker+j_cavendish+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1920
+JO	1142	six	j_jolly+j_photograph+j_cavendish+j_blueprint+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1560
+JO	1143	six	j_jolly+j_photograph+j_blueprint+j_brainstorm+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2880
+JO	1144	six	j_blueprint+j_joker+j_cavendish+j_jolly+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1440
+JO	1145	six	j_blueprint+j_joker+j_cavendish+j_jolly+j_photograph+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1440
+JO	1146	six	j_blueprint+j_joker+j_jolly+j_brainstorm+j_cavendish+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2160
+JO	1147	six	j_blueprint+j_joker+j_brainstorm+j_photograph+j_cavendish+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1148	six	j_blueprint+j_joker+j_brainstorm+j_photograph+j_jolly+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2160
+JO	1149	six	j_blueprint+j_cavendish+j_joker+j_jolly+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	4320
+JO	1150	six	j_blueprint+j_cavendish+j_jolly+j_brainstorm+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	4080
+JO	1151	six	j_blueprint+j_cavendish+j_jolly+j_brainstorm+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	4080
+JO	1152	six	j_blueprint+j_cavendish+j_brainstorm+j_photograph+j_joker+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	3600
+JO	1153	six	j_blueprint+j_jolly+j_joker+j_cavendish+j_brainstorm+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2400
+JO	1154	six	j_blueprint+j_jolly+j_cavendish+j_brainstorm+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	2160
+JO	1155	six	j_blueprint+j_jolly+j_brainstorm+j_photograph+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2880
+JO	1156	six	j_blueprint+j_brainstorm+j_joker+j_cavendish+j_jolly+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	960
+JO	1157	six	j_blueprint+j_brainstorm+j_cavendish+j_jolly+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	1158	six	j_blueprint+j_brainstorm+j_cavendish+j_jolly+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	1159	six	j_blueprint+j_brainstorm+j_jolly+j_photograph+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	1440
+JO	1160	six	j_blueprint+j_photograph+j_joker+j_cavendish+j_jolly+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	2040
+JO	1161	six	j_blueprint+j_photograph+j_joker+j_cavendish+j_brainstorm+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	2040
+JO	1162	six	j_blueprint+j_photograph+j_cavendish+j_jolly+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1163	six	j_blueprint+j_photograph+j_jolly+j_brainstorm+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1164	six	j_blueprint+j_photograph+j_jolly+j_brainstorm+j_cavendish+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	2280
+JO	1165	six	j_brainstorm+j_joker+j_cavendish+j_jolly+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1320
+JO	1166	six	j_brainstorm+j_joker+j_jolly+j_blueprint+j_cavendish+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	4320
+JO	1167	six	j_brainstorm+j_joker+j_jolly+j_blueprint+j_photograph+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1168	six	j_brainstorm+j_joker+j_blueprint+j_photograph+j_cavendish+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1320
+JO	1169	six	j_brainstorm+j_cavendish+j_joker+j_jolly+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1080
+JO	1170	six	j_brainstorm+j_cavendish+j_jolly+j_blueprint+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	840
+JO	1171	six	j_brainstorm+j_cavendish+j_jolly+j_blueprint+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	1080
+JO	1172	six	j_brainstorm+j_cavendish+j_blueprint+j_photograph+j_joker+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1080
+JO	1173	six	j_brainstorm+j_jolly+j_joker+j_cavendish+j_blueprint+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1174	six	j_brainstorm+j_jolly+j_cavendish+j_blueprint+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1320
+JO	1175	six	j_brainstorm+j_jolly+j_cavendish+j_blueprint+j_photograph+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	1560
+JO	1176	six	j_brainstorm+j_jolly+j_blueprint+j_photograph+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1177	six	j_brainstorm+j_blueprint+j_joker+j_cavendish+j_jolly+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1320
+JO	1178	six	j_brainstorm+j_blueprint+j_joker+j_cavendish+j_photograph+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1320
+JO	1179	six	j_brainstorm+j_blueprint+j_cavendish+j_jolly+j_joker+j_photograph	D_K,H_K,D_5,C_9,S_3	2	Pair	1440
+JO	1180	six	j_brainstorm+j_blueprint+j_jolly+j_photograph+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2160
+JO	1181	six	j_brainstorm+j_blueprint+j_jolly+j_photograph+j_cavendish+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	1920
+JO	1182	six	j_brainstorm+j_photograph+j_joker+j_cavendish+j_jolly+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	960
+JO	1183	six	j_brainstorm+j_photograph+j_cavendish+j_jolly+j_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	720
+JO	1184	six	j_brainstorm+j_photograph+j_cavendish+j_jolly+j_blueprint+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	840
+JO	1185	six	j_brainstorm+j_photograph+j_jolly+j_blueprint+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1186	six	j_photograph+j_joker+j_cavendish+j_jolly+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	2040
+JO	1187	six	j_photograph+j_joker+j_cavendish+j_jolly+j_brainstorm+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	1320
+JO	1188	six	j_photograph+j_joker+j_jolly+j_blueprint+j_cavendish+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	5400
+JO	1189	six	j_photograph+j_joker+j_blueprint+j_brainstorm+j_cavendish+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	2040
+JO	1190	six	j_photograph+j_joker+j_blueprint+j_brainstorm+j_jolly+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1191	six	j_photograph+j_cavendish+j_joker+j_jolly+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1192	six	j_photograph+j_cavendish+j_jolly+j_blueprint+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1200
+JO	1193	six	j_photograph+j_cavendish+j_jolly+j_blueprint+j_brainstorm+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1194	six	j_photograph+j_cavendish+j_blueprint+j_brainstorm+j_joker+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1195	six	j_photograph+j_jolly+j_joker+j_cavendish+j_blueprint+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1196	six	j_photograph+j_jolly+j_joker+j_cavendish+j_brainstorm+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	1800
+JO	1197	six	j_photograph+j_jolly+j_cavendish+j_blueprint+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1198	six	j_photograph+j_jolly+j_blueprint+j_brainstorm+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1199	six	j_photograph+j_blueprint+j_joker+j_cavendish+j_jolly+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	1680
+JO	1200	six	j_photograph+j_blueprint+j_cavendish+j_jolly+j_joker+j_brainstorm	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1201	six	j_photograph+j_blueprint+j_jolly+j_brainstorm+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2520
+JO	1202	six	j_photograph+j_brainstorm+j_joker+j_cavendish+j_jolly+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	1320
+JO	1203	six	j_photograph+j_brainstorm+j_joker+j_cavendish+j_blueprint+j_jolly	D_K,H_K,D_5,C_9,S_3	2	Pair	1560
+JO	1204	six	j_photograph+j_brainstorm+j_cavendish+j_jolly+j_joker+j_blueprint	D_K,H_K,D_5,C_9,S_3	2	Pair	1080
+JO	1205	six	j_photograph+j_brainstorm+j_jolly+j_blueprint+j_joker+j_cavendish	D_K,H_K,D_5,C_9,S_3	2	Pair	2160
+JO	1206	six	j_photograph+j_brainstorm+j_blueprint+j_jolly+j_cavendish+j_joker	D_K,H_K,D_5,C_9,S_3	2	Pair	2280

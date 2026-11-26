@@ -1,0 +1,8 @@
+* text=auto
+# Parity fixtures are byte-exact test data: never rewrite line endings.
+engine/tests/fixtures/** -text
+engine-py/tests/fixtures/** -text
+tools/extract_content/content.json -text
+# Shell scripts and arm configs run on Linux boxes: always LF.
+*.sh text eol=lf
+*.conf text eol=lf

@@ -1,0 +1,32 @@
+# The game itself: never commit it. Extract the Lua source of your own copy of Balatro v1.0.1o
+# into vendor/balatro_src/ (or point BALATRO_SRC at it); `python tools/check_no_game_code.py` checks the repo for copies.
+/vendor/
+/backup/
+*.jkr
+*.exe
+*.dll
+
+# Build output
+target/
+*.pyd
+*.so
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# Python environments
+.venv/
+.venv*/
+
+# Weights, runs, logs and scratch (large, regenerable)
+*.pt
+*.pth
+*.ckpt
+/training/
+/runs/
+/scratchpad/
+/harness/logs/
+*.log
+engine-py/python/tests/_traces/
+tools/headless_oracle/*_err.txt

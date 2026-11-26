@@ -1,0 +1,27 @@
+DI	b_red	TESTSEED	2	5	8	4	0	bl_head	v_crystal_ball	tag_economy	tag_investment	-	-
+DI	b_magic	TESTSEED	3	5	8	4	0	bl_head	v_directors_cut	tag_economy	tag_investment	c_fool,c_fool	v_crystal_ball
+DI	b_nebula	TESTSEED	1	5	8	4	0	bl_head	v_crystal_ball	tag_economy	tag_investment	-	v_telescope
+DI	b_ghost	TESTSEED	2	5	8	4	2	bl_head	v_crystal_ball	tag_economy	tag_investment	c_hex	-
+DI	b_zodiac	TESTSEED	2	5	8	4	0	bl_head	v_crystal_ball	tag_economy	tag_investment	-	v_overstock_norm,v_planet_merchant,v_tarot_merchant
+DI	b_red	BALATRO1	2	5	8	4	0	bl_psychic	v_crystal_ball	tag_double	tag_economy	-	-
+DI	b_magic	BALATRO1	3	5	8	4	0	bl_psychic	v_hone	tag_double	tag_economy	c_fool,c_fool	v_crystal_ball
+DI	b_nebula	BALATRO1	1	5	8	4	0	bl_psychic	v_crystal_ball	tag_double	tag_economy	-	v_telescope
+DI	b_ghost	BALATRO1	2	5	8	4	2	bl_psychic	v_crystal_ball	tag_double	tag_economy	c_hex	-
+DI	b_zodiac	BALATRO1	2	5	8	4	0	bl_psychic	v_crystal_ball	tag_double	tag_economy	-	v_overstock_norm,v_planet_merchant,v_tarot_merchant
+DI	b_red	AAAAAAAA	2	5	8	4	0	bl_manacle	v_planet_merchant	tag_skip	tag_economy	-	-
+DI	b_magic	AAAAAAAA	3	5	8	4	0	bl_manacle	v_planet_merchant	tag_skip	tag_economy	c_fool,c_fool	v_crystal_ball
+DI	b_nebula	AAAAAAAA	1	5	8	4	0	bl_manacle	v_planet_merchant	tag_skip	tag_economy	-	v_telescope
+DI	b_ghost	AAAAAAAA	2	5	8	4	2	bl_manacle	v_planet_merchant	tag_skip	tag_economy	c_hex	-
+DI	b_zodiac	AAAAAAAA	2	5	8	4	0	bl_manacle	v_reroll_surplus	tag_skip	tag_economy	-	v_overstock_norm,v_planet_merchant,v_tarot_merchant
+DA	b_anaglyph	TESTSEED	1	Small	-
+DA	b_anaglyph	TESTSEED	2	Big	-
+DA	b_anaglyph	TESTSEED	3	Boss	tag_double
+DA	b_anaglyph	AAAAAAAA	1	Small	-
+DA	b_anaglyph	AAAAAAAA	2	Big	-
+DA	b_anaglyph	AAAAAAAA	3	Boss	tag_double
+DP	b_red	TESTSEED	56
+DP	b_plasma	TESTSEED	225
+DP	b_red	BALATRO1	56
+DP	b_plasma	BALATRO1	225
+DP	b_red	AAAAAAAA	60
+DP	b_plasma	AAAAAAAA	256

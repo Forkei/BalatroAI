@@ -1,0 +1,14 @@
+EH	play	start	SELECTING_HAND	4	4	7	0	4	-
+EH	play	play3	SELECTING_HAND	3	4	4	0	4	-
+EH	play	play3b	SELECTING_HAND	2	4	1	0	4	-
+EH	play	play1	GAME_OVER	1	4	0	0	4	-
+EH	discard	start	SELECTING_HAND	4	4	7	0	4	-
+EH	discard	discard5	SELECTING_HAND	4	3	2	0	4	-
+EH	discard	discard2	GAME_OVER	4	2	0	0	4	-
+EH	bones	start	SELECTING_HAND	4	4	7	0	4	-
+EH	bones	with_bones	SELECTING_HAND	4	4	7	0	4	j_mr_bones
+EH	bones	play3	SELECTING_HAND	3	4	4	0	4	j_mr_bones
+EH	bones	play3b	SELECTING_HAND	2	4	1	0	4	j_mr_bones
+EH	bones	play1	GAME_OVER	1	4	0	0	4	-
+EH	hanged	start	SELECTING_HAND	4	4	2	0	4	-
+EH	hanged	use_hanged_man	GAME_OVER	4	4	0	0	4	-

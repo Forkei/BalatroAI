@@ -1,0 +1,6 @@
+ED	deal	before	BLIND_SELECT	4	4	0	0	4	-	0
+ED	deal	select_blind	GAME_OVER	4	4	0	0	4	-	1
+ED	deal_bones	before	BLIND_SELECT	4	4	0	0	4	j_mr_bones	0
+ED	deal_bones	select_blind	GAME_OVER	4	4	0	0	4	j_mr_bones	1
+ED	deal_big	before	BLIND_SELECT	4	4	0	0	10	-	1
+ED	deal_big	select_blind	GAME_OVER	4	4	0	0	10	-	2

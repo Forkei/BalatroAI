@@ -1,0 +1,48 @@
+ORB	FIDE0001	start	1,1,1,1,1,1,1,1,1,1,1,1	0.52877140315250004	Four of a Kind/Straight Flush/High Card	1
+ORB	FIDE0001	ante2_blind_select	1,1,1,1,1,1,1,1,1,1,1,1	0.50371833288989998	Flush/Three of a Kind/Two Pair	2
+ORB	FIDE0001	ante2_small_shop	1,1,1,1,1,1,1,1,1,1,1,1	0.50371833288989998	Flush/Three of a Kind/Two Pair	2
+ORB	FIDE0001	hieroglyph	1,1,1,1,1,1,1,1,1,1,1,1	0.50371833288989998	Four of a Kind/Straight Flush/High Card	1
+ORB	FIDE0001	ante1_again_select	1,1,1,1,1,1,1,1,1,1,1,1	0.50371833288989998	Four of a Kind/Straight Flush/High Card	1
+ORB	FIDE0001	skip_big_orbital	1,1,1,1,1,1,1,1,4,1,1,1	0.50371833288989998	Four of a Kind/Straight Flush/High Card	1
+ORB	FIDE0001	afterround1	1,1,1,1,1,1,1,1,4,1,1,1	0.50371833288989998	Flush/Three of a Kind/Two Pair	2
+ORB	FIDE0001	afterselect1	1,1,1,1,1,1,1,1,4,1,1,1	0.50371833288989998	Flush/Three of a Kind/Two Pair	2
+ORB	FIDE0001	afterround2	1,1,1,1,1,1,1,1,4,1,1,1	0.50371833288989998	Flush/Three of a Kind/Two Pair	2
+ORB	FIDE0001	afterselect2	1,1,1,1,1,1,1,1,4,1,1,1	0.50371833288989998	Flush/Three of a Kind/Two Pair	2
+ORB	FIDE0001	afterround3	1,1,1,1,1,1,1,1,4,1,1,1	0.50371833288989998	Flush/Three of a Kind/Two Pair	2
+ORB	FIDE0001	afterselect3	1,1,1,1,1,1,1,1,4,1,1,1	0.50371833288989998	Flush/Three of a Kind/Two Pair	2
+ORB	FIDB0001	start	1,1,1,1,1,1,1,1,1,1,1,1	0.6746411719605	Two Pair/Three of a Kind/Straight	1
+ORB	FIDB0001	ante2_blind_select	1,1,1,1,1,1,1,1,1,1,1,1	0.25156593128600002	High Card/Flush/Pair	2
+ORB	FIDB0001	ante2_small_shop	1,1,1,1,1,1,1,1,1,1,1,1	0.25156593128600002	High Card/Flush/Pair	2
+ORB	FIDB0001	hieroglyph	1,1,1,1,1,1,1,1,1,1,1,1	0.25156593128600002	Two Pair/Three of a Kind/Straight	1
+ORB	FIDB0001	ante1_again_select	1,1,1,1,1,1,1,1,1,1,1,1	0.25156593128600002	Two Pair/Three of a Kind/Straight	1
+ORB	FIDB0001	skip_big_orbital	1,1,1,4,1,1,1,1,1,1,1,1	0.25156593128600002	Two Pair/Three of a Kind/Straight	1
+ORB	FIDB0001	afterround1	1,1,1,4,1,1,1,1,1,1,1,1	0.25156593128600002	High Card/Flush/Pair	2
+ORB	FIDB0001	afterselect1	1,1,1,4,1,1,1,1,1,1,1,1	0.25156593128600002	High Card/Flush/Pair	2
+ORB	FIDB0001	afterround2	1,1,1,4,1,1,1,1,1,1,1,1	0.25156593128600002	High Card/Flush/Pair	2
+ORB	FIDB0001	afterselect2	1,1,1,4,1,1,1,1,1,1,1,1	0.25156593128600002	High Card/Flush/Pair	2
+ORB	FIDB0001	afterround3	1,1,1,4,1,1,1,1,1,1,1,1	0.25156593128600002	High Card/Flush/Pair	2
+ORB	FIDB0001	afterselect3	1,1,1,4,1,1,1,1,1,1,1,1	0.25156593128600002	High Card/Flush/Pair	2
+ORB	FIDC0007	start	1,1,1,1,1,1,1,1,1,1,1,1	0.85801800559730002	High Card/Three of a Kind/Four of a Kind	1
+ORB	FIDC0007	ante2_blind_select	1,1,1,1,1,1,1,1,1,1,1,1	0.46739304415130001	Flush/Four of a Kind/High Card	2
+ORB	FIDC0007	ante2_small_shop	1,1,1,1,1,1,1,1,1,1,1,1	0.46739304415130001	Flush/Four of a Kind/High Card	2
+ORB	FIDC0007	hieroglyph	1,1,1,1,1,1,1,1,1,1,1,1	0.46739304415130001	High Card/Three of a Kind/Four of a Kind	1
+ORB	FIDC0007	ante1_again_select	1,1,1,1,1,1,1,1,1,1,1,1	0.46739304415130001	High Card/Three of a Kind/Four of a Kind	1
+ORB	FIDC0007	skip_big_orbital	1,1,1,4,1,1,1,1,1,1,1,1	0.46739304415130001	High Card/Three of a Kind/Four of a Kind	1
+ORB	FIDC0007	afterround1	1,1,1,4,1,1,1,1,1,1,1,1	0.46739304415130001	Flush/Four of a Kind/High Card	2
+ORB	FIDC0007	afterselect1	1,1,1,4,1,1,1,1,1,1,1,1	0.46739304415130001	Flush/Four of a Kind/High Card	2
+ORB	FIDC0007	afterround2	1,1,1,4,1,1,1,1,1,1,1,1	0.46739304415130001	Flush/Four of a Kind/High Card	2
+ORB	FIDC0007	afterselect2	1,1,1,4,1,1,1,1,1,1,1,1	0.46739304415130001	Flush/Four of a Kind/High Card	2
+ORB	FIDC0007	afterround3	1,1,1,4,1,1,1,1,1,1,1,1	0.46739304415130001	Flush/Four of a Kind/High Card	2
+ORB	FIDC0007	afterselect3	1,1,1,4,1,1,1,1,1,1,1,1	0.46739304415130001	Flush/Four of a Kind/High Card	2
+ORB	FIDD0013	start	1,1,1,1,1,1,1,1,1,1,1,1	0.44716582677610001	Straight/Flush/Flush	1
+ORB	FIDD0013	ante2_blind_select	1,1,1,1,1,1,1,1,1,1,1,1	0.33428218928230002	Pair/Full House/Four of a Kind	2
+ORB	FIDD0013	ante2_small_shop	1,1,1,1,1,1,1,1,1,1,1,1	0.33428218928230002	Pair/Full House/Four of a Kind	2
+ORB	FIDD0013	hieroglyph	1,1,1,1,1,1,1,1,1,1,1,1	0.33428218928230002	Straight/Flush/Flush	1
+ORB	FIDD0013	ante1_again_select	1,1,1,1,1,1,1,1,1,1,1,1	0.33428218928230002	Straight/Flush/Flush	1
+ORB	FIDD0013	skip_big_orbital	1,1,1,1,1,4,1,1,1,1,1,1	0.33428218928230002	Straight/Flush/Flush	1
+ORB	FIDD0013	afterround1	1,1,1,1,1,4,1,1,1,1,1,1	0.33428218928230002	Pair/Full House/Four of a Kind	2
+ORB	FIDD0013	afterselect1	1,1,1,1,1,4,1,1,1,1,1,1	0.33428218928230002	Pair/Full House/Four of a Kind	2
+ORB	FIDD0013	afterround2	1,1,1,1,1,4,1,1,1,1,1,1	0.33428218928230002	Pair/Full House/Four of a Kind	2
+ORB	FIDD0013	afterselect2	1,1,1,1,1,4,1,1,1,1,1,1	0.33428218928230002	Pair/Full House/Four of a Kind	2
+ORB	FIDD0013	afterround3	1,1,1,1,1,4,1,1,1,1,1,1	0.33428218928230002	Pair/Full House/Four of a Kind	2
+ORB	FIDD0013	afterselect3	1,1,1,1,1,4,1,1,1,1,1,1	0.33428218928230002	Pair/Full House/Four of a Kind	2

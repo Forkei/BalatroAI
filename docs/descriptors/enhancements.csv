@@ -1,0 +1,9 @@
+key,name,n_nonzero,nonzero_columns
+m_bonus,"Bonus",1,"m_chips=0.602"
+m_mult,"Mult",1,"m_mult=0.409"
+m_wild,"Wild Card",1,"m_wild"
+m_glass,"Glass Card",2,"m_xmult=0.500;m_break_p=0.250"
+m_steel,"Steel Card",1,"m_held_xmult=0.292"
+m_stone,"Stone Card",2,"m_chips=0.689;m_stone"
+m_gold,"Gold Card",1,"m_held_dollars_eor=0.455"
+m_lucky,"Lucky Card",4,"m_mult=0.774;m_dollars_played;m_luck_p_mult=0.200;m_luck_p_dollars=0.067"

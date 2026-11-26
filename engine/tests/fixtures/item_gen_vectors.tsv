@@ -1,0 +1,241 @@
+POOL	Joker1	j_joker,j_greedy_joker,j_lusty_joker,j_wrathful_joker,j_gluttenous_joker,j_jolly,j_zany,j_mad,j_crazy,j_droll,j_sly,j_wily,j_clever,j_devious,j_crafty,j_half,j_credit_card,j_banner,j_mystic_summit,j_8_ball,j_misprint,j_raised_fist,j_chaos,j_scary_face,j_abstract,j_delayed_grat,j_gros_michel,j_even_steven,j_odd_todd,j_scholar,j_business,j_supernova,j_ride_the_bus,j_egg,j_runner,j_ice_cream,j_splash,j_blue_joker,j_faceless,j_green_joker,j_superposition,j_todo_list,j_cavendish,j_red_card,j_square,j_riff_raff,j_photograph,j_reserved_parking,j_mail,j_hallucination,j_fortune_teller,j_juggler,j_drunkard,j_golden,j_popcorn,j_walkie_talkie,j_smiley,j_ticket,j_swashbuckler,j_hanging_chad,j_shoot_the_moon
+POOL	Joker2	j_stencil,j_four_fingers,j_mime,j_ceremonial,j_marble,j_loyalty_card,j_dusk,j_fibonacci,j_steel_joker,j_hack,j_pareidolia,j_space,j_burglar,j_blackboard,j_sixth_sense,j_constellation,j_hiker,j_card_sharp,j_madness,j_seance,j_vampire,j_shortcut,j_hologram,j_cloud_9,j_rocket,j_midas_mask,j_luchador,j_gift,j_turtle_bean,j_erosion,j_to_the_moon,j_stone,j_lucky_cat,j_bull,j_diet_cola,j_trading,j_flash,j_trousers,j_ramen,j_selzer,j_castle,j_mr_bones,j_acrobat,j_sock_and_buskin,j_troubadour,j_certificate,j_smeared,j_throwback,j_rough_gem,j_bloodstone,j_arrowhead,j_onyx_agate,j_glass,j_ring_master,j_flower_pot,j_merry_andy,j_oops,j_idol,j_seeing_double,j_matador,j_satellite,j_cartomancer,j_astronomer,j_bootstraps
+POOL	Joker3	j_dna,j_vagabond,j_baron,j_obelisk,j_baseball,j_ancient,j_campfire,j_blueprint,j_wee,j_hit_the_road,j_duo,j_trio,j_family,j_order,j_tribe,j_stuntman,j_invisible,j_brainstorm,j_drivers_license,j_burnt
+POOL	Joker4	j_caino,j_triboulet,j_yorick,j_chicot,j_perkeo
+POOL	Tarot	c_fool,c_magician,c_high_priestess,c_empress,c_emperor,c_heirophant,c_lovers,c_chariot,c_justice,c_hermit,c_wheel_of_fortune,c_strength,c_hanged_man,c_death,c_temperance,c_devil,c_tower,c_star,c_moon,c_sun,c_judgement,c_world
+POOL	Planet	c_mercury,c_venus,c_earth,c_mars,c_jupiter,c_saturn,c_uranus,c_neptune,c_pluto,c_planet_x,c_ceres,c_eris
+POOL	Spectral	c_familiar,c_grim,c_incantation,c_talisman,c_aura,c_wraith,c_sigil,c_ouija,c_ectoplasm,c_immolate,c_ankh,c_deja_vu,c_hex,c_trance,c_medium,c_cryptid,c_soul,c_black_hole
+POOL	Voucher	v_overstock_norm,v_overstock_plus,v_clearance_sale,v_liquidation,v_hone,v_glow_up,v_reroll_surplus,v_reroll_glut,v_crystal_ball,v_omen_globe,v_telescope,v_observatory,v_grabber,v_nacho_tong,v_wasteful,v_recyclomancy,v_tarot_merchant,v_tarot_tycoon,v_planet_merchant,v_planet_tycoon,v_seed_money,v_money_tree,v_blank,v_antimatter,v_magic_trick,v_illusion,v_hieroglyph,v_petroglyph,v_directors_cut,v_retcon,v_paint_brush,v_palette
+POOL	Tag	tag_uncommon,tag_rare,tag_negative,tag_foil,tag_holo,tag_polychrome,tag_investment,tag_voucher,tag_boss,tag_standard,tag_charm,tag_meteor,tag_buffoon,tag_handy,tag_garbage,tag_ethereal,tag_coupon,tag_double,tag_juggle,tag_d_six,tag_top_up,tag_skip,tag_orbital,tag_economy
+POOL	Booster	p_arcana_normal_1,p_arcana_normal_2,p_arcana_normal_3,p_arcana_normal_4,p_arcana_jumbo_1,p_arcana_jumbo_2,p_arcana_mega_1,p_arcana_mega_2,p_celestial_normal_1,p_celestial_normal_2,p_celestial_normal_3,p_celestial_normal_4,p_celestial_jumbo_1,p_celestial_jumbo_2,p_celestial_mega_1,p_celestial_mega_2,p_standard_normal_1,p_standard_normal_2,p_standard_normal_3,p_standard_normal_4,p_standard_jumbo_1,p_standard_jumbo_2,p_standard_mega_1,p_standard_mega_2,p_buffoon_normal_1,p_buffoon_normal_2,p_buffoon_jumbo_1,p_buffoon_mega_1,p_spectral_normal_1,p_spectral_normal_2,p_spectral_jumbo_1,p_spectral_mega_1
+POOL	FRONTS	C_2,C_3,C_4,C_5,C_6,C_7,C_8,C_9,C_A,C_J,C_K,C_Q,C_T,D_2,D_3,D_4,D_5,D_6,D_7,D_8,D_9,D_A,D_J,D_K,D_Q,D_T,H_2,H_3,H_4,H_5,H_6,H_7,H_8,H_9,H_A,H_J,H_K,H_Q,H_T,S_2,S_3,S_4,S_5,S_6,S_7,S_8,S_9,S_A,S_J,S_K,S_Q,S_T
+RUN	TESTSEED	0
+START	bl_head	v_crystal_ball	tag_economy	tag_investment
+SHOP	1	1	j_raised_fist:-:-:5;j_pareidolia:-:-:5	v_crystal_ball:10	p_buffoon_normal_2:4;p_standard_jumbo_1:6
+RR	1	1	j_splash:-:-:3;j_fibonacci:-:holo:11
+SHOP	2	1	j_four_fingers:-:-:7;j_mystic_summit:-:-:5	v_crystal_ball:10	p_standard_normal_2:4;p_celestial_normal_4:4
+RR	2	1	j_mad:-:-:4;j_business:-:-:4
+RR	2	2	j_gluttenous_joker:-:-:5;j_hallucination:-:-:4
+ANTE	2	bl_wall	v_overstock_norm	tag_buffoon	tag_meteor
+SHOP	3	2	j_red_card:-:-:5;j_rocket:-:holo:9	v_overstock_norm:10	p_celestial_mega_2:8;p_buffoon_jumbo_1:6
+SHOP	4	2	j_baseball:-:-:8;c_wheel_of_fortune:-:-:3	v_overstock_norm:10	p_arcana_mega_2:8;p_celestial_normal_2:4
+RR	4	1	j_faceless:-:-:4;j_smiley:-:-:4
+SHOP	5	2	c_mars:-:-:3;c_devil:-:-:3	v_overstock_norm:10	p_celestial_normal_4:4;p_spectral_normal_2:4
+RR	5	1	c_moon:-:-:3;j_faceless:-:-:4
+RR	5	2	j_mail:-:-:4;j_castle:-:-:6
+ANTE	3	bl_hook	v_tarot_merchant	tag_standard	tag_meteor
+SHOP	6	3	j_todo_list:-:-:4;c_saturn:-:-:3	v_tarot_merchant:10	p_celestial_normal_3:4;p_celestial_normal_3:4
+SHOP	7	3	j_ceremonial:-:-:6;j_to_the_moon:-:-:5	v_tarot_merchant:10	p_celestial_normal_3:4;p_standard_jumbo_2:6
+RR	7	1	j_square:-:-:4;c_earth:-:-:3
+SHOP	8	3	j_blue_joker:-:-:5;j_delayed_grat:-:-:4	v_tarot_merchant:10	p_celestial_normal_2:4;p_buffoon_normal_2:4
+RR	8	1	c_magician:-:-:3;c_high_priestess:-:-:3
+RR	8	2	c_mars:-:-:3;j_juggler:-:-:4
+ANTE	4	bl_goad	v_directors_cut	tag_top_up	tag_buffoon
+SHOP	9	4	c_magician:-:-:3;c_jupiter:-:-:3	v_directors_cut:10	p_celestial_normal_1:4;p_spectral_normal_2:4
+RUN	AAAAAAAA	0
+START	bl_manacle	v_planet_merchant	tag_skip	tag_economy
+SHOP	1	1	j_bull:-:-:6;j_faceless:-:-:4	v_planet_merchant:10	p_buffoon_normal_1:4;p_celestial_jumbo_2:6
+RR	1	1	j_misprint:-:-:4;c_sun:-:-:3
+SHOP	2	1	j_to_the_moon:-:-:5;j_green_joker:-:holo:7	v_planet_merchant:10	p_celestial_normal_1:4;p_standard_mega_2:8
+RR	2	1	j_sly:-:-:3;j_misprint:-:-:4
+RR	2	2	j_dna:-:-:8;c_uranus:-:-:3
+ANTE	2	bl_house	v_magic_trick	tag_juggle	tag_ethereal
+SHOP	3	2	j_marble:-:-:6;j_abstract:-:-:4	v_magic_trick:10	p_celestial_mega_2:8;p_standard_jumbo_2:6
+SHOP	4	2	j_ceremonial:-:-:6;j_mad:-:-:4	v_magic_trick:10	p_arcana_mega_2:8;p_arcana_normal_3:4
+RR	4	1	j_green_joker:-:-:4;j_mystic_summit:-:-:5
+SHOP	5	2	c_chariot:-:-:3;j_banner:-:-:5	v_magic_trick:10	p_buffoon_jumbo_1:6;p_standard_normal_4:4
+RR	5	1	j_odd_todd:-:-:4;c_heirophant:-:-:3
+RR	5	2	j_chaos:-:-:4;c_jupiter:-:-:3
+ANTE	3	bl_fish	v_seed_money	tag_coupon	tag_uncommon
+SHOP	6	3	j_selzer:-:-:6;c_magician:-:-:3	v_seed_money:10	p_spectral_mega_1:8;p_standard_normal_2:4
+SHOP	7	3	c_mars:-:-:3;j_seance:-:-:6	v_seed_money:10	p_standard_jumbo_1:6;p_spectral_normal_2:4
+RR	7	1	j_mad:-:-:4;j_even_steven:-:-:4
+SHOP	8	3	c_temperance:-:-:3;j_crafty:-:-:4	v_seed_money:10	p_arcana_jumbo_2:6;p_standard_jumbo_2:6
+RR	8	1	j_even_steven:-:-:4;c_venus:-:-:3
+RR	8	2	j_droll:-:-:4;j_even_steven:-:-:4
+ANTE	4	bl_window	v_telescope	tag_coupon	tag_d_six
+SHOP	9	4	j_golden:-:-:6;j_zany:-:-:4	v_telescope:10	p_buffoon_jumbo_1:6;p_buffoon_jumbo_1:6
+RUN	7NPU2LVS	0
+START	bl_window	v_blank	tag_uncommon	tag_voucher
+SHOP	1	1	c_justice:-:-:3;c_empress:-:-:3	v_blank:10	p_buffoon_normal_2:4;p_standard_jumbo_1:6
+RR	1	1	j_greedy_joker:-:-:5;j_walkie_talkie:-:-:4
+SHOP	2	1	j_faceless:-:-:4;c_wheel_of_fortune:-:-:3	v_blank:10	p_celestial_normal_2:4;p_arcana_normal_4:4
+RR	2	1	c_chariot:-:-:3;j_burglar:-:-:6
+RR	2	2	j_blue_joker:-:-:5;j_runner:-:-:5
+ANTE	2	bl_flint	v_magic_trick	tag_coupon	tag_voucher
+SHOP	3	2	c_justice:-:-:3;j_mail:-:-:4	v_magic_trick:10	p_arcana_normal_4:4;p_spectral_normal_1:4
+SHOP	4	2	j_blue_joker:-:-:5;j_half:-:-:5	v_magic_trick:10	p_arcana_mega_1:8;p_arcana_normal_1:4
+RR	4	1	c_mars:-:-:3;j_drunkard:-:-:4
+SHOP	5	2	j_juggler:-:-:4;j_selzer:-:-:6	v_magic_trick:10	p_arcana_normal_2:4;p_arcana_normal_4:4
+RR	5	1	j_baron:-:-:8;j_runner:-:-:5
+RR	5	2	j_baron:-:-:8;c_uranus:-:-:3
+ANTE	3	bl_eye	v_planet_merchant	tag_coupon	tag_charm
+SHOP	6	3	c_fool:-:-:3;c_chariot:-:-:3	v_planet_merchant:10	p_spectral_normal_1:4;p_arcana_jumbo_1:6
+SHOP	7	3	j_lusty_joker:-:-:5;c_venus:-:-:3	v_planet_merchant:10	p_celestial_normal_2:4;p_celestial_jumbo_2:6
+RR	7	1	j_ride_the_bus:-:-:6;c_jupiter:-:-:3
+SHOP	8	3	j_golden:-:-:6;c_saturn:-:-:3	v_planet_merchant:10	p_standard_normal_4:4;p_buffoon_normal_1:4
+RR	8	1	j_greedy_joker:-:-:5;j_splash:-:-:3
+RR	8	2	c_fool:-:-:3;j_scholar:-:-:4
+ANTE	4	bl_tooth	v_overstock_norm	tag_uncommon	tag_juggle
+SHOP	9	4	j_stencil:-:-:8;j_scary_face:-:-:4	v_overstock_norm:10	p_standard_mega_1:8;p_celestial_jumbo_2:6
+RUN	ALEEB7HB	0
+START	bl_psychic	v_grabber	tag_d_six	tag_charm
+SHOP	1	1	j_dna:-:-:8;c_death:-:-:3	v_grabber:10	p_buffoon_normal_1:4;p_arcana_normal_3:4
+RR	1	1	j_luchador:-:-:5;j_banner:-:-:5
+SHOP	2	1	j_hallucination:-:holo:7;j_odd_todd:-:-:4	v_grabber:10	p_celestial_mega_2:8;p_arcana_normal_3:4
+RR	2	1	j_baron:-:-:8;j_gros_michel:-:-:5
+RR	2	2	j_rocket:-:-:6;j_bull:-:-:6
+ANTE	2	bl_arm	v_wasteful	tag_juggle	tag_orbital
+SHOP	3	2	j_gift:-:-:6;j_mad:-:-:4	v_wasteful:10	p_standard_jumbo_1:6;p_celestial_normal_3:4
+SHOP	4	2	c_mars:-:-:3;j_campfire:-:-:9	v_wasteful:10	p_celestial_jumbo_1:6;p_arcana_normal_2:4
+RR	4	1	c_world:-:-:3;j_stencil:-:-:8
+SHOP	5	2	j_vagabond:-:-:8;j_popcorn:-:-:5	v_wasteful:10	p_buffoon_normal_1:4;p_standard_normal_4:4
+RR	5	1	j_juggler:-:-:4;j_hallucination:-:-:4
+RR	5	2	c_judgement:-:-:3;j_devious:-:-:4
+ANTE	3	bl_club	v_directors_cut	tag_investment	tag_buffoon
+SHOP	6	3	c_mars:-:-:3;j_mad:-:-:4	v_directors_cut:10	p_buffoon_normal_2:4;p_celestial_normal_4:4
+SHOP	7	3	j_golden:-:-:6;j_blue_joker:-:-:5	v_directors_cut:10	p_celestial_normal_3:4;p_standard_jumbo_2:6
+RR	7	1	j_card_sharp:-:-:6;j_todo_list:-:-:4
+SHOP	8	3	c_mercury:-:-:3;c_lovers:-:-:3	v_directors_cut:10	p_arcana_normal_1:4;p_celestial_normal_4:4
+RR	8	1	j_golden:-:-:6;j_wily:-:-:4
+RR	8	2	j_fortune_teller:-:-:6;j_square:-:-:4
+ANTE	4	bl_plant	v_magic_trick	tag_charm	tag_voucher
+SHOP	9	4	c_emperor:-:-:3;j_zany:-:-:4	v_magic_trick:10	p_celestial_normal_3:4;p_buffoon_normal_1:4
+RUN	IGOTNOTH	0
+START	bl_head	v_directors_cut	tag_investment	tag_economy
+SHOP	1	1	j_trousers:-:-:6;j_scholar:-:-:4	v_directors_cut:10	p_buffoon_normal_1:4;p_celestial_mega_2:8
+RR	1	1	j_selzer:-:-:6;j_joker:-:-:2
+SHOP	2	1	j_popcorn:-:-:5;j_riff_raff:-:-:6	v_directors_cut:10	p_arcana_normal_2:4;p_celestial_normal_2:4
+RR	2	1	c_jupiter:-:-:3;j_raised_fist:-:-:5
+RR	2	2	j_hiker:-:-:5;j_smiley:-:-:4
+ANTE	2	bl_manacle	v_hieroglyph	tag_meteor	tag_buffoon
+SHOP	3	2	j_square:-:-:4;j_wrathful_joker:-:-:5	v_hieroglyph:10	p_arcana_normal_4:4;p_celestial_normal_4:4
+SHOP	4	2	j_mail:-:negative:9;j_juggler:-:-:4	v_hieroglyph:10	p_celestial_jumbo_2:6;p_arcana_normal_4:4
+RR	4	1	j_riff_raff:-:-:6;j_faceless:-:-:4
+SHOP	5	2	j_hiker:-:-:5;j_8_ball:-:-:5	v_hieroglyph:10	p_arcana_normal_3:4;p_standard_normal_2:4
+RR	5	1	j_four_fingers:-:-:7;j_egg:-:holo:7
+RR	5	2	j_dusk:-:-:5;j_ancient:-:-:8
+ANTE	3	bl_needle	v_blank	tag_double	tag_uncommon
+SHOP	6	3	j_chaos:-:-:4;j_lusty_joker:-:-:5	v_blank:10	p_standard_normal_1:4;p_arcana_normal_2:4
+SHOP	7	3	j_selzer:-:-:6;j_baseball:-:-:8	v_blank:10	p_buffoon_normal_2:4;p_arcana_normal_1:4
+RR	7	1	j_green_joker:-:-:4;j_burglar:-:-:6
+SHOP	8	3	c_justice:-:-:3;j_todo_list:-:-:4	v_blank:10	p_celestial_jumbo_1:6;p_standard_normal_4:4
+RR	8	1	j_vagabond:-:-:8;c_jupiter:-:-:3
+RR	8	2	j_mystic_summit:-:-:5;c_pluto:-:-:3
+ANTE	4	bl_wheel	v_magic_trick	tag_meteor	tag_skip
+SHOP	9	4	j_vagabond:-:-:8;j_scary_face:-:-:4	v_magic_trick:10	p_celestial_normal_1:4;p_standard_normal_3:4
+RUN	OOOOO155	0
+START	bl_manacle	v_crystal_ball	tag_boss	tag_skip
+SHOP	1	1	j_zany:-:-:4;j_square:-:-:4	v_crystal_ball:10	p_buffoon_normal_1:4;p_arcana_jumbo_2:6
+RR	1	1	j_reserved_parking:-:-:6;j_ramen:-:holo:9
+SHOP	2	1	j_drunkard:-:-:4;j_walkie_talkie:-:-:4	v_crystal_ball:10	p_standard_normal_3:4;p_buffoon_normal_1:4
+RR	2	1	j_green_joker:-:-:4;c_magician:-:-:3
+RR	2	2	c_pluto:-:-:3;j_odd_todd:-:-:4
+ANTE	2	bl_club	v_grabber	tag_garbage	tag_economy
+SHOP	3	2	j_to_the_moon:-:-:5;j_odd_todd:-:-:4	v_grabber:10	p_standard_jumbo_2:6;p_spectral_normal_1:4
+SHOP	4	2	j_vampire:-:-:7;j_mad:-:-:4	v_grabber:10	p_arcana_normal_1:4;p_standard_jumbo_1:6
+RR	4	1	j_faceless:-:-:4;j_superposition:-:-:4
+SHOP	5	2	c_chariot:-:-:3;c_earth:-:-:3	v_grabber:10	p_celestial_normal_1:4;p_standard_normal_3:4
+RR	5	1	c_death:-:-:3;j_wily:-:-:4
+RR	5	2	j_fibonacci:-:-:8;c_hanged_man:-:-:3
+ANTE	3	bl_goad	v_paint_brush	tag_top_up	tag_garbage
+SHOP	6	3	j_four_fingers:-:-:7;c_sun:-:-:3	v_paint_brush:10	p_celestial_normal_3:4;p_standard_normal_3:4
+SHOP	7	3	j_supernova:-:-:5;j_credit_card:-:-:1	v_paint_brush:10	p_celestial_normal_4:4;p_arcana_jumbo_2:6
+RR	7	1	j_mystic_summit:-:foil:7;c_mercury:-:-:3
+SHOP	8	3	j_business:-:-:4;j_pareidolia:-:-:5	v_paint_brush:10	p_celestial_normal_1:4;p_standard_mega_2:8
+RR	8	1	j_business:-:-:4;j_splash:-:-:3
+RR	8	2	c_world:-:-:3;j_popcorn:-:-:5
+ANTE	4	bl_arm	v_magic_trick	tag_uncommon	tag_meteor
+SHOP	9	4	c_empress:-:-:3;c_fool:-:-:3	v_magic_trick:10	p_celestial_normal_3:4;p_celestial_normal_1:4
+RUN	BALATRO1	0
+START	bl_psychic	v_crystal_ball	tag_double	tag_economy
+SHOP	1	1	c_death:-:-:3;c_chariot:-:-:3	v_crystal_ball:10	p_buffoon_normal_1:4;p_celestial_jumbo_2:6
+RR	1	1	c_neptune:-:-:3;j_zany:-:-:4
+SHOP	2	1	j_splash:-:-:3;j_egg:-:-:4	v_crystal_ball:10	p_standard_jumbo_1:6;p_arcana_normal_1:4
+RR	2	1	j_burglar:-:-:6;j_ride_the_bus:-:-:6
+RR	2	2	j_8_ball:-:-:5;j_fortune_teller:-:-:6
+ANTE	2	bl_wall	v_reroll_surplus	tag_voucher	tag_buffoon
+SHOP	3	2	j_odd_todd:-:-:4;j_joker:-:-:2	v_reroll_surplus:10	p_celestial_normal_4:4;p_celestial_jumbo_2:6
+SHOP	4	2	j_scholar:-:-:4;c_earth:-:-:3	v_reroll_surplus:10	p_arcana_normal_1:4;p_arcana_normal_4:4
+RR	4	1	j_credit_card:-:-:1;j_ramen:-:-:6
+SHOP	5	2	j_seance:-:-:6;j_abstract:-:-:4	v_reroll_surplus:10	p_celestial_normal_1:4;p_standard_mega_2:8
+RR	5	1	c_temperance:-:-:3;j_gros_michel:-:-:5
+RR	5	2	j_hack:-:-:6;j_red_card:-:-:5
+ANTE	3	bl_house	v_wasteful	tag_orbital	tag_coupon
+SHOP	6	3	c_justice:-:-:3;j_joker:-:-:2	v_wasteful:10	p_buffoon_normal_2:4;p_spectral_normal_2:4
+SHOP	7	3	c_venus:-:-:3;j_mail:-:-:4	v_wasteful:10	p_spectral_normal_2:4;p_celestial_jumbo_1:6
+RR	7	1	j_turtle_bean:-:-:6;j_business:-:-:4
+SHOP	8	3	j_bull:-:-:6;j_red_card:-:-:5	v_wasteful:10	p_spectral_mega_1:8;p_spectral_normal_2:4
+RR	8	1	j_four_fingers:-:-:7;c_fool:-:-:3
+RR	8	2	c_magician:-:-:3;j_ride_the_bus:-:-:6
+ANTE	4	bl_hook	v_hone	tag_meteor	tag_double
+SHOP	9	4	j_egg:-:-:4;c_hermit:-:-:3	v_hone:10	p_arcana_normal_2:4;p_arcana_normal_2:4
+RUN	QWERTYUI	0
+START	bl_manacle	v_hone	tag_skip	tag_skip
+SHOP	1	1	j_photograph:-:-:5;j_raised_fist:-:-:5	v_hone:10	p_buffoon_normal_1:4;p_arcana_jumbo_2:6
+RR	1	1	j_space:-:-:5;j_constellation:-:-:6
+SHOP	2	1	j_odd_todd:-:-:4;c_fool:-:-:3	v_hone:10	p_arcana_jumbo_2:6;p_standard_normal_1:4
+RR	2	1	c_uranus:-:-:3;j_space:-:-:5
+RR	2	2	j_superposition:-:-:4;j_droll:-:-:4
+ANTE	2	bl_house	v_grabber	tag_economy	tag_garbage
+SHOP	3	2	j_ancient:-:-:8;j_scholar:-:-:4	v_grabber:10	p_arcana_normal_3:4;p_arcana_normal_3:4
+SHOP	4	2	c_mars:-:-:3;j_castle:-:-:6	v_grabber:10	p_standard_normal_3:4;p_celestial_normal_3:4
+RR	4	1	j_square:-:-:4;j_rocket:-:-:6
+SHOP	5	2	c_uranus:-:-:3;j_hiker:-:-:5	v_grabber:10	p_arcana_jumbo_1:6;p_buffoon_normal_2:4
+RR	5	1	j_riff_raff:-:-:6;j_half:-:-:5
+RR	5	2	c_pluto:-:-:3;j_campfire:-:-:9
+ANTE	3	bl_eye	v_blank	tag_top_up	tag_meteor
+SHOP	6	3	j_splash:-:-:3;j_dusk:-:-:5	v_blank:10	p_arcana_jumbo_2:6;p_standard_normal_2:4
+SHOP	7	3	j_burglar:-:-:6;j_egg:-:-:4	v_blank:10	p_arcana_normal_2:4;p_buffoon_jumbo_1:6
+RR	7	1	j_fortune_teller:-:-:6;j_square:-:-:4
+SHOP	8	3	j_ancient:-:-:8;j_jolly:-:-:3	v_blank:10	p_buffoon_jumbo_1:6;p_arcana_normal_3:4
+RR	8	1	j_wrathful_joker:-:-:5;j_faceless:-:-:4
+RR	8	2	c_mercury:-:-:3;j_bull:-:-:6
+ANTE	4	bl_fish	v_hieroglyph	tag_orbital	tag_investment
+SHOP	9	4	j_hack:-:-:6;c_chariot:-:-:3	v_hieroglyph:10	p_arcana_normal_4:4;p_arcana_normal_1:4
+RUN	CARDS888	8
+START	bl_club	v_grabber	tag_uncommon	tag_economy
+SHOP	1	1	j_gros_michel:-:-:5;c_base:H_3:-:1	v_grabber:10	p_buffoon_normal_2:4;p_celestial_jumbo_1:6
+RR	1	1	j_todo_list:-:-:4;j_walkie_talkie:-:-:4
+SHOP	2	1	j_dna:-:-:8;j_abstract:-:-:4	v_grabber:10	p_standard_normal_2:4;p_arcana_jumbo_1:6
+RR	2	1	j_vagabond:-:-:8;c_base:S_K:-:1
+RR	2	2	j_mad:-:-:4;c_mercury:-:-:3
+ANTE	2	bl_psychic	v_grabber	tag_skip	tag_meteor
+SHOP	3	2	c_base:H_A:-:1;j_green_joker:-:-:4	v_grabber:10	p_celestial_jumbo_1:6;p_standard_jumbo_2:6
+SHOP	4	2	c_devil:-:-:3;j_greedy_joker:-:-:5	v_grabber:10	p_standard_normal_4:4;p_celestial_jumbo_2:6
+RR	4	1	c_base:C_2:-:1;j_abstract:-:-:4
+SHOP	5	2	c_base:C_7:-:1;j_loyalty_card:-:-:5	v_grabber:10	p_arcana_mega_1:8;p_arcana_normal_2:4
+RR	5	1	j_trading:-:-:6;c_mars:-:-:3
+RR	5	2	j_midas_mask:-:-:7;j_reserved_parking:-:-:6
+ANTE	3	bl_fish	v_magic_trick	tag_coupon	tag_juggle
+SHOP	6	3	j_midas_mask:-:-:7;j_devious:-:-:4	v_magic_trick:10	p_standard_mega_2:8;p_standard_jumbo_2:6
+SHOP	7	3	j_gros_michel:-:-:5;c_base:H_4:-:1	v_magic_trick:10	p_celestial_jumbo_2:6;p_standard_mega_2:8
+RR	7	1	c_base:S_Q:-:1;j_runner:-:-:5
+SHOP	8	3	c_world:-:-:3;j_walkie_talkie:-:-:4	v_magic_trick:10	p_arcana_normal_1:4;p_standard_normal_1:4
+RR	8	1	c_base:C_6:-:1;j_droll:-:-:4
+RR	8	2	c_base:H_8:-:1;c_base:S_K:-:1
+ANTE	4	bl_manacle	v_blank	tag_coupon	tag_d_six
+SHOP	9	4	c_base:H_4:-:1;j_8_ball:-:-:5	v_blank:10	p_celestial_jumbo_1:6;p_standard_normal_3:4
+RUN	ZZZZ4444	8
+START	bl_window	v_clearance_sale	tag_voucher	tag_charm
+SHOP	1	1	c_base:H_A:-:1;c_base:D_7:-:1	v_clearance_sale:10	p_buffoon_normal_2:4;p_spectral_jumbo_1:6
+RR	1	1	c_mars:-:-:3;c_lovers:-:-:3
+SHOP	2	1	j_drunkard:-:-:4;c_mercury:-:-:3	v_clearance_sale:10	p_arcana_normal_3:4;p_buffoon_jumbo_1:6
+RR	2	1	c_base:D_4:-:1;c_base:H_5:-:1
+RR	2	2	j_turtle_bean:-:-:6;c_base:D_K:-:1
+ANTE	2	bl_house	v_directors_cut	tag_orbital	tag_garbage
+SHOP	3	2	c_base:S_7:-:1;j_zany:-:-:4	v_directors_cut:10	p_arcana_jumbo_1:6;p_standard_jumbo_1:6
+SHOP	4	2	c_base:H_2:-:1;c_base:D_7:-:1	v_directors_cut:10	p_arcana_mega_1:8;p_standard_normal_4:4
+RR	4	1	c_earth:-:-:3;c_pluto:-:-:3
+SHOP	5	2	j_misprint:-:-:4;c_base:C_9:-:1	v_directors_cut:10	p_buffoon_jumbo_1:6;p_arcana_normal_1:4
+RR	5	1	j_even_steven:-:-:4;j_egg:-:-:4
+RR	5	2	j_gift:-:-:6;c_earth:-:-:3
+ANTE	3	bl_tooth	v_crystal_ball	tag_top_up	tag_ethereal
+SHOP	6	3	j_lusty_joker:-:-:5;c_base:C_2:-:1	v_crystal_ball:10	p_celestial_mega_2:8;p_celestial_normal_2:4
+SHOP	7	3	j_to_the_moon:-:-:5;j_seance:-:-:6	v_crystal_ball:10	p_celestial_normal_2:4;p_standard_jumbo_1:6
+RR	7	1	c_temperance:-:-:3;j_smiley:-:-:4
+SHOP	8	3	c_lovers:-:-:3;c_base:C_J:-:1	v_crystal_ball:10	p_celestial_normal_4:4;p_arcana_normal_4:4
+RR	8	1	c_base:D_J:-:1;j_ceremonial:-:-:6
+RR	8	2	c_neptune:-:-:3;j_banner:-:-:5
+ANTE	4	bl_needle	v_hieroglyph	tag_d_six	tag_voucher
+SHOP	9	4	j_selzer:-:-:6;c_base:D_K:-:1	v_hieroglyph:10	p_arcana_normal_1:4;p_standard_jumbo_1:6

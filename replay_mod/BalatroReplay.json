@@ -1,0 +1,16 @@
+{
+  "id": "balatroreplay",
+  "name": "Replay Viewer",
+  "display_name": "Replays",
+  "author": ["BalatroAI contributors"],
+  "description": "Records your runs and plays recorded runs back inside the game, with a timeline, key moments and speed control.",
+  "prefix": "rplay",
+  "main_file": "main.lua",
+  "priority": 0,
+  "badge_colour": "3D7EA6",
+  "badge_text_colour": "FFFFFF",
+  "version": "0.1.0",
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA-0301)"
+  ]
+}

@@ -1,0 +1,9 @@
+# conda-activated shells export MinGW CC/AR/CXX, which cc-rs would otherwise
+# use for the MSVC target (C build of mimalloc then fails at the archiver step).
+# An empty target-specific value outranks the generic CC/AR/CXX and makes cc-rs
+# fall back to its own MSVC auto-detection (cl.exe / lib.exe via find-msvc-tools).
+# These names only match the msvc target, so Linux/macOS builds are unaffected.
+[env]
+CC_x86_64_pc_windows_msvc = { value = "", force = true }
+CXX_x86_64_pc_windows_msvc = { value = "", force = true }
+AR_x86_64_pc_windows_msvc = { value = "", force = true }

@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run Inspector</title>
+<style>
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #1d2330; --muted: #5b6577; --line: #d5d9e2;
+  --accent: #2563eb; --accent-soft: #dbe7ff; --good: #15803d; --bad: #b91c1c; --warn: #b45309;
+  --suit-red: #c62828; --suit-dark: #1d2330; --tile: #fbfbfd; --tile-fd: #e3e6ee;
+  --hl: #f59e0b; --hl-soft: #fff1d6; --bar: #e5e8ef; --shadow: 0 1px 2px rgba(20,30,50,.08);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #11151c; --panel: #1a202b; --fg: #e6e9f0; --muted: #98a2b5; --line: #2e3646;
+    --accent: #6ea0ff; --accent-soft: #223457; --good: #4ade80; --bad: #f87171; --warn: #fbbf24;
+    --suit-red: #ff7b7b; --suit-dark: #e6e9f0; --tile: #232b39; --tile-fd: #2c3445;
+    --hl: #fbbf24; --hl-soft: #3a3016; --bar: #2a3242; --shadow: none;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+}
+main { max-width: 980px; margin: 0 auto; padding: 12px 16px 48px; }
+h1 { font-size: 1.25rem; margin: 4px 0 2px; }
+h2 { font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin: 10px 0; box-shadow: var(--shadow); }
+.muted { color: var(--muted); }
+.small { font-size: .85rem; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.grow { flex: 1 1 auto; }
+.pill { display: inline-block; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); font-size: .8rem; color: var(--muted); background: var(--tile); }
+.pill.good { color: var(--good); border-color: var(--good); }
+.pill.bad { color: var(--bad); border-color: var(--bad); }
+.pill.warn { color: var(--warn); border-color: var(--warn); }
+.pill.acc { color: var(--accent); border-color: var(--accent); }
+.suit-r { color: var(--suit-red); }
+button, select {
+  font: inherit; color: var(--fg); background: var(--panel); border: 1px solid var(--line);
+  border-radius: 8px; padding: 6px 10px; min-height: 40px; min-width: 40px; cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: .4; cursor: default; }
+button.on { background: var(--accent-soft); border-color: var(--accent); }
+button:focus-visible, input:focus-visible, select:focus-visible, .scrub:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* header */
+.head-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 6px 12px; margin-top: 8px; }
+.kv .k { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.kv .v { font-weight: 600; word-break: break-word; }
+.result-won { color: var(--good); }
+.result-lost { color: var(--bad); }
+.how { margin: 8px 0 0; color: var(--muted); font-size: .9rem; }
+
+/* curve */
+.curve-wrap { position: relative; }
+.scrub { display: block; width: 100%; touch-action: pan-y; cursor: ew-resize; user-select: none; -webkit-user-select: none; }
+.scrub text { fill: var(--muted); font-size: 10px; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 4px; font-size: .78rem; color: var(--muted); }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+
+/* sticky controls */
+.controls { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px 0 6px; margin: 0 -2px; }
+.controls .inner { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px; box-shadow: var(--shadow); }
+.btns { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.btns .spacer { flex: 1 1 8px; }
+input[type=range] { width: 100%; margin: 8px 0 2px; accent-color: var(--accent); height: 28px; }
+.where { font-size: .85rem; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+
+/* status */
+.status { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 8px; margin-top: 8px; }
+.stat { background: var(--tile); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
+.stat .k { font-size: .7rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.stat .v { font-size: 1.15rem; font-weight: 700; }
+.blindline { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.blindname { font-size: 1.15rem; font-weight: 700; }
+.bar { height: 16px; background: var(--bar); border-radius: 99px; overflow: hidden; margin: 8px 0 2px; }
+.bar > i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+.bar.done > i { background: var(--good); }
+.bartxt { display: flex; justify-content: space-between; font-size: .85rem; color: var(--muted); }
+
+/* move */
+.move { border-left: 4px solid var(--accent); }
+.move .words { font-size: 1.1rem; font-weight: 600; margin: 2px 0 6px; }
+.move .res { margin: 4px 0; }
+.est { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+.estbar { position: relative; width: 150px; height: 8px; background: var(--bar); border-radius: 99px; overflow: hidden; }
+.estbar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent); }
+.up { color: var(--good); } .down { color: var(--bad); }
+
+/* tiles */
+.tiles { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+.card {
+  position: relative; width: 58px; min-height: 82px; background: var(--tile); border: 1px solid var(--line);
+  border-radius: 8px; padding: 4px 5px; display: flex; flex-direction: column; justify-content: space-between;
+  color: var(--suit-dark); text-align: left;
+}
+.card.red { color: var(--suit-red); }
+.card .rk { font-size: 1.25rem; font-weight: 700; line-height: 1; }
+.card .st { font-size: 1.5rem; line-height: 1; text-align: center; }
+.card .bd { display: flex; flex-wrap: wrap; gap: 2px; min-height: 12px; }
+.card .bd span, .item .bd span { font-size: .6rem; line-height: 1.2; padding: 0 4px; border-radius: 4px; background: var(--accent-soft); color: var(--fg); white-space: nowrap; }
+.card.fd { background: repeating-linear-gradient(45deg, var(--tile-fd), var(--tile-fd) 6px, var(--bar) 6px, var(--bar) 12px); color: var(--muted); align-items: center; justify-content: center; text-align: center; }
+.card.fd .rk { font-size: 1.4rem; }
+.card.fd small { font-size: .6rem; }
+.card.dbf { opacity: .55; }
+.card.dbf::after { content: ""; position: absolute; left: 4px; right: 4px; top: 50%; border-top: 2px solid var(--bad); transform: rotate(-20deg); }
+.card.stone { color: var(--muted); background: var(--bar); }
+.hl { outline: 3px solid var(--hl); outline-offset: 1px; background: var(--hl-soft); }
+.hl.fd { background: repeating-linear-gradient(45deg, var(--tile-fd), var(--tile-fd) 6px, var(--bar) 6px, var(--bar) 12px); }
+.lift { transform: translateY(-6px); }
+.item {
+  position: relative; min-width: 104px; max-width: 150px; flex: 0 1 auto; background: var(--tile); border: 1px solid var(--line);
+  border-radius: 8px; padding: 6px 8px; display: flex; flex-direction: column; gap: 3px;
+}
+.item .nm { font-weight: 700; font-size: .92rem; line-height: 1.2; }
+.item .bd { display: flex; flex-wrap: wrap; gap: 3px; }
+.item .ctr { font-size: .85rem; font-weight: 700; color: var(--accent); }
+.item .ft { font-size: .78rem; color: var(--muted); display: flex; justify-content: space-between; gap: 6px; }
+.item .kind { font-size: .65rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.item.dbf { opacity: .55; }
+.item.dbf .nm { text-decoration: line-through; }
+.item .price { font-weight: 700; color: var(--fg); }
+.item.cant .price { color: var(--bad); }
+.item.blind { min-width: 130px; flex: 1 1 130px; max-width: none; }
+.empty { color: var(--muted); font-size: .85rem; padding: 6px 0; }
+
+/* deck grid + levels */
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; }
+.cols .panel { margin: 0; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.grid th, .grid td { text-align: center; padding: 2px 0; font-size: .82rem; }
+.grid th { color: var(--muted); font-weight: 600; }
+.grid td { border: 1px solid var(--line); min-width: 0; }
+.grid td.z { color: var(--muted); opacity: .45; background: var(--bar); }
+.grid td.m { font-weight: 700; background: var(--accent-soft); }
+.grid th.sr { font-size: 1rem; width: 1.6em; }
+.lv td, .lv th { padding: 3px 4px; font-size: .84rem; text-align: right; border-bottom: 1px solid var(--line); }
+.lv td:first-child, .lv th:first-child { text-align: left; }
+.lv tr.cur td { background: var(--hl-soft); font-weight: 700; }
+.lv th { color: var(--muted); font-weight: 600; font-size: .7rem; text-transform: uppercase; }
+
+/* load */
+.drop { border: 2px dashed var(--line); border-radius: 12px; padding: 28px 16px; text-align: center; margin: 14px 0; }
+.drop.over { border-color: var(--accent); background: var(--accent-soft); }
+.banner { text-align: center; padding: 14px 8px; font-size: 1.2rem; font-weight: 700; }
+.err { color: var(--bad); }
+footer { margin: 18px 0 0; color: var(--muted); font-size: .8rem; }
+kbd { font: .78rem ui-monospace, Consolas, monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: var(--tile); }
+@media (max-width: 520px) {
+  .card { width: 52px; min-height: 76px; }
+  .item { min-width: 96px; }
+  .estbar { width: 110px; }
+  .hide-s { display: none; }
+  #speed { display: none; }
+  .btns { gap: 4px; flex-wrap: nowrap; }
+  .btns button { padding: 4px 6px; min-width: 36px; flex: 1 1 0; }
+  .btns .spacer { display: none; }
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>Run Inspector</h1>
+  <div class="muted small">Step through every decision an AI made while playing one full run of a deck-building card game, in an exact simulator.</div>
+
+  <div id="loader" class="drop" hidden>
+    <p><strong>Load a run</strong> &ndash; drop a run <code>.json</code> file here, or</p>
+    <p><input type="file" id="file" accept=".json,application/json"></p>
+    <p class="muted small">Runs are written by <code>harness/export_run.py</code>. Nothing is uploaded; the file is read in your browser.</p>
+    <p class="err" id="loaderr" role="alert"></p>
+  </div>
+
+  <div id="app" hidden>
+    <section class="panel" id="head" aria-label="Run summary"></section>
+
+    <section class="panel" aria-label="Value estimate over the run">
+      <h2>The AI&rsquo;s own value estimate over the run <span class="muted" style="text-transform:none;letter-spacing:0">(click or drag to jump)</span></h2>
+      <div class="curve-wrap"><svg id="curve" class="scrub" role="img" aria-label="Value estimate by move"></svg></div>
+      <div class="legend">
+        <span><span class="dot" style="background:var(--good)"></span>blind cleared</span>
+        <span><span class="dot" style="background:var(--warn)"></span>boss cleared</span>
+        <span><span class="dot" style="background:var(--bad)"></span>run lost</span>
+        <span><span class="dot" style="background:var(--accent)"></span>you are here</span>
+      </div>
+    </section>
+
+    <div class="controls">
+      <div class="inner">
+        <div class="btns" role="toolbar" aria-label="Step controls">
+          <button id="bAnteP" title="Previous ante (Page Up)" aria-label="Previous ante">&#9198;<span class="hide-s"> ante</span></button>
+          <button id="bBlindP" title="Previous blind (Shift + Left)" aria-label="Previous blind">&laquo;<span class="hide-s"> blind</span></button>
+          <button id="bPrev" title="Previous move (Left arrow)" aria-label="Previous move">&lsaquo;<span class="hide-s"> Prev</span></button>
+          <button id="bNext" title="Next move (Right arrow)" aria-label="Next move"><span class="hide-s">Next </span>&rsaquo;</button>
+          <button id="bBlindN" title="Next blind (Shift + Right)" aria-label="Next blind"><span class="hide-s">blind </span>&raquo;</button>
+          <button id="bAnteN" title="Next ante (Page Down)" aria-label="Next ante"><span class="hide-s">ante </span>&#9197;</button>
+          <span class="spacer"></span>
+          <button id="bPlay" title="Autoplay (Space)" aria-label="Autoplay">&#9654;<span class="hide-s"> Play</span></button>
+          <select id="speed" aria-label="Autoplay speed">
+            <option value="2000">slow</option><option value="1000" selected>normal</option><option value="450">fast</option><option value="150">very fast</option>
+          </select>
+        </div>
+        <input type="range" id="slider" min="0" max="0" value="0" step="1" aria-label="Move slider">
+        <div class="where"><span id="whereL"></span><span id="whereR"></span></div>
+      </div>
+    </div>
+
+    <section class="panel" id="pos" aria-label="Position"></section>
+    <section class="panel move" id="move" aria-live="polite"></section>
+    <section class="panel" id="board" aria-label="Table"></section>
+    <section class="panel" id="owned" aria-label="Jokers and consumables"></section>
+    <div class="cols">
+      <section class="panel" id="deck" aria-label="Draw pile"></section>
+      <section class="panel" id="levels" aria-label="Hand levels"></section>
+    </div>
+    <section class="panel" id="how" aria-label="How to read this"></section>
+    <footer>Keyboard: <kbd>&larr;</kbd> <kbd>&rarr;</kbd> move &middot; <kbd>Shift</kbd>+<kbd>&larr;</kbd><kbd>&rarr;</kbd> blind &middot; <kbd>PgUp</kbd> <kbd>PgDn</kbd> ante &middot; <kbd>Home</kbd> <kbd>End</kbd> &middot; <kbd>Space</kbd> autoplay. On a phone: swipe the position, or drag the slider.
+      <a href="#" id="loadother">Load another run</a></footer>
+  </div>
+</main>
+
+<script type="application/json" id="run"></script>
+<script>
+(function () {
+"use strict";
+var $ = function (id) { return document.getElementById(id); };
+var RUN = null, S = [], H = {}, idx = 0;
+var BLINDS = [], ANTES = [], CLEARS = [], timer = null;
+var SUIT = { S: "♠", H: "♥", C: "♣", D: "♦" };
+var RANKS = ["A", "K", "Q", "J", "10", "9", "8", "7", "6", "5", "4", "3", "2"];
+var SUITS = ["S", "H", "C", "D"];
+var SCREEN = { blind_select: "Choosing a blind", play: "Playing a blind", cash_out: "Round won", shop: "In the shop", pack: "Opening a pack", over: "Run over" };
+var SECRET = { "Five of a Kind": 1, "Flush House": 1, "Flush Five": 1 };
+
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+function fmt(n) {
+  if (n == null) return "?";
+  if (typeof n !== "number") return esc(n);
+  if (!isFinite(n)) return n > 0 ? "inf" : "?";
+  if (Math.abs(n) >= 1e12) return n.toExponential(2).replace("e+", "e");
+  return Math.round(n).toLocaleString("en-US");
+}
+function val(v) { return (v < 0 ? "-" : "") + Math.abs(v).toFixed(2); }
+var YMAX = 1;
+function words(s) { return esc(s).replace(/([♥♦])/g, '<span class="suit-r">$1</span>'); }
+function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+
+/* ---------- loading ---------- */
+function setRun(run) {
+  if (!run || !run.steps || !run.steps.length || !run.header) throw new Error("This file is not a run exported by export_run.py (no header / steps).");
+  RUN = run; S = run.steps; H = run.header; idx = 0;
+  analyse();
+  $("loader").hidden = true; $("app").hidden = false;
+  var sl = $("slider"); sl.max = String(S.length - 1); sl.value = "0";
+  document.title = "Run Inspector";
+  renderHead(); renderHow(); render(true);
+}
+function analyse() {
+  BLINDS = [0]; ANTES = [0]; CLEARS = [];
+  var mx = 0; for (var q = 0; q < S.length; q++) mx = Math.max(mx, S[q].value || 0);
+  YMAX = mx > 1.02 ? Math.max(2, Math.ceil(mx * 2) / 2) : 1;
+  var lastAnte = S[0].ante, lastBS = null;
+  for (var i = 0; i < S.length; i++) {
+    var s = S[i];
+    if (s.screen === "blind_select") {
+      if (i > 0 && S[i - 1].screen !== "blind_select" && BLINDS[BLINDS.length - 1] !== i) BLINDS.push(i);
+      if (lastBS !== null && s.ante !== lastBS) ANTES.push(i);
+      lastBS = s.ante;
+    }
+    var r = s.result || {};
+    if (r.blind_cleared) CLEARS.push({ i: Math.min(i + 1, S.length - 1), boss: !!(s.blind && s.blind.boss), name: s.blind ? s.blind.name : "blind", ante: s.ante });
+  }
+}
+function readFile(f) {
+  var r = new FileReader();
+  r.onload = function () { try { setRun(JSON.parse(r.result)); } catch (e) { fail(e); } };
+  r.onerror = function () { fail(new Error("Could not read the file.")); };
+  r.readAsText(f);
+}
+function fail(e) { $("loader").hidden = false; $("loaderr").textContent = String(e && e.message || e); }
+
+/* ---------- pieces ---------- */
+function cardTile(c, hl) {
+  if (c.fd) return '<div class="card fd' + (hl ? " hl lift" : "") + '" title="Face-down card: its identity is hidden from the player and from the AI"><span class="rk">?</span><small>face down</small></div>';
+  var red = c.s === "H" || c.s === "D";
+  var stone = c.enh === "Stone";
+  var b = [];
+  if (c.enh) b.push(esc(c.enh));
+  if (c.ed) b.push(esc(c.ed));
+  if (c.seal) b.push(esc(c.seal) + " seal");
+  if (c.dbf) b.push("debuffed");
+  var cls = "card" + (red ? " red" : "") + (stone ? " stone" : "") + (c.dbf ? " dbf" : "") + (hl ? " hl lift" : "");
+  var label = stone ? "Stone card" : c.r + " of " + ({ S: "spades", H: "hearts", C: "clubs", D: "diamonds" }[c.s]);
+  return '<div class="' + cls + '" title="' + esc(label + (b.length ? " (" + b.join(", ") + ")" : "")) + '">' +
+    (stone ? '<span class="rk">&#9632;</span><span class="st"></span>' : '<span class="rk">' + esc(c.r) + '</span><span class="st">' + SUIT[c.s] + '</span>') +
+    '<span class="bd">' + b.map(function (x) { return "<span>" + x + "</span>"; }).join("") + '</span></div>';
+}
+function badges(o, extra) {
+  var b = (extra || []).slice();
+  if (o.ed) b.push(esc(o.ed));
+  if (o.eternal) b.push("Eternal");
+  if (o.perish != null) b.push("Perishable " + o.perish + "r");
+  else if (o.perishable) b.push("Perishable");
+  if (o.rental) b.push("Rental");
+  if (o.dbf) b.push("debuffed");
+  return b.map(function (x) { return "<span>" + x + "</span>"; }).join("");
+}
+function jokerTile(j, hl, i) {
+  return '<div class="item' + (j.dbf ? " dbf" : "") + (hl ? " hl" : "") + '">' +
+    '<span class="kind">Joker ' + (i + 1) + '</span><span class="nm">' + esc(j.name) + '</span>' +
+    '<span class="bd">' + badges(j) + '</span>' + (j.ctr ? '<span class="ctr">' + esc(j.ctr) + '</span>' : '') +
+    '<span class="ft"><span>sells $' + fmt(j.sell) + '</span></span></div>';
+}
+function plainTile(kind, name, foot, hl, bd) {
+  return '<div class="item' + (hl ? " hl" : "") + '"><span class="kind">' + esc(kind) + '</span><span class="nm">' + esc(name) + '</span>' +
+    (bd ? '<span class="bd">' + bd + '</span>' : '') + '<span class="ft">' + foot + '</span></div>';
+}
+function shopTile(it, money, hl) {
+  var cant = it.cost != null && it.cost > money;
+  var inner;
+  if (it.kind === "card") {
+    inner = '<span class="kind">Playing card</span><span class="nm">' + words(it.name) + '</span><span class="bd">' + cardBadge(it.card) + '</span>';
+  } else {
+    inner = '<span class="kind">' + esc(it.kind) + '</span><span class="nm">' + esc(it.name) + '</span><span class="bd">' + badges(it) + '</span>';
+  }
+  return '<div class="item' + (cant ? " cant" : "") + (hl ? " hl" : "") + '">' + inner +
+    (it.cost != null ? '<span class="ft"><span class="price">$' + it.cost + '</span></span>' : '') + '</div>';
+}
+function cardBadge(c) {
+  if (!c) return "";
+  var b = [];
+  if (c.enh) b.push(esc(c.enh)); if (c.ed) b.push(esc(c.ed)); if (c.seal) b.push(esc(c.seal) + " seal");
+  return b.map(function (x) { return "<span>" + x + "</span>"; }).join("");
+}
+function has(a, i) { return !!a && a.indexOf(i) >= 0; }
+
+/* ---------- header / how ---------- */
+function renderHead() {
+  var res = H.result || {};
+  var cls = res.outcome === "won" ? "result-won" : "result-lost";
+  $("head").innerHTML =
+    '<h2>This run</h2><div class="' + cls + '" style="font-size:1.1rem;font-weight:700">' + esc(res.text || "") + '</div>' +
+    '<div class="head-grid">' +
+    kv("Seed", H.seed) + kv("Stake", H.stake) + kv("Deck", H.deck) + kv("Unlocks", H.unlock === "fresh" ? "fresh profile" : "everything unlocked") +
+    kv("Moves", H.moves) + kv("Played by", H.net || "") + '</div>' +
+    '<p class="how"><b>How to read this:</b> every step is one decision by the AI, shown as the player would see it just before it moves. ' +
+    'Use the arrows or the slider; the highlighted cards and items are what the AI picks. The curve is the AI&rsquo;s own &ldquo;value&rdquo; guess for the position: near 0 it expects to lose soon, near 1 it expects to win the run, and above 1 it also expects to survive past the win.</p>';
+}
+function kv(k, v) { return '<div class="kv"><div class="k">' + esc(k) + '</div><div class="v">' + esc(v) + '</div></div>'; }
+function renderHow() {
+  $("how").innerHTML = '<h2>How to read this</h2><ul class="small" style="margin:0;padding-left:18px">' +
+    '<li><b>Value estimate</b> is the AI&rsquo;s own number for how good the position is for it. It was trained to predict a reward of +1 for winning the run plus +1 for every further ante survived after the win (it was trained for endless play). So 0 is &ldquo;expects to lose soon&rdquo;, about 1 is &ldquo;expects to win&rdquo;, and above 1 is &ldquo;expects to keep going past the win&rdquo;. It is a guess by the AI, not a result; it can be wrong, and it is not exactly a percentage chance.</li>' +
+    '<li><b>Highlighted</b> cards and items show what the move uses: cards played or discarded, the joker sold, the thing bought.</li>' +
+    '<li><b>Face-down</b> cards are hidden from the AI as well; their identity is never shown here.</li>' +
+    '<li><b>Draw pile</b> shows how many of each card are still in the pile (not their order). When cards are face down in hand they are counted back in, as the AI sees it.</li>' +
+    '<li>Jokers and cards are listed by name; effects are not explained here. Run seeds are exact: the same seed gives the same game in the simulator.</li></ul>';
+}
+
+/* ---------- curve ---------- */
+function drawCurve() {
+  var svg = $("curve");
+  var W = Math.max(280, svg.parentNode.clientWidth), Ht = W < 480 ? 130 : 160, pl = 26, pr = 8, pt = 8, pb = 18;
+  svg.setAttribute("viewBox", "0 0 " + W + " " + Ht); svg.setAttribute("width", W); svg.setAttribute("height", Ht);
+  var n = S.length, iw = W - pl - pr, ih = Ht - pt - pb;
+  function X(i) { return pl + (n > 1 ? i / (n - 1) : 0) * iw; }
+  function Y(v) { return pt + (1 - clamp(v / YMAX, 0, 1)) * ih; }
+  var o = [];
+  // ante bands
+  for (var a = 0; a < ANTES.length; a++) {
+    var x0 = X(ANTES[a]), x1 = a + 1 < ANTES.length ? X(ANTES[a + 1]) : X(n - 1);
+    if (a % 2 === 0) o.push('<rect x="' + x0.toFixed(1) + '" y="' + pt + '" width="' + (x1 - x0).toFixed(1) + '" height="' + ih + '" fill="var(--bar)" opacity=".45"/>');
+    o.push('<text x="' + (x0 + 3).toFixed(1) + '" y="' + (Ht - 5) + '">A' + esc(S[ANTES[a]].ante) + '</text>');
+  }
+  var ticks = YMAX > 1 ? [0, 1, 2] : [0, 0.5, 1];
+  ticks.forEach(function (g) {
+    if (g > YMAX + 1e-9) return;
+    o.push('<line x1="' + pl + '" x2="' + (W - pr) + '" y1="' + Y(g).toFixed(1) + '" y2="' + Y(g).toFixed(1) + '" stroke="' + (g === 1 ? "var(--fg)" : "var(--line)") + '" stroke-dasharray="3 3" opacity="' + (g === 1 ? ".5" : "1") + '"/>');
+    o.push('<text x="2" y="' + (Y(g) + 3).toFixed(1) + '">' + g + '</text>');
+  });
+  if (YMAX > 1) o.push('<text x="' + (pl + 3) + '" y="' + (Y(1) - 4).toFixed(1) + '">1 = win</text>');
+  var pts = S.map(function (s, i) { return X(i).toFixed(1) + "," + Y(s.value || 0).toFixed(1); }).join(" ");
+  o.push('<polyline fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" points="' + pts + '"/>');
+  CLEARS.forEach(function (c) {
+    o.push('<circle cx="' + X(c.i).toFixed(1) + '" cy="' + Y(S[c.i].value || 0).toFixed(1) + '" r="' + (c.boss ? 5.5 : 3.5) + '" fill="' + (c.boss ? "var(--warn)" : "var(--good)") + '" stroke="var(--panel)" stroke-width="1.5"><title>' + esc("Cleared " + c.name + " (ante " + c.ante + ")") + '</title></circle>');
+  });
+  if (H.result && H.result.outcome === "lost") {
+    var xe = X(n - 1), ye = Y(0);
+    o.push('<path d="M' + (xe - 5) + ' ' + (ye - 5) + 'L' + (xe + 5) + ' ' + (ye + 5) + 'M' + (xe + 5) + ' ' + (ye - 5) + 'L' + (xe - 5) + ' ' + (ye + 5) + '" stroke="var(--bad)" stroke-width="3" fill="none"><title>' + esc(H.result.text) + '</title></path>');
+  } else if (H.result) {
+    o.push('<circle cx="' + X(n - 1).toFixed(1) + '" cy="' + Y(S[n - 1].value || 0).toFixed(1) + '" r="5.5" fill="var(--good)" stroke="var(--panel)" stroke-width="1.5"><title>Run won</title></circle>');
+  }
+  var cx = X(idx);
+  o.push('<line x1="' + cx.toFixed(1) + '" x2="' + cx.toFixed(1) + '" y1="' + pt + '" y2="' + (pt + ih) + '" stroke="var(--fg)" stroke-width="1.5" opacity=".8"/>');
+  o.push('<circle cx="' + cx.toFixed(1) + '" cy="' + Y(S[idx].value || 0).toFixed(1) + '" r="5" fill="var(--panel)" stroke="var(--accent)" stroke-width="3"/>');
+  svg.innerHTML = o.join("");
+  svg._x = { pl: pl, iw: iw, n: n };
+}
+function curveIdx(ev) {
+  var svg = $("curve"), r = svg.getBoundingClientRect(), g = svg._x;
+  if (!g) return idx;
+  var x = (ev.clientX - r.left) / r.width * parseFloat(svg.getAttribute("width"));
+  return clamp(Math.round((x - g.pl) / g.iw * (g.n - 1)), 0, g.n - 1);
+}
+
+/* ---------- render ---------- */
+function render(noScroll) {
+  var s = S[idx], nx = S[idx + 1], mv = s.move, res = s.result || {};
+  $("slider").value = String(idx);
+  $("bPrev").disabled = idx === 0; $("bNext").disabled = idx === S.length - 1;
+  $("bBlindP").disabled = $("bAnteP").disabled = idx === 0;
+  $("bBlindN").disabled = $("bAnteN").disabled = idx === S.length - 1;
+  var moveNo = s.final ? H.moves : s.step;
+  $("whereL").textContent = s.final ? "End of the run" : "Move " + s.step + " of " + H.moves;
+  $("whereR").textContent = "Ante " + s.ante + (s.blind ? " · " + s.blind.name : "") + " · " + (SCREEN[s.screen] || s.screen);
+
+  /* position */
+  var p = [];
+  p.push('<div class="blindline"><span class="pill acc">' + esc(SCREEN[s.screen] || s.screen) + '</span><span class="pill">Ante ' + s.ante + '</span>');
+  if (s.blind) {
+    p.push('<span class="blindname">' + esc(s.blind.name) + '</span>' + (s.blind.boss ? '<span class="pill warn">Boss</span>' : ''));
+  } else if (s.screen === "shop" || s.screen === "pack") { p.push('<span class="muted">between blinds</span>'); }
+  p.push('</div>');
+  if (s.blind && s.blind.rule) p.push('<div class="small" style="margin-top:2px"><b>Rule:</b> ' + esc(s.blind.rule) + '</div>');
+  if (s.blind) {
+    var sc = s.blind.score || 0, rq = s.blind.req || 0, w = rq > 0 ? clamp(sc / rq * 100, 0, 100) : 0;
+    p.push('<div class="bar' + (sc >= rq && rq > 0 ? " done" : "") + '" role="progressbar" aria-valuemin="0" aria-valuemax="' + rq + '" aria-valuenow="' + sc + '"><i style="width:' + w.toFixed(1) + '%"></i></div>' +
+      '<div class="bartxt"><span>Score <b>' + fmt(sc) + '</b> of <b>' + fmt(rq) + '</b> needed</span><span>' + (sc >= rq ? "requirement met" : fmt(rq - sc) + " to go") + '</span></div>');
+  }
+  p.push('<div class="status">' +
+    stat("Money", "$" + fmt(s.money)) +
+    (s.screen === "play" ? stat("Hands left", s.hands) + stat("Discards left", s.discards) : "") +
+    stat("Jokers", s.jokers.length + "/" + s.joker_slots) + stat("Consumables", s.consumables.length + "/" + s.cons_slots) +
+    (s.screen === "shop" && s.shop ? stat("Reroll", "$" + s.shop.reroll) : "") + '</div>');
+  $("pos").innerHTML = p.join("");
+
+  /* move */
+  var m = [];
+  m.push('<h2>' + (s.final ? "How it ended" : "The AI&rsquo;s move") + '</h2>');
+  if (s.final) {
+    var won = H.result && H.result.outcome === "won";
+    m.push('<div class="banner ' + (won ? "result-won" : "result-lost") + '">' + esc(H.result.text) + '</div>');
+  } else {
+    m.push('<div class="words">The AI ' + words(mv.words) + '</div>');
+    if (mv.fallback) m.push('<div class="small muted">(no preferred move was legal, the simulator picked its first legal move)</div>');
+    if (res.play) {
+      var pl = res.play;
+      m.push('<div class="res"><b>' + esc(pl.hand) + '</b>: ' + fmt(pl.chips) + ' chips &times; ' + fmt(pl.mult) + ' mult = <b>' + fmt(pl.score) + '</b> points' +
+        (pl.dollars ? ' (<span class="up">+$' + pl.dollars + '</span>)' : '') + '</div>' +
+        '<div class="res">Round score is now <b>' + fmt(pl.total) + '</b> of ' + fmt(pl.req) + (pl.total >= pl.req ? ' <span class="pill good">blind cleared</span>' : '') + '</div>');
+    }
+    if (res.drawn && res.drawn.length) m.push('<div class="res small muted">Cards drawn afterwards:</div><div class="tiles">' + res.drawn.map(function (c) { return cardTile(c, false); }).join("") + '</div>');
+    else if (mv.type === "play" || mv.type === "discard") m.push('<div class="res small muted">No cards were drawn afterwards.</div>');
+    if (mv.type === "cash_out" && res.money_after != null) {
+      var d = res.money_after - res.money_before;
+      m.push('<div class="res">Money: $' + fmt(res.money_before) + ' &rarr; <b>$' + fmt(res.money_after) + '</b> (' + (d >= 0 ? "+" : "") + d + ')</div>');
+    }
+    if (res.blind_cleared && !res.play) m.push('<div class="res"><span class="pill good">blind cleared</span></div>');
+    if (mv.reveal && mv.reveal.length) m.push('<div class="res small muted">Played face-down card' + (mv.reveal.length > 1 ? "s were" : " was") + ' turned over when played.</div>');
+    (mv.notes || []).forEach(function (t) {
+      if (/^joker order/.test(t)) m.push('<div class="res small muted">Then re-orders the jokers: ' + esc(t.replace(/^joker order -> /, "")) + '</div>');
+      else if (/^card order/.test(t)) m.push('<div class="res small muted">Arranged the played cards into their best scoring order first.</div>');
+    });
+    var v0 = s.value, v1 = nx ? nx.value : null;
+    m.push('<div class="est"><span><b>AI&rsquo;s value estimate</b></span><span class="estbar" title="value estimate (full bar = 1, a win)"><i style="width:' + clamp(v0 * 100 / Math.max(1, YMAX), 0, 100).toFixed(1) + '%"></i></span><span><b>' + val(v0) + '</b> before</span>' +
+      (nx && nx.final ? '<span>&rarr; the run ends: <b>' + (H.result.outcome === "won" ? "won" : "lost") + '</b></span>' : v1 != null ? '<span>&rarr; <b>' + val(v1) + '</b> after <span class="' + (v1 - v0 >= 0.0005 ? "up" : v1 - v0 <= -0.0005 ? "down" : "muted") + '">(' + (v1 - v0 >= 0 ? "+" : "") + (v1 - v0).toFixed(2) + ')</span></span>' : '') + '</div>');
+  }
+  $("move").innerHTML = m.join("");
+
+  /* board: blind select / hand / shop / pack */
+  var hl = (mv && mv.hl) || {}, b = [];
+  if (s.screen === "blind_select" && s.blinds) {
+    b.push('<h2>Blinds this ante</h2><div class="tiles">' + s.blinds.map(function (x, i) {
+      var tag = x.tag ? '<span class="ft"><span>Skip tag: <b>' + esc(x.tag) + '</b></span></span>' : '';
+      return '<div class="item blind' + (hl.blind === i ? " hl" : "") + '"><span class="kind">' + esc(x.slot) + ' blind &middot; ' + esc(x.status) + '</span><span class="nm">' + esc(x.name) + '</span>' +
+        '<span class="ctr">needs ' + fmt(x.req) + '</span>' + (x.rule ? '<span class="small">' + esc(x.rule) + '</span>' : '') + tag + '</div>';
+    }).join("") + '</div>');
+  }
+  if (s.hand && s.hand.length) {
+    b.push('<h2>Hand <span class="muted" style="text-transform:none;letter-spacing:0">(' + s.hand.length + ' cards' + (hl.hand && hl.hand.length ? ", " + hl.hand.length + " picked" : "") + ')</span></h2><div class="tiles">' +
+      s.hand.map(function (c, i) { return cardTile(c, has(hl.hand, i)); }).join("") + '</div>');
+  }
+  if (s.screen === "shop" && s.shop) {
+    var sh = s.shop;
+    b.push('<h2>Shop <span class="muted" style="text-transform:none;letter-spacing:0">($' + fmt(s.money) + ' to spend, reroll $' + sh.reroll + ')</span></h2>');
+    b.push('<div class="small muted" style="margin:2px 0">Cards and jokers</div><div class="tiles">' + (sh.cards.length ? sh.cards.map(function (it, i) { return shopTile(it, s.money, has(hl.shop, i)); }).join("") : '<span class="empty">sold out</span>') + '</div>');
+    if (sh.vouchers.length) b.push('<div class="small muted" style="margin:8px 0 2px">Voucher</div><div class="tiles">' + sh.vouchers.map(function (it, i) { return shopTile(it, s.money, has(hl.vouchers, i)); }).join("") + '</div>');
+    if (sh.packs.length) b.push('<div class="small muted" style="margin:8px 0 2px">Booster packs</div><div class="tiles">' + sh.packs.map(function (it, i) { return shopTile(it, s.money, has(hl.packs, i)); }).join("") + '</div>');
+  }
+  if (s.screen === "pack" && s.pack) {
+    var pk = s.pack;
+    b.push('<h2>Pack: ' + esc(pk.name) + ' <span class="muted" style="text-transform:none;letter-spacing:0">(choose ' + pk.left + ' more, or skip)</span></h2><div class="tiles">' +
+      pk.cards.map(function (it, i) { return shopTile(it, 1e9, has(hl.pack, i)); }).join("") + '</div>');
+  }
+  if (s.screen === "cash_out") b.push('<div class="empty">The blind is beaten. The AI collects its reward and moves on to the shop.</div>');
+  if (s.screen === "over") b.push('<div class="empty">No more decisions: the table above is the final position.</div>');
+  $("board").innerHTML = b.join("") || '<div class="empty">Nothing on the table.</div>';
+
+  /* owned */
+  var ow = [];
+  ow.push('<h2>Jokers <span class="muted" style="text-transform:none;letter-spacing:0">(' + s.jokers.length + ' of ' + s.joker_slots + ' slots, order matters)</span></h2>');
+  ow.push(s.jokers.length ? '<div class="tiles">' + s.jokers.map(function (j, i) { return jokerTile(j, has(hl.jokers, i), i); }).join("") + '</div>' : '<div class="empty">No jokers yet.</div>');
+  ow.push('<h2 style="margin-top:12px">Consumables</h2>');
+  ow.push(s.consumables.length ? '<div class="tiles">' + s.consumables.map(function (c, i) { return plainTile("Consumable", c.name, '<span>sells $' + fmt(c.sell) + '</span>', has(hl.cons, i)); }).join("") + '</div>' : '<div class="empty">None held.</div>');
+  ow.push('<h2 style="margin-top:12px">Vouchers owned</h2>');
+  ow.push(s.vouchers.length ? '<div class="row">' + s.vouchers.map(function (v) { return '<span class="pill">' + esc(v) + '</span>'; }).join("") + '</div>' : '<div class="empty">None.</div>');
+  $("owned").innerHTML = ow.join("");
+
+  /* deck */
+  var pl2 = s.pile, dk = [];
+  var tot = 0;
+  dk.push('<h2>Draw pile</h2>');
+  var head = '<tr><th></th>' + RANKS.map(function (r) { return "<th>" + r + "</th>"; }).join("") + '</tr>';
+  var rows = SUITS.map(function (su, si) {
+    return '<tr><th class="sr ' + (su === "H" || su === "D" ? "suit-r" : "") + '">' + SUIT[su] + '</th>' + pl2.grid[si].map(function (n) {
+      tot += n; return '<td class="' + (n === 0 ? "z" : n > 1 ? "m" : "") + '">' + n + '</td>';
+    }).join("") + '</tr>';
+  });
+  dk.push('<div class="small" style="margin-bottom:6px"><b>' + pl2.n + '</b> cards left in the pile' + (pl2.folded ? ' <span class="muted">(+' + pl2.folded + ' face-down in hand counted back in)</span>' : '') + '</div>');
+  dk.push('<table class="grid" aria-label="Cards left by rank and suit">' + head + rows.join("") + '</table>');
+  dk.push('<div class="small muted" style="margin-top:6px">Each cell: how many of that card are still to be drawn. Order is unknown to the player.</div>');
+  $("deck").innerHTML = dk.join("");
+
+  /* levels */
+  var lv = ['<h2>Hand levels</h2><table class="lv"><tr><th>Hand</th><th>Level</th><th>Played</th><th>Chips &times; mult</th></tr>'];
+  var order = ["Straight Flush", "Four of a Kind", "Full House", "Flush", "Straight", "Three of a Kind", "Two Pair", "Pair", "High Card", "Five of a Kind", "Flush House", "Flush Five"];
+  var curHand = res.play ? res.play.hand : null;
+  order.forEach(function (h) {
+    var l = (s.levels || {})[h]; if (!l) return;
+    if (SECRET[h] && l[1] === 0) return;
+    lv.push('<tr' + (h === curHand ? ' class="cur"' : '') + '><td>' + esc(h) + '</td><td>' + l[0] + '</td><td>' + l[1] + '</td><td>' + fmt(l[2]) + ' &times; ' + fmt(l[3]) + '</td></tr>');
+  });
+  lv.push('</table>');
+  $("levels").innerHTML = lv.join("");
+
+  drawCurve();
+  if (!noScroll) { /* keep the controls in view without jumping the page */ }
+}
+function stat(k, v) { return '<div class="stat"><div class="k">' + esc(k) + '</div><div class="v">' + esc(v) + '</div></div>'; }
+
+/* ---------- navigation ---------- */
+function go(i) { var j = clamp(i, 0, S.length - 1); if (j !== idx) { idx = j; render(); } }
+function prevOf(list) { for (var k = list.length - 1; k >= 0; k--) if (list[k] < idx) return list[k]; return 0; }
+function nextOf(list) { for (var k = 0; k < list.length; k++) if (list[k] > idx) return list[k]; return S.length - 1; }
+function stopPlay() { if (timer) { clearInterval(timer); timer = null; } $("bPlay").innerHTML = '&#9654;<span class="hide-s"> Play</span>'; $("bPlay").classList.remove("on"); }
+function togglePlay() {
+  if (timer) { stopPlay(); return; }
+  if (idx >= S.length - 1) idx = 0;
+  $("bPlay").innerHTML = '&#10074;&#10074;<span class="hide-s"> Pause</span>'; $("bPlay").classList.add("on");
+  var ms = parseInt($("speed").value, 10) || 1000;
+  render();
+  timer = setInterval(function () { if (idx >= S.length - 1) { stopPlay(); return; } idx++; render(); if (idx >= S.length - 1) stopPlay(); }, ms);
+}
+function manual(f) { return function (e) { stopPlay(); f(e); }; }
+
+function init() {
+  $("bPrev").onclick = manual(function () { go(idx - 1); });
+  $("bNext").onclick = manual(function () { go(idx + 1); });
+  $("bBlindP").onclick = manual(function () { go(prevOf(BLINDS)); });
+  $("bBlindN").onclick = manual(function () { go(nextOf(BLINDS)); });
+  $("bAnteP").onclick = manual(function () { go(prevOf(ANTES)); });
+  $("bAnteN").onclick = manual(function () { go(nextOf(ANTES)); });
+  $("bPlay").onclick = togglePlay;
+  $("speed").onchange = function () { if (timer) { stopPlay(); togglePlay(); } };
+  $("slider").oninput = manual(function () { go(parseInt($("slider").value, 10)); });
+  $("loadother").onclick = function (e) { e.preventDefault(); stopPlay(); $("loader").hidden = false; $("loader").scrollIntoView(); };
+  $("file").onchange = function () { if (this.files && this.files[0]) readFile(this.files[0]); };
+  var dragging = false, svg = $("curve");
+  svg.onpointerdown = function (e) { dragging = true; stopPlay(); try { svg.setPointerCapture(e.pointerId); } catch (x) {} go(curveIdx(e)); };
+  svg.onpointermove = function (e) { if (dragging) go(curveIdx(e)); };
+  svg.onpointerup = svg.onpointercancel = function () { dragging = false; };
+  window.addEventListener("resize", function () { if (RUN) drawCurve(); });
+  document.addEventListener("keydown", function (e) {
+    if (!RUN || e.ctrlKey || e.metaKey || e.altKey) return;
+    var t = e.target && e.target.tagName;
+    if (t === "SELECT" || (t === "INPUT" && e.target.type === "file")) return;
+    var k = e.key, h = true;
+    if (k === "ArrowRight") { stopPlay(); go(e.shiftKey ? nextOf(BLINDS) : idx + 1); }
+    else if (k === "ArrowLeft") { stopPlay(); go(e.shiftKey ? prevOf(BLINDS) : idx - 1); }
+    else if (k === "PageDown") { stopPlay(); go(nextOf(ANTES)); }
+    else if (k === "PageUp") { stopPlay(); go(prevOf(ANTES)); }
+    else if (k === "Home") { stopPlay(); go(0); }
+    else if (k === "End") { stopPlay(); go(S.length - 1); }
+    else if (k === " " && t !== "BUTTON") { togglePlay(); }
+    else h = false;
+    if (h) e.preventDefault();
+  });
+  var tx = null, ty = null, pos = $("pos").parentNode;
+  document.addEventListener("touchstart", function (e) { if (e.touches.length === 1 && e.target.closest && e.target.closest("#pos,#move,#board")) { tx = e.touches[0].clientX; ty = e.touches[0].clientY; } else tx = null; }, { passive: true });
+  document.addEventListener("touchend", function (e) {
+    if (tx === null || !RUN) return;
+    var dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; tx = null;
+    if (Math.abs(dx) > 70 && Math.abs(dx) > 2 * Math.abs(dy)) { stopPlay(); go(idx + (dx < 0 ? 1 : -1)); }
+  }, { passive: true });
+  var drop = $("loader");
+  ["dragenter", "dragover"].forEach(function (n) { window.addEventListener(n, function (e) { e.preventDefault(); drop.classList.add("over"); }); });
+  ["dragleave", "drop"].forEach(function (n) { window.addEventListener(n, function (e) { e.preventDefault(); drop.classList.remove("over"); }); });
+  window.addEventListener("drop", function (e) { var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; if (f) readFile(f); });
+  var emb = $("run"), txt = emb ? emb.textContent.trim() : "";
+  if (txt) { try { setRun(JSON.parse(txt)); return; } catch (err) { fail(err); return; } }
+  $("loader").hidden = false;
+}
+// exposed for automated checks
+window.__inspector = { go: function (i) { go(i); }, count: function () { return S.length; }, index: function () { return idx; }, load: function (r) { setRun(r); } };
+init();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+GO	go_plain	GAME_OVER	4	305	j_joker:-:0:0
+GO	go_perish	GAME_OVER	4	305	j_joker:4:0:0
+GO	go_perish_last	GAME_OVER	4	305	j_joker:0:1:0
+GO	go_rental	GAME_OVER	4	305	j_joker:-:0:1
+GO	go_rental_perish_two	GAME_OVER	4	350	j_joker:4:0:1;j_greedy_joker:-:0:1;j_lusty_joker:4:0:0
+GO	go_bones_saved	ROUND_EVAL	1	675	j_joker:4:0:1
+GO	go_bones_lost	GAME_OVER	4	305	j_mr_bones:-:0:0;j_joker:4:0:1

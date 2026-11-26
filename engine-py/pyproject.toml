@@ -1,0 +1,17 @@
+[build-system]
+requires = ["maturin>=1.5,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "balatro-env"
+version = "0.1.0"
+description = "RL environment bindings (PyO3) over balatro-engine"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+gym = ["gymnasium>=0.29"]
+
+[tool.maturin]
+module-name = "balatro_env"
+features = ["pyo3/extension-module"]

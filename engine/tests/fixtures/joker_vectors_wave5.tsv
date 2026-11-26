@@ -1,0 +1,47 @@
+DISCARD	faceless	d3faces	5
+DISCARD	faceless	d2faces	0
+DISCARD	faceless	d5with3	5
+PLAY	faceless	playfaces	High Card	15	0	14
+DISCARD	faceless	d4faces	5
+DISCARD	faceless	d1face	0
+PLAY	parking	hold3faces	High Card	8	1	4
+PLAY	parking	hold1face	Pair	40	1	5
+PLAY	parking	hold0faces	Pair	48	0	6
+PLAY	parking	hold2faces	Pair	56	2	6
+PLAY	parking	allplayed	Two Pair	120	0	8
+PLAY	parking	hold3again	High Card	8	1	8
+PLAY	bootstraps	d0	Pair	56	0	0
+PLAY	bootstraps	d4	Pair	56	0	4
+PLAY	bootstraps	d5	Pair	112	0	5
+PLAY	bootstraps	d13	Three of a Kind	357	0	13
+PLAY	bootstraps	d22	Flush	852	0	22
+PLAY	bootstraps	dneg7	Pair	56	0	-7
+DISCARD	parking_faceless	d3faces	5
+PLAY	parking_faceless	hold2faces	Pair	56	1	9
+DISCARD	parking_faceless	d5with3	5
+PLAY	parking_faceless	hold3faces	High Card	8	2	15
+PLAY	noop_econ	pair9	Pair	56	0	4
+DISCARD	noop_econ	d3faces	0
+PLAY	noop_econ2	pair9	Pair	56	0	4
+PLAY	noop_econ2	faces	High Card	15	0	4
+PLAY	noop_econ3	pair9	Pair	56	0	4
+ROUNDEND	golden	1	j_golden	bl_small	0	3	3	4	0	10	1	4	0	12	j_golden[0]
+ROUNDEND	rocket	1	j_rocket	bl_small	0	3	3	4	0	4	1	4	0	7	j_rocket[1]
+ROUNDEND	rocket	2	j_rocket	bl_big	0	4	3	4	0	11	1	4	0	10	j_rocket[1]
+ROUNDEND	rocket	3	j_rocket	bl_hook	1	5	3	4	0	21	1	4	0	15	j_rocket[3]
+ROUNDEND	delayed_full	1	j_delayed_grat	bl_small	0	3	3	4	0	4	1	4	0	14	j_delayed_grat[0]
+ROUNDEND	delayed_used	1	j_delayed_grat	bl_small	0	3	3	3	1	4	1	4	0	6	j_delayed_grat[0]
+ROUNDEND	cloud9	1	j_cloud_9	bl_small	0	3	3	4	0	4	1	4	0	10	j_cloud_9[0]
+ROUNDEND	satellite0	1	j_satellite	bl_small	0	3	3	4	0	4	1	4	0	6	j_satellite[0]
+ROUNDEND	satellite3	1	j_satellite	bl_small	0	3	3	4	0	4	1	4	3	9	j_satellite[0]
+ROUNDEND	to_the_moon	1	j_to_the_moon	bl_small	0	3	3	4	0	33	2	4	0	16	j_to_the_moon[0]
+ROUNDEND	egg	1	j_egg	bl_small	0	3	3	4	0	4	1	4	0	6	j_egg[3]
+ROUNDEND	egg	2	j_egg	bl_big	0	4	3	4	0	10	1	4	0	9	j_egg[6]
+ROUNDEND	combo	1	j_golden+j_rocket+j_delayed_grat	bl_small	0	3	3	4	0	4	1	4	0	19	j_golden[0];j_rocket[1];j_delayed_grat[0]
+ROUNDEND	combo	2	j_golden+j_rocket+j_delayed_grat	bl_big	0	4	3	4	0	23	1	4	0	24	j_golden[0];j_rocket[1];j_delayed_grat[0]
+ROUNDEND	gift_egg	1	j_gift+j_egg	bl_small	0	3	3	4	0	4	1	4	0	6	j_gift[1];j_egg[4]
+MRBONES	mrbones	31	64	1	0	0	4	1	0
+ROUNDEND	matador	1	j_matador	bl_small	0	3	3	4	0	4	1	4	0	6	j_matador[0]
+ROUNDEND	matador	2	j_matador	bl_big	0	4	3	4	0	10	1	4	0	9	j_matador[0]
+MATADOR	matador	1	8	1
+MATADOR	matador	2	8	1

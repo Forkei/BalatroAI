@@ -1,0 +1,12 @@
+index,name,group
+0,m_chips,en
+1,m_mult,en
+2,m_xmult,en
+3,m_dollars_played,en
+4,m_held_xmult,en
+5,m_held_dollars_eor,en
+6,m_wild,en
+7,m_stone,en
+8,m_luck_p_mult,en
+9,m_luck_p_dollars,en
+10,m_break_p,en
