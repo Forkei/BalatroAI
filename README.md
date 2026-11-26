@@ -84,7 +84,8 @@ the same recipe has flattened.
   (best arrangement of played and held cards, best joker slot order) rather than learned.
 * **Reward.** Outcome only, no hand-written shaping towards builds. The first runs paid for each cleared blind, the
   win and a loss as a fraction of the last blind. The later runs ("win, then depth") pay nothing for blinds, a fixed
-  amount for the win, and a smaller one for each new deepest ante after the win in endless play.
+  amount for the win (+1), and the same amount again for each new deepest ante after the win in endless play
+  (+1 per ante; earlier stages paid a quarter of that). The net in the release was trained with +1 and +1.
 * **Network.** A transformer encoder over the tokens (d_model 256, 4 layers, about 7.2 M parameters), pointer and subset
   heads, a value head. Only the tokens that are present are run (token counts are bucketed), so the common state costs a
   16 to 32 token pass.
