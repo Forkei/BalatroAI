@@ -71,6 +71,7 @@ function H.install()
       R.draw()
       RM.browser.draw()
       RM.browser.draw_hint()
+      RM.debug.after_draw()
     end)
   end
 

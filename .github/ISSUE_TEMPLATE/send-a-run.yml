@@ -1,0 +1,42 @@
+name: Send a run
+description: Attach a run recorded with the replay mod
+title: "[run] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. **This issue is public: anyone can see it and download the zip, under your GitHub name.**
+        What the file holds is listed in the [mod README](../blob/master/replay_mod/README.md#send-me-your-runs).
+  - type: input
+    id: deck-stake
+    attributes:
+      label: Deck and stake
+      placeholder: "Blue deck, Gold stake"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything to know
+      description: Other mods, something that went wrong, what you were trying to do.
+    validations:
+      required: false
+  - type: textarea
+    id: zip
+    attributes:
+      label: The zip
+      description: Drag the zip of one run folder into this box (25 MB at most) and wait for the upload to finish.
+    validations:
+      required: true
+  - type: checkboxes
+    id: training
+    attributes:
+      label: "Use for training (optional)"
+      options:
+        - label: My run may be used to train the bot.
+  - type: checkboxes
+    id: dataset
+    attributes:
+      label: "Public dataset (optional, a separate choice)"
+      options:
+        - label: My run may be included in a public dataset, with no name on it.

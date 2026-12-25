@@ -102,6 +102,10 @@ local function put_flags(tab, saved)
   end
 end
 
+function M.dropped()
+  return guard and guard.dropped or 0
+end
+
 function M.guard_active()
   return guard ~= nil
 end
@@ -118,6 +122,7 @@ function M.guard_begin()
     seals = copy_flags(G.P_SEALS),
     no_saving = G.F_NO_SAVING, no_ach = G.F_NO_ACHIEVEMENTS,
     gamespeed = G.SETTINGS and G.SETTINGS.GAMESPEED, fps_cap = G.FPS_CAP,
+    current_setup = G.SETTINGS and G.SETTINGS.current_setup, -- (the Play menu's tab: starting / loading a run flips it)
   }
   -- the game's own switches: no run saving (the player's continue-run file stays as it is), no achievements
   G.F_NO_SAVING = true
@@ -126,6 +131,36 @@ function M.guard_begin()
   guard.o_save_progress = Game.save_progress
   guard.o_save_settings = Game.save_settings
   guard.o_remove_save = remove_save
+  -- What the game queued BEFORE the replay (it writes at most every 10 s, from the flags in G.FILE_HANDLER) is the
+  -- player's own progress: send it now, while the profile is still theirs. Then every save request is dropped at the
+  -- one place they all pass (the channel to the game's save thread): a request queued earlier would otherwise be sent
+  -- in the middle of the replay with the replay's hand counts in it (seen in the real game: hand_usage changed on disk).
+  local FH = G.FILE_HANDLER
+  local SM = G.SAVE_MANAGER
+  if FH and SM and SM.channel then
+    if FH.progress and G.ARGS and G.ARGS.save_progress then
+      SM.channel:push({ type = "save_progress", save_progress = G.ARGS.save_progress })
+    elseif FH.settings and G.ARGS and G.ARGS.save_settings then
+      SM.channel:push({ type = "save_settings", save_settings = G.ARGS.save_settings, profile_num = G.SETTINGS.profile,
+        save_profile = G.PROFILES[G.SETTINGS.profile] })
+    end
+    FH.progress, FH.settings, FH.metrics, FH.run, FH.update_queued = nil, nil, nil, nil, nil
+    local real = SM.channel
+    guard.channel = real
+    SM.channel = setmetatable({
+      push = function(_, msg)
+        if type(msg) == "table" and type(msg.type) == "string" and msg.type:find("^save_") then
+          guard.dropped = (guard.dropped or 0) + 1
+          return
+        end
+        return real:push(msg)
+      end,
+    }, { __index = function(_, k)
+      return function(_, ...)
+        return real[k](real, ...)
+      end
+    end })
+  end
   Game.save_progress = function() end
   Game.save_settings = function(self)
     guard.o_save_settings(self)
@@ -135,6 +170,7 @@ function M.guard_begin()
       c[k] = v
     end
     c.GAMESPEED = guard.gamespeed
+    c.current_setup = guard.current_setup
     G.ARGS.save_settings = c
   end
   _G.remove_save = function() end
@@ -146,6 +182,13 @@ function M.guard_end()
   end
   local g = guard
   guard = nil
+  if g.channel and G.SAVE_MANAGER then
+    G.SAVE_MANAGER.channel = g.channel
+  end
+  if G.FILE_HANDLER then
+    G.FILE_HANDLER.progress, G.FILE_HANDLER.settings, G.FILE_HANDLER.metrics, G.FILE_HANDLER.run = nil, nil, nil, nil
+    G.FILE_HANDLER.update_queued = nil
+  end
   Game.save_progress = g.o_save_progress
   Game.save_settings = g.o_save_settings
   _G.remove_save = g.o_remove_save
@@ -160,6 +203,7 @@ function M.guard_end()
   put_flags(G.P_SEALS, g.seals)
   if G.SETTINGS then
     G.SETTINGS.GAMESPEED = g.gamespeed
+    G.SETTINGS.current_setup = g.current_setup
   end
   G.FPS_CAP = g.fps_cap
 end

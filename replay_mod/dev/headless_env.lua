@@ -190,6 +190,11 @@ function Env.load_mod(base_dir, opts)
     load(n)
   end
   RM.fresh_profile = dofile(MOD .. "src/fresh_profile.lua")
+  -- the headless game has no blind panel with a skip button: a stand-in (the same as human_sim.lua's) so skips play
+  RM.moves.skip_element = function(on_deck)
+    local t = Tag(G.GAME.round_resets.blind_tags[on_deck], nil, on_deck)
+    return { UIBox = { get_UIE_by_ID = function() return { config = { ref_table = t } } end } }
+  end
   for _, n in ipairs(opts.extra or {}) do
     load(n)
   end

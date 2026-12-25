@@ -34,7 +34,9 @@ local function log(msg)
 end
 P.log = log
 
+P.ev_n = 0
 local function ev(what, detail)
+  P.ev_n = P.ev_n + 1
   P.events[#P.events + 1] = { now(), what, detail }
   if #P.events > 2000 then
     table.remove(P.events, 1)
@@ -185,6 +187,140 @@ local function set_mode(mode, toast, kind, ttl)
 end
 
 -- ---------------------------------------------------------------- position checks
+-- The shipped game (Steamodded) is not vanilla in two small ways that a recording made on the vanilla rules can show:
+-- it may order two cards that differ only by their seal the other way round in the hand, and a standard-pack card may
+-- come with another seal. Both are part of the position. When the position is not the recorded one but one of those
+-- changes makes it so (the fingerprint is the proof), make it, the way a player would drag a card / the pack would
+-- have rolled: no snapshot jump. Returns true when the game now is the recorded position.
+local function permutations(list)
+  if #list <= 1 then
+    return { { list[1] } }
+  end
+  local out = {}
+  for i = 1, #list do
+    local rest = {}
+    for j = 1, #list do
+      if j ~= i then
+        rest[#rest + 1] = list[j]
+      end
+    end
+    for _, p in ipairs(permutations(rest)) do
+      table.insert(p, 1, list[i])
+      out[#out + 1] = p
+    end
+  end
+  return out
+end
+
+local function heal_twins(want)
+  local groups = RM.fp.hand_twin_groups()
+  if #groups == 0 then
+    return false
+  end
+  local combos = { {} }
+  for _, g in ipairs(groups) do
+    local perms = permutations(g)
+    local nxt = {}
+    for _, c in ipairs(combos) do
+      for _, p in ipairs(perms) do
+        local m = {}
+        for k2, v in pairs(c) do
+          m[k2] = v
+        end
+        for j, slot in ipairs(g) do
+          m[slot] = p[j]
+        end
+        nxt[#nxt + 1] = m
+      end
+    end
+    combos = nxt
+    if #combos > 240 then
+      return false
+    end
+  end
+  local orig = G.hand.cards
+  for _, m in ipairs(combos) do
+    local arr, same = {}, true
+    for i = 1, #orig do
+      arr[i] = orig[m[i] or i]
+      same = same and (m[i] or i) == i
+    end
+    if not same then
+      G.hand.cards = arr
+      local f = RM.fp.compute(P.fpv)
+      G.hand.cards = orig
+      if f.fp == want then
+        local order = {}
+        for i = 1, #orig do
+          order[i] = (m[i] or i) - 1
+        end
+        if RM.moves.apply("rearrange", { hand = order }) then
+          return true
+        end
+        return false
+      end
+    end
+  end
+  return false
+end
+
+local SEALS = { false, "Red", "Blue", "Gold", "Purple" }
+local function heal_pack_seals(want)
+  local cards = G.pack_cards and G.pack_cards.cards
+  if not cards or #cards == 0 or #cards > 5 then
+    return false
+  end
+  local n = #cards
+  local orig = {}
+  for i = 1, n do
+    orig[i] = cards[i].seal
+  end
+  local function set_all(idx) -- idx[i] = index into SEALS
+    for i = 1, n do
+      cards[i].seal = SEALS[idx[i]] or nil
+    end
+  end
+  local idx = {}
+  for i = 1, n do
+    idx[i] = 1
+  end
+  local found
+  while true do
+    set_all(idx)
+    if RM.fp.compute(P.fpv).fp == want then
+      found = {}
+      for i = 1, n do
+        found[i] = SEALS[idx[i]] or nil
+      end
+      break
+    end
+    local i = 1 -- next assignment
+    while i <= n do
+      idx[i] = idx[i] + 1
+      if idx[i] <= #SEALS then
+        break
+      end
+      idx[i] = 1
+      i = i + 1
+    end
+    if i > n then
+      break
+    end
+  end
+  for i = 1, n do -- (put the real seals back before changing anything the proper way)
+    cards[i].seal = orig[i]
+  end
+  if not found then
+    return false
+  end
+  for i = 1, n do
+    if found[i] ~= orig[i] then
+      cards[i]:set_seal(found[i], true, true)
+    end
+  end
+  return true
+end
+
 local function matches(k, f)
   local want = P.fps[k]
   if want == nil then
@@ -194,6 +330,33 @@ local function matches(k, f)
     return true
   end
   local mv = k >= 1 and P.moves[k] or nil
+  if f.ok and (f.state == "SELECTING_HAND" or f.state == "DRAW_TO_HAND" or f.state == "SMODS_BOOSTER_OPENED"
+      or f.state == "STANDARD_PACK" or f.state == "HAND_PLAYED") and f.pending == 0 then
+    P.heal_failed = P.heal_failed or {}
+    local hkey = tostring(want) .. tostring(f.fp)
+    local okh, healed = true, false
+    if not P.heal_failed[hkey] then
+      okh, healed = xpcall(function()
+        return heal_twins(want) or heal_pack_seals(want)
+      end, debug.traceback)
+      if not (okh and healed) then
+        P.heal_failed[hkey] = true
+      end
+    end
+    if not okh then
+      log("healing a position failed: " .. tostring(healed))
+    elseif healed then
+      P.twin_heals = (P.twin_heals or 0) + 1
+      log(string.format("position %d: the cards differed from the recording only in order / seal (the shipped game's rules): made them the recorded ones", k))
+      return RM.fp.compute(P.fpv).fp == want
+    end
+  end
+  -- the same position with the round score one chip off (see fp.near_main): hash again with the recorded score text
+  local near = mv and f.main and RM.fp.near_main(f.main, mv.fp_main)
+  if near and RM.fp.compute(P.fpv, false, near).fp == want then
+    P.near_matches = (P.near_matches or 0) + 1
+    return true
+  end
   return (mv and mv.fp_note and f.state == mv.fp_state and f.unsettled) and true or false
 end
 
@@ -208,6 +371,8 @@ local function close_overlays()
   return was
 end
 P.close_overlays = close_overlays
+
+P.matches = matches -- (for the tests)
 
 local function snapshot_for(k, dir)
   local best
@@ -261,12 +426,19 @@ local function run_move(mv, fast)
       end, 3.0)
     end
   end
-  for _, call in ipairs(mv.rpc or {}) do
+  for ci, call in ipairs(mv.rpc or {}) do
     local method, params = call[1], call[2]
     if not wait_for(function()
       return RM.moves.ready(method)
     end, 12.0) then
       return nil, "the game was not ready for " .. method
+    end
+    -- a second call of the same move (a buy followed by the joker drag) needs the first one to have landed: the real
+    -- game moves a bought card through its event queue (the headless one runs events at once)
+    if ci > 1 then
+      wait_for(function()
+        return RM.fp.pending_events() == 0
+      end, 8.0)
     end
     local ok, err = RM.moves.apply(method, params)
     if not ok then
@@ -334,6 +506,10 @@ local function start_game()
     end, 20.0)
     wait(0.5)
   end
+  -- the game's screen wipe of the way to the menu must be over before the next run starts (else the game crashes itself)
+  wait_for(function()
+    return not G.screenwipe
+  end, 10.0)
   set_speed(8, true)
   P.pace_applied = nil
   local started = false
@@ -397,10 +573,11 @@ function restore(k, why)
 end
 
 -- The game does not match the recording after move k: restore from the next snapshot instead of going on wrong.
-function resync(k)
+function resync(k, why, full)
   P.resyncs = P.resyncs + 1
   local j = snapshot_for(k, "ge")
   ev("resync", { k = k, to = j })
+  P.resync_log[#P.resync_log + 1] = { k = k, to = j, why = why or "?", mode = P.mode, full = full }
   if j == nil then
     P.pos = math.max(0, k - 1)
     set_mode("paused", string.format("Out of step at move %d and no snapshot ahead: paused", k), "bad", 6.0)
@@ -458,6 +635,13 @@ local function play_next(announce, stay)
       f = settle(0.4, 10.0)
       ok = matches(k, f)
     end
+    if not ok and P.fps[k] ~= nil then
+      -- the game finishes a few things in non-blocking events after it looks settled (the round-end blind panel going
+      -- away, at the slow speeds or on a busy computer): give it a moment before calling the position wrong
+      ok = wait_for(function()
+        return fpc().fp == P.fps[k]
+      end, 3.0)
+    end
   else
     log(string.format("move %d: the game refused: %s", k, tostring(ok_run and err or f)))
   end
@@ -472,7 +656,8 @@ local function play_next(announce, stay)
       P.busy = false
       return
     end
-    resync(k)
+    local gd = RM.fp.compute(P.fpv, true)
+    resync(k, "move " .. tostring(mv.kind) .. " differs: game " .. tostring(g.main) .. " | recorded " .. tostring(mv.fp_main), gd.full)
   end
   push()
   P.busy = false
@@ -530,7 +715,7 @@ local function seek(target, why)
     if not (f and matches(kk, f)) then
       f = settle(0.3, 8.0)
       if not matches(kk, f) then
-        resync(kk)
+        resync(kk, "seek fast-forward differs")
         break
       end
     end
@@ -540,7 +725,7 @@ local function seek(target, why)
   local ok = matches(P.pos, f)
   if not ok then
     log(string.format("seek landed on move %d but the game differs: game %s", P.pos, tostring(f.main)))
-    resync(P.pos)
+    resync(P.pos, "seek landed on a different position: " .. tostring(f.main))
     f = settle(0.1, 8.0)
     ok = matches(P.pos, f)
   end
@@ -698,6 +883,9 @@ function P.start(r, opts)
   P.events = {}
   P.seek_log = {}
   P.resyncs, P.restores = 0, 0
+  P.resync_log = {}
+  P.log_lines = {}
+  P.t_start = now()
   P.caption = nil
   P.busy = false
   P.quit = false
@@ -730,7 +918,7 @@ function P.tick()
   if P.leaving then
     -- the player's profile and files stay protected until the game is back at the main menu
     local L = P.leaving
-    if G.STATE == G.STATES.MENU or now() - L.t0 > 20 then
+    if (G.STATE == G.STATES.MENU and not G.screenwipe) or now() - L.t0 > 25 then
       P.leaving = nil
       RM.profile.guard_end() -- also puts the game speed and the frame cap back
       if P.on_leave then

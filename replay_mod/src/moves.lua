@@ -435,12 +435,52 @@ function M.snapshot_text()
   return STR_PACK(t)
 end
 
+-- Snapshots built by the vanilla game code (headless replay builds) lack the center-config keys that Steamodded's
+-- Card:set_ability copies into every card's ability (e.g. a booster's `choose`, read by its tooltip: hovering a pack
+-- restored from such a snapshot crashed in SMODS pack_loc_vars). Fill each MISSING key from the card's center config,
+-- as SMODS set_ability does (except `bonus`); keys the save already has are left alone.
+function M.fill_center_config(tbl)
+  local P = G and G.P_CENTERS
+  if not (P and type(tbl) == "table" and type(tbl.cardAreas) == "table") then return end
+  for _, area in pairs(tbl.cardAreas) do
+    for _, ct in ipairs(type(area) == "table" and area.cards or {}) do
+      local key = ct.save_fields and ct.save_fields.center
+      local center = key and P[key]
+      local ab = ct.ability
+      if center and type(center.config) == "table" and type(ab) == "table" then
+        for k, v in pairs(center.config) do
+          if k ~= "bonus" and ab[k] == nil then
+            ab[k] = type(v) == "table" and copy_table(v) or v
+          end
+        end
+      end
+    end
+  end
+end
+
+-- A save text is Lua source (a table), and a replay may come from somebody else. So it is not handed to the game's
+-- STR_UNPACK: it runs with an empty environment (no os, io, love or game functions to call) and compiled Lua
+-- bytecode is refused. Returns the table, or nil.
+function M.read_save(text)
+  if type(text) ~= "string" or text:byte(1) == 27 then
+    return nil
+  end
+  local f = loadstring(text, "=snapshot")
+  if not f then
+    return nil
+  end
+  setfenv(f, {})
+  local ok, tbl = pcall(f)
+  return ok and tbl or nil
+end
+
 -- Replace the running position by a snapshot (the text of the game's save data).
 function M.load_snapshot_text(text)
-  local ok, tbl = pcall(STR_UNPACK, text)
-  if not ok or type(tbl) ~= "table" then
+  local tbl = M.read_save(text)
+  if type(tbl) ~= "table" then
     return nil, "not a readable save"
   end
+  M.fill_center_config(tbl)
   G:delete_run()
   G.SAVED_GAME = tbl
   local orig_print = print

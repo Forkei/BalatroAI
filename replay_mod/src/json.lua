@@ -198,7 +198,7 @@ local function enc_number(v)
   elseif v == -math.huge then
     return "-Infinity"
   elseif floor(v) == v and v > -1e15 and v < 1e15 then
-    return sformat("%d", v)
+    return v == 0 and "0" or sformat("%.0f", v) -- ("%d" wraps at 32 bits in the shipped game)
   end
   return sformat("%.17g", v)
 end

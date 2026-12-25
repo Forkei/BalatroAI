@@ -204,7 +204,7 @@ local function new_recording(args)
         challenge = g.challenge,
         profile = { slot = G.SETTINGS and G.SETTINGS.profile, unlocked_off = prof.unlocked_off,
           tag_discovered = prof.tag_discovered, note = "the unlock state of the player's profile when the run started" },
-        fingerprint = { version = 3, covers = "state, ante, round, money, score, hands / discards, blind, jokers (order, edition, stickers, sell value, counters), consumables (order), hand cards (ORDER), deck size, used vouchers, shop / pack contents (order); card selections are not part of it" },
+        fingerprint = { version = 4, covers = "state, ante, round, money, score, hands / discards, blind, jokers (order, edition, stickers, sell value, counters), consumables (order), hand cards (ORDER), deck size, used vouchers, shop / pack contents (order); card selections are not part of it" },
         game = { balatro = tostring(G.VERSION), steamodded = SMODS and tostring(SMODS.version or "?") or nil, mods = mods_list(),
           replay_mod = RM.VERSION },
         player = { kind = "human", description = "a person's own run, recorded by the Replay mod while playing" },
@@ -310,7 +310,7 @@ end
 local function emit_instant(rec, kind, words, rpc)
   local mv = { kind = kind, words = words, rpc = rpc, fallback = false }
   round_context(mv)
-  local f = RM.fp.compute(3)
+  local f = RM.fp.compute(4)
   mv.state_after = f.state
   mv.ante_after = f.ante
   mv.money_after = f.money
@@ -353,7 +353,7 @@ function R.commit_pending(force)
   if not p then
     return
   end
-  local f = RM.fp.compute(3)
+  local f = RM.fp.compute(4)
   local over = f.state == "GAME_OVER"
   local ok = settled_now(f)
   if not force then
@@ -442,7 +442,7 @@ local function begin_action(info)
   if info.ev then
     mv.ev = info.ev
   end
-  local f0 = RM.fp.compute(3)
+  local f0 = RM.fp.compute(4)
   rec.pending = { mv = mv, finish = info.finish, t0 = now(), fp_before = f0.fp, last_fp = nil }
 end
 
@@ -718,7 +718,7 @@ function R.tick(dt)
       R.commit_pending(false)
     elseif rec.want_start then
       -- the first position of the run: once the game has been still for a moment
-      local f = RM.fp.compute(3)
+      local f = RM.fp.compute(4)
       if f.ok and f.pending == 0 and f.state_complete and not f.locked and SAVABLE[f.state] then
         if rec.start_probe ~= f.fp then
           rec.start_probe, rec.start_since = f.fp, now()

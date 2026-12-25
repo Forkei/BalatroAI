@@ -1,124 +1,111 @@
 # Replay Viewer for Balatro
 
-Watch Balatro runs played back inside the game itself: your own runs, and runs other people (or an AI) recorded.
-
-* **It records your runs while you play.** Nothing to press. Every run you start is saved as a replay.
-* **It plays replays in the real game.** The game does all the drawing and all the scoring, so what you see is the
-  real thing, with a strip on top that says in words what is being done, and a timeline at the bottom with the antes,
-  the key moments (boss blinds, big hands, jokers bought and sold, close calls, the end) and the playhead.
-* **Controls like a video player**: pause, step one move forward or back, speed from x0.5 to x16, jump to the next
-  key moment, click anywhere on the timeline to jump there.
-
-It is a [Steamodded](https://github.com/Steamodded/smods) mod. It does not change how the game plays: the recorder
-only watches, and while a replay runs your profile, unlocks and saved run are left alone.
+A [Steamodded](https://github.com/Steamodded/smods) mod that records the runs you play and plays recorded runs back
+inside the game.
 
 ## Install
 
-1. You need Balatro (Steam, version 1.0.1o) with **Steamodded** and the **lovely** injector installed (follow
-   their instructions; most other Balatro mods need the same two things).
-2. Download the mod (a zip with a folder called `BalatroReplay`) and put that folder into your mods folder:
-   `%AppData%\Balatro\Mods\` (type that into the Explorer address bar). You should end up with
-   `...\Mods\BalatroReplay\main.lua`.
-3. Start the game. The main menu now shows `Replays: F8` in the lower left corner. The mod also appears in
-   the **Mods** list as *Replay Viewer*.
+1. You need Balatro (Steam, version 1.0.1o) with **Steamodded** and the **lovely** injector installed (follow their
+   instructions).
+2. Download [BalatroReplay_0.2.0.zip](https://github.com/Forkei/BalatroAI/releases/download/replay-mod-0.2.0/BalatroReplay_0.2.0.zip)
+   and unzip it into `%AppData%\Balatro\Mods\` (type that into the Explorer address bar). You should end up with
+   `...\Mods\BalatroReplay\main.lua`. If you had an older version, delete its folder first.
+3. Start the game. The main menu shows `Replays: F8` in the lower left corner, and the **Mods** list has
+   *Replay Viewer*.
 
 ## Using it
 
-**Recording** is on by default. Play as usual; when a run ends (or you leave it) it is written to your replay folder.
-A run you leave through the main menu is saved as "abandoned", a run that ends in defeat as "lost", and a
-run in which you beat the ante 8 boss as "won". Runs of fewer than one move are not kept. To switch recording
-off: **Mods > Replay Viewer > Config**.
+**Recording** is on by default. Play as usual; when a run ends, or you leave it, it is saved. A run you leave through the
+main menu is marked "abandoned", a defeat "lost", and a run where you beat the ante 8 boss "won". A run with no moves is
+not kept. To switch recording off: **Mods > Replay Viewer > Config**.
 
-**Watching**: on the main menu press **F8** (or Mods > Replay Viewer > Config > Open the replay list). Choose a
-replay with Up / Down and press **Enter** (or double click it). The game starts that run and plays it.
+**Watching**: on the main menu press **F8**, choose a run with Up / Down and press **Enter** (or double click it).
 
 | Key / mouse | What it does |
 | --- | --- |
-| Space | pause / play |
-| Right / Left | one move forward / back (paused or playing) |
-| Up / Down | faster / slower (x0.5 ... x16) |
+| Space | pause / play (starts again at the end) |
+| Right / Left | one move forward / back |
+| Up / Down | faster / slower (x0.5 to x16) |
 | `.` or `]`  /  `,` or `[` | next / previous key moment |
 | click or drag on the timeline | jump to that move |
 | Home / End | start / end of the run |
 | H | hide / show the overlay |
-| K | hide / show the line of key help |
-| Esc | leave the replay (back to the replay list) |
+| K | hide / show the key help |
+| Esc | back to the replay list |
 
-While a replay plays the game is **view only**: you cannot play cards or buy things in it. You can still open the
-deck view and the Run Info (while paused), and hover cards to read them. If you change something anyway (for example
-by dragging a card), the viewer notices before the next move and puts the position back
-("restored" appears for a moment).
+While a replay plays the game is view only. When paused you can open the deck view and Run Info, and hover cards to read
+them. If the position gets changed anyway, the viewer puts it back before the next move.
 
-In the replay list: Up / Down choose, Enter play, **O** opens the replay folder in the file explorer, **Delete** (press
-it twice) removes a replay, Esc closes.
+In the replay list: **O** opens the replay folder, **Delete** (press twice) removes a replay, Esc closes.
 
-## Where replays are saved, and how to share one
+## Send me your runs
 
-Replays live in the game's save folder, in `%AppData%\Balatro\BalatroReplays\`. Every replay is one folder:
+I am building a Balatro bot and would like to learn from real players' runs.
 
-```
-BalatroReplays\20261126-143012_ABCD1234\
-    replay.json        the moves, in words, with a check value of the position after each move
-    snaps\s0000.jkr ...  the game's own save data at the start of the run, every blind, every shop and every few moves
-```
+1. Open `%AppData%\Balatro\BalatroReplays\`. Each run is one folder, named after the time it started and its seed.
+2. Zip one whole folder (`replay.json` and `snaps`). One run makes a zip of a few MB at most.
+3. Open a new issue with the **Send a run** form on this repository and drag the zip into it (25 MB limit per file).
 
-The folder is named after the time the run started and its seed.
+**The issue is public**: anyone can see it and download the zip, under your GitHub name. The two boxes in the form
+(training, and a public dataset with no name on it) are separate, and both are optional.
 
-**To share a replay**: zip that folder (the whole folder, with `snaps` inside) and send the zip. **To watch a replay you
-were sent**: unzip it so that the replay folder sits inside `%AppData%\Balatro\BalatroReplays\`, then open the list
-(F8). A replay from an AI run (this project's `balatro-replay/2` format) works the same way.
+What is in the zip:
+
+* every move of the run, in words and as data, with money, scores and a check value per move;
+* the game's own save data at the start of blinds, at shops and every few moves: deck, hand, jokers, shop, statistics of
+  this run and the random number state;
+* the seed, deck, stake, result, and the date and time you played (your local clock; the zip also keeps file times);
+* the game, Steamodded and mod versions, **including the names of all the mods you have enabled**;
+* your profile's slot number, which jokers and vouchers you have not unlocked, and whether the few cards that some tags
+  depend on are discovered.
+
+The mod does not write your profile name, Steam name or ID, Windows user name, file paths or hardware details. This was checked
+on a recording from a game with no other content mods; other mods can add their own data to the save files.
+
+To watch a run somebody sent you, unzip it so its folder sits inside `BalatroReplays`, then press F8. Use version 0.2.0 or
+newer for this: older versions could run code hidden in a replay made by someone else.
 
 ## How it keeps a replay exact
 
-A replay does not store video. It stores what was done (play these cards, buy that joker, reroll) and plays it again
-through the game's own functions, on the same seed, so the same cards come up and the same scores come out. After
-every move the viewer checks a short code of the whole position (cards in hand and their order, jokers and their
-order, money, score, shop, the random number state ...) against the recorded one. If something ever differs, it
-loads the nearest saved position from the `snaps` folder and carries on; a small notice says "resynced".
+A replay is not a video. It stores what was done and does it again through the game's own functions on the same seed.
+After every move the viewer compares a short code of the position with the recorded one. It repairs small differences in
+place (the order of two otherwise equal cards, a seal in a standard pack, a score one chip off on very big hands). For
+anything else it loads the nearest saved position from `snaps` and shows "resynced".
 
 ## Known limits
 
-* **Same game, same mods.** A replay is only exact on the game version and with the mods it was recorded with (it is
-  stored in the replay). Mods that add jokers, decks or other cards change the shops, and a replay recorded with them
-  will drift without them. The viewer says so when it has to resync; the snapshots keep it on track as long as
-  they load.
-* **Your unlocks.** The shops of a run depend on which jokers and vouchers you have unlocked. While a replay plays, the
-  viewer sets your unlocks in memory to those of the recording (this project's AI replays use a profile with nothing
-  unlocked), and puts yours back when it ends. Nothing is written to your profile.
-* **Runs from Continue, and challenge runs** are recorded from the position where you picked them up (they replay from
-  their first snapshot, not from the seed).
-* **Only runs started after the mod is installed** are recorded. A run that the game crashes in is lost back to its
-  last write (written at every blind and shop).
-* **Game pad**: the pad's action buttons are blocked during a replay, but the viewer's controls need a keyboard.
-* **Esc** leaves the replay even when a game menu is open on top of it.
-* **Speed x16** with very slow computers can fall behind the animations; the viewer waits for them.
-* Not in this version: video export, editing a replay, replaying from the middle on a different seed.
-* The text for jokers and cards in the strip comes from the game's own names, in the language you are using.
+* **Same game, same mods.** A replay is only exact on the game version and mods it was recorded with. Mods that add
+  jokers, decks or cards change the shops.
+* **Replays with few snapshots** (older ones with snapshots only at blind starts) can jump several moves forward when
+  something differs.
+* **Your unlocks** are set in memory to those of the recording while it plays, and put back afterwards. Save requests are
+  dropped during the replay. On leaving, the game writes its profile and settings files as usual.
+* **Runs from Continue, and challenge runs**, are recorded from where you picked them up.
+* Only runs started after the mod is installed are recorded. If the game crashes, the run is kept up to its last write
+  (every blind and shop).
+* Moves made by another mod or script from inside the game's event queue are not recorded.
+* **Timing**, measured on one PC: about 5 s from F8 to a ready replay, 0.5 to 2 s to step back or jump (up to about 9 s on
+  a busy PC), and about 1.3 to 1.8 moves per second at x16. Very slow computers may not keep up with x16.
+* Right after leaving a replay, a new one is refused for a moment ("the game is still changing screens"): without this the
+  game can crash.
+* The controls need a keyboard; game pad action buttons are blocked during a replay. Esc leaves the replay even with a
+  game menu open.
+* Not tested: physical mouse feel while dragging the timeline, key repeat, the window losing focus.
+* It will not start a replay while balatrobot's replay viewer is running.
+* No video export and no editing.
 
 ## What is in the mod
 
-Only code (Lua) written for this mod, no art, no sound, no fonts and no game files. It calls the game's functions at
-run time, and borrows the game's own font through the game. The folder `dev` holds the tests and tools of the
-developers and is not needed to play. Run `python dev/check_no_game_files.py` to check that the folder holds nothing
-copied from the game.
-
-The recorded moves use the function names this project's replay files use (`play`, `discard`, `buy` ...); the mod
-applies them itself, with the game's own button functions. It uses no code of other Balatro mods; Steamodded is only
-what loads it.
+Only Lua code written for this mod: no art, sound, fonts or game files. The folder `dev` holds tests and is not needed to
+play. If the file `BalatroReplays/_debug` exists, the mod also writes its state to `BalatroReplays/_state.json` for
+automated tests; otherwise it does not.
 
 Balatro is made by LocalThunk and published by Playstack. This mod is unofficial and not affiliated with them.
 
-## Developers: the tests
+## Developers: tests
 
-All of these run without the game window, on the real game logic under standalone LuaJIT (the headless harness of the
-lab, `tools/headless_oracle`); see `dev/`:
-
-* `t_play.lua` replays a recorded run and counts the moves whose position code equals the recorded one;
-* `t_heal.lua` seeks, steps back, tampers with the game and checks the viewer heals itself from snapshots;
-* `t_record.lua` lets a simulated person play whole runs through the game's button functions with the recorder on and
-  off (same positions), then replays what was recorded (same positions again);
-* `t_main.lua` loads `main.lua` with a stand-in for Steamodded and drives it through the installed keyboard hooks;
-* `t_moments.lua` checks the key-moment code against this project's Python one.
+They run without the game window. Most need your own copy of the game's Lua source
+(see the root README) and recorded runs: `dev/run_all_tests.sh REPLAYS_DIR`.
 
 ## License
 

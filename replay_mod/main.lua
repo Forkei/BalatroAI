@@ -4,7 +4,7 @@
 local mod = SMODS.current_mod
 local RM = {}
 BalatroReplay = RM
-RM.VERSION = "0.1.1"
+RM.VERSION = "0.2.0"
 RM.mod = mod
 
 -- ---------------------------------------------------------------- the host: the game's files, clock and log
@@ -49,7 +49,7 @@ RM.host = {
 }
 
 -- ---------------------------------------------------------------- modules
-for _, name in ipairs({ "json", "fp", "moments", "store", "profile", "moves", "overlay", "player", "recorder", "browser", "hooks" }) do
+for _, name in ipairs({ "json", "fp", "moments", "store", "profile", "moves", "overlay", "player", "recorder", "browser", "debug", "hooks" }) do
   local chunk, err = SMODS.load_file("src/" .. name .. ".lua")
   if not chunk then
     error("Replay Viewer: " .. tostring(err))
@@ -71,6 +71,15 @@ function RM.start_replay(r)
   end
   if not (G and G.STATE == G.STATES.MENU) then
     return "start replays from the main menu"
+  end
+  -- the game's own screen wipe (it plays when a run is left or started) must be over: starting a run while the last wipe
+  -- is still being taken down makes the game itself crash (button_callbacks.lua, G.screenwipe is nil)
+  if G.screenwipe or RM.player.leaving then
+    return "the game is still changing screens: try again in a second"
+  end
+  -- the Python viewer in harness/ (it runs through balatrobot) draws and reads keys too: never both at once
+  if rawget(_G, "BB_REPLAY") and type(BB_REPLAY.S) == "table" and BB_REPLAY.S.active then
+    return "another replay viewer is active (balatrobot's replay viewer): close it first"
   end
   local h = r.header or {}
   local notes = {}
@@ -132,6 +141,7 @@ function RM.frame(dt)
   RM.recorder.enabled = RM.config().record ~= false
   RM.recorder.tick(dt)
   RM.player.tick()
+  RM.debug.tick()
 end
 
 -- ---------------------------------------------------------------- settings screen (Mods > Replay Viewer > Config)
