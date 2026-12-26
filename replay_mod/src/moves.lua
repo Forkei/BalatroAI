@@ -336,6 +336,10 @@ function OPS.sort(p)
 end
 
 -- Apply one call. Returns true, or nil + the reason.
+function M.supports(method)
+  return OPS[method] ~= nil
+end
+
 function M.apply(method, params)
   local f = OPS[method]
   if not f then
@@ -390,7 +394,7 @@ local function deck_proto(name)
   if G.P_CENTERS[name] then
     return G.P_CENTERS[name]
   end
-  for _, d in pairs(G.P_CENTER_POOLS.Back or {}) do
+  for _, d in pairs((G.P_CENTER_POOLS or {}).Back or {}) do
     if d.key == name or d.name == name then
       return d
     end
@@ -399,12 +403,39 @@ local function deck_proto(name)
 end
 
 -- Start a new run on the given deck / stake / seed from the main menu (the way the Play menu does it).
-function M.start_run(header)
-  local proto = (header.deck_key and G.P_CENTERS[header.deck_key]) or deck_proto(header.deck)
-  if not proto then
-    return nil, "this game has no deck " .. tostring(header.deck)
+local function setup(header)
+  local proto
+  if header.deck_key~=nil then
+    proto=G.P_CENTERS[header.deck_key]
+  elseif type(header.deck)=="string" then
+    proto=deck_proto(header.deck)
   end
-  local stake = header.stake_n or STAKES[header.stake] or 1
+  if not proto or proto.set~="Back" then return nil,"This deck is unavailable." end
+  local stake=header.stake_n
+  if stake==nil then stake=STAKES[header.stake] end
+  for _,v in pairs(G.P_STAKES or {}) do
+    if type(stake)=="number" and stake>=1 and stake%1==0 and v.stake_level==stake then
+      return proto,stake
+    end
+  end
+  return nil,"This stake is unavailable."
+end
+
+function M.playback_error(r)
+  local proto,why=setup(r.header)
+  if not proto then return why end
+  if #r.moves==0 then return "This replay has no moves." end
+  for i,m in ipairs(r.moves) do
+    if type(m)~="table" or type(m.words)~="string" or not m.words:find("%S")
+        or (m.result~=nil and type(m.result)~="string") then
+      return "Missing or invalid description for move "..i
+    end
+  end
+end
+
+function M.start_run(header)
+  local proto,stake=setup(header)
+  if not proto then return nil,stake end
   if RM.host.start_run then
     return RM.host.start_run(proto, stake, header.seed)
   end
@@ -458,26 +489,74 @@ function M.fill_center_config(tbl)
   end
 end
 
--- A save text is Lua source (a table), and a replay may come from somebody else. So it is not handed to the game's
--- STR_UNPACK: it runs with an empty environment (no os, io, love or game functions to call) and compiled Lua
--- bytecode is refused. Returns the table, or nil.
-function M.read_save(text)
-  if type(text) ~= "string" or text:byte(1) == 27 then
-    return nil
+-- STR_PACK emits a return followed by literal data. Decode just that grammar,
+-- including Lua %q escapes. No compiler, environment, or game unpack hook.
+function M.parse_save(s,step)
+  local nodes=0
+  local i = assert(s:match("^return%s*()"))
+  local escapes = {a="\a",b="\b",f="\f",n="\n",r="\r",t="\t",v="\v"}
+  local function ws()
+    i = s:match("^%s*()", i)
+    return s:sub(i,i)
   end
-  local f = loadstring(text, "=snapshot")
-  if not f then
-    return nil
+  local function value(depth)
+    nodes=nodes+1
+    assert(depth<80 and nodes<=250000)
+    if step and nodes%512==0 then step() end
+    local c = ws()
+    if c=="{" then
+      i=i+1
+      local t,n={},1
+      while ws()~="}" do
+        local k
+        if s:sub(i,i)=="[" then
+          i=i+1
+          k=value(depth+1)
+          assert(type(k)~="table" and ws()=="]")
+          i=i+1
+          assert(ws()=="=")
+          i=i+1
+        else
+          local key,after=s:match("^([%a_][%w_]*)%s*=%s*()",i)
+          if key then k,i=key,after else k,n=n,n+1 end
+        end
+        t[k]=value(depth+1)
+        local sep=ws()
+        if sep=="," or sep==";" then i=i+1 else assert(sep=="}") end
+      end
+      i=i+1
+      return t
+    elseif c=='"' or c=="'" then
+      local parts={}
+      i=i+1
+      while true do
+        if step and #parts%512==0 then step() end
+        local j=assert(s:find("["..c.."\\]",i))
+        parts[#parts+1]=s:sub(i,j-1)
+        i=j+1
+        if s:sub(j,j)==c then return table.concat(parts) end
+        local digits=s:match("^%d%d?%d?",i)
+        local e=s:sub(i,i)
+        parts[#parts+1]=digits and string.char(tonumber(digits)) or escapes[e] or e
+        i=i+(digits and #digits or 1)
+      end
+    end
+    local token=assert(s:match("^[%w%.%+%-]+",i))
+    i=i+#token
+    if token=="true" then return true end
+    if token=="false" then return false end
+    if token=="nil" then return nil end
+    return assert(tonumber(token))
   end
-  setfenv(f, {})
-  local ok, tbl = pcall(f)
-  return ok and tbl or nil
+  local t=value(0)
+  assert(ws()=="" and type(t.GAME)=="table" and type(t.cardAreas)=="table" and type(t.STATE)=="number")
+  return t
 end
 
 -- Replace the running position by a snapshot (the text of the game's save data).
 function M.load_snapshot_text(text)
-  local tbl = M.read_save(text)
-  if type(tbl) ~= "table" then
+  local ok, tbl = pcall(M.parse_save, text)
+  if not ok or type(tbl) ~= "table" then
     return nil, "not a readable save"
   end
   M.fill_center_config(tbl)

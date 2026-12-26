@@ -51,6 +51,8 @@ end
 function M.compute(moves, header)
   local out = {}
   local N = #moves
+  local res = (header and header.result) or {}
+  local win
   local plays = {}
   for _, mv in ipairs(moves) do
     local i = mv.i
@@ -77,7 +79,11 @@ function M.compute(moves, header)
     if mv.kind == "play" and mv.play then
       local p = mv.play
       plays[#plays + 1] = { score = p.score, i = i, hand = p.hand, mv = mv }
-      if mv.cleared then
+      -- Old recordings carried the run's win flag into the final failed blind.
+      if mv.cleared and mv.state_after ~= "GAME_OVER" then
+        if not win and res.outcome == "WON" and mv.boss and mv.ante == 8 then
+          win = i
+        end
         local blind = mv.blind or "blind"
         local tail = string.format("(%s / %s)", money(mv.score_after), money(mv.req))
         if mv.boss then
@@ -154,15 +160,15 @@ function M.compute(moves, header)
     end
   end
   -- the end
-  local res = (header and header.result) or {}
   if N > 0 then
     local last = moves[N]
-    if res.outcome == "WON" then
-      out[#out + 1] = { m = N, k = "win", major = true, l = string.format("WIN: the ante %d boss is cleared after %d moves", last.ante, N) }
-    elseif res.outcome == "lost" then
+    if win then
+      out[#out + 1] = { m = win, k = "win", major = true, l = string.format("WIN: the ante 8 boss is cleared after %d moves", win) }
+    end
+    if res.outcome == "lost" or last.state_after == "GAME_OVER" then
       out[#out + 1] = { m = N, k = "loss", major = true,
         l = string.format("Run lost at ante %d to %s after %d moves", last.ante, last.blind or "the blind", N) }
-    else
+    elseif win ~= N then
       out[#out + 1] = { m = N, k = "end", major = true, l = string.format("The recording ends after %d moves", N) }
     end
   end

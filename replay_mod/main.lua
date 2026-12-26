@@ -4,7 +4,7 @@
 local mod = SMODS.current_mod
 local RM = {}
 BalatroReplay = RM
-RM.VERSION = "0.2.0"
+RM.VERSION = "0.3.0"
 RM.mod = mod
 
 -- ---------------------------------------------------------------- the host: the game's files, clock and log
@@ -49,7 +49,7 @@ RM.host = {
 }
 
 -- ---------------------------------------------------------------- modules
-for _, name in ipairs({ "json", "fp", "moments", "store", "profile", "moves", "overlay", "player", "recorder", "browser", "debug", "hooks" }) do
+for _, name in ipairs({ "json", "fp", "moments", "store", "profile", "moves", "archive", "share", "exchange", "overlay", "player", "recorder", "browser", "debug", "hooks" }) do
   local chunk, err = SMODS.load_file("src/" .. name .. ".lua")
   if not chunk then
     error("Replay Viewer: " .. tostring(err))
@@ -82,6 +82,8 @@ function RM.start_replay(r)
     return "another replay viewer is active (balatrobot's replay viewer): close it first"
   end
   local h = r.header or {}
+  local why = RM.moves.playback_error(r)
+  if why then return why end
   local notes = {}
   local g = h.game or {}
   if g.balatro and tostring(g.balatro) ~= tostring(G.VERSION) and not tostring(G.VERSION):find(tostring(g.balatro), 1, true) then
@@ -135,6 +137,7 @@ end
 RM.frames = 0
 function RM.frame(dt)
   RM.frames = RM.frames + 1
+  RM.exchange.update()
   if not RM.recorder.installed and RM.frames % 30 == 1 then
     RM.recorder.install()
   end

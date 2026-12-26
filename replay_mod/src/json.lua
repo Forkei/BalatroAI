@@ -43,7 +43,7 @@ local function skip_ws(s, i)
   return e + 1
 end
 
-local function parse_string(s, i)
+local function parse_string(s, i, work)
   -- s[i] == '"'
   local j = i + 1
   local buf
@@ -61,6 +61,8 @@ local function parse_string(s, i)
       return ssub(s, j, a - 1), a + 1
     end
     buf = buf or {}
+    if work and #buf%512==0 then work.step() end
+    if #buf>65536 then fail(s,i,"too many escapes") end
     buf[#buf + 1] = ssub(s, j, a - 1)
     local e = ssub(s, a + 1, a + 1)
     if e == "u" then
@@ -77,7 +79,7 @@ local function parse_string(s, i)
           j = j + 6
         end
       end
-      buf[#buf + 1] = utf8_of(cp)
+      buf[#buf + 1] = utf8_of(cp>=0xD800 and cp<=0xDFFF and 0xFFFD or cp)
     else
       local r = ESC[e]
       if not r then
@@ -89,7 +91,14 @@ local function parse_string(s, i)
   end
 end
 
-function parse_value(s, i)
+function parse_value(s, i, depth, work)
+  if work then
+    work.nodes=work.nodes+1
+    assert(work.nodes<=250000)
+    if work.nodes%512==0 then work.step() end
+  end
+  depth = (depth or 0) + 1
+  if depth > 80 then fail(s, i, "too deeply nested") end
   i = skip_ws(s, i)
   local c = sbyte(s, i)
   if c == 123 then -- {
@@ -104,12 +113,12 @@ function parse_value(s, i)
         fail(s, i, "object key expected")
       end
       local k
-      k, i = parse_string(s, i)
+      k, i = parse_string(s, i, work)
       i = skip_ws(s, i)
       if sbyte(s, i) ~= 58 then
         fail(s, i, "':' expected")
       end
-      t[k], i = parse_value(s, i + 1)
+      t[k], i = parse_value(s, i + 1, depth, work)
       i = skip_ws(s, i)
       local d = sbyte(s, i)
       if d == 44 then
@@ -128,7 +137,7 @@ function parse_value(s, i)
     end
     while true do
       local v
-      v, i = parse_value(s, i)
+      v, i = parse_value(s, i, depth, work)
       n = n + 1
       t[n] = v
       i = skip_ws(s, i)
@@ -142,7 +151,7 @@ function parse_value(s, i)
       end
     end
   elseif c == 34 then
-    return parse_string(s, i)
+    return parse_string(s, i, work)
   elseif c == 116 and ssub(s, i, i + 3) == "true" then
     return true, i + 4
   elseif c == 102 and ssub(s, i, i + 4) == "false" then
@@ -160,11 +169,11 @@ function parse_value(s, i)
   if not a then
     fail(s, i, "value expected")
   end
-  return tonumber(ssub(s, a, b)), b + 1
+  return assert(tonumber(ssub(s, a, b))), b + 1
 end
 
-function M.decode(s)
-  local v, i = parse_value(s, 1)
+function M.decode(s,step)
+  local v, i = parse_value(s, 1, 0, step and {nodes=0,step=step})
   i = skip_ws(s, i)
   if i <= #s then
     fail(s, i, "trailing characters")
@@ -222,7 +231,11 @@ local function is_array(t)
   return true
 end
 
-local function enc(v, out, indent, level)
+local function enc(v, out, indent, level, work)
+  if work then
+    work.nodes=work.nodes+1
+    if work.nodes%512==0 then work.step() end
+  end
   local tv = type(v)
   if tv == "number" then
     out[#out + 1] = enc_number(v)
@@ -245,7 +258,7 @@ local function enc(v, out, indent, level)
       out[#out + 1] = "[" .. nl
       for i = 1, #v do
         out[#out + 1] = pad
-        enc(v[i], out, indent, level + 1)
+        enc(v[i], out, indent, level + 1, work)
         out[#out + 1] = (i < #v) and ("," .. nl) or nl
       end
       out[#out + 1] = pad2 .. "]"
@@ -266,7 +279,7 @@ local function enc(v, out, indent, level)
           x = v[tonumber(k)]
         end
         out[#out + 1] = pad .. enc_string(k) .. (indent and ": " or ":")
-        enc(x, out, indent, level + 1)
+        enc(x, out, indent, level + 1, work)
         out[#out + 1] = (i < #keys) and ("," .. nl) or nl
       end
       out[#out + 1] = pad2 .. "}"
@@ -277,9 +290,9 @@ local function enc(v, out, indent, level)
 end
 
 -- indent: nil = compact, a string (e.g. " ") = pretty
-function M.encode(v, indent)
+function M.encode(v, indent, step)
   local out = {}
-  enc(v, out, indent, 0)
+  enc(v, out, indent, 0, step and {nodes=0,step=step})
   return table.concat(out)
 end
 

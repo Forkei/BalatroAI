@@ -16,6 +16,15 @@ function H.install()
     bpress = Controller and Controller.button_press_update,
   }
   H.orig = O
+  local previous_drop = love.filedropped
+  love.filedropped = function(file)
+    local filename = file:getFilename():lower()
+    if filename:match("%.zip$") or filename:match("%.json$") then
+      RM.exchange.drop(file, filename:match("%.zip$") ~= nil)
+    elseif previous_drop then
+      return previous_drop(file)
+    end
+  end
 
   local function guard(what, fn)
     local ok, err = pcall(fn)

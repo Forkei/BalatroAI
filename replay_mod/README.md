@@ -7,7 +7,7 @@ inside the game.
 
 1. You need Balatro (Steam, version 1.0.1o) with **Steamodded** and the **lovely** injector installed (follow their
    instructions).
-2. Download [BalatroReplay_0.2.0.zip](https://github.com/Forkei/BalatroAI/releases/download/replay-mod-0.2.0/BalatroReplay_0.2.0.zip)
+2. Download [BalatroReplay_0.3.0.zip](https://github.com/Forkei/BalatroAI/releases/download/replay-mod-0.3.0/BalatroReplay_0.3.0.zip)
    and unzip it into `%AppData%\Balatro\Mods\` (type that into the Explorer address bar). You should end up with
    `...\Mods\BalatroReplay\main.lua`. If you had an older version, delete its folder first.
 3. Start the game. The main menu shows `Replays: F8` in the lower left corner, and the **Mods** list has
@@ -36,15 +36,24 @@ not kept. To switch recording off: **Mods > Replay Viewer > Config**.
 While a replay plays the game is view only. When paused you can open the deck view and Run Info, and hover cards to read
 them. If the position gets changed anyway, the viewer puts it back before the next move.
 
-In the replay list: **O** opens the replay folder, **Delete** (press twice) removes a replay, Esc closes.
+In the replay list: **E** exports the replay, **S** sorts by date, ante or best hand, **O** opens the replay folder,
+**Delete** (press twice) removes a replay, Esc closes.
+
+## Sharing a replay
+
+**Send one**: press **F8**, choose the run, press **E**. You get one zip with a readable name in your Downloads folder, under
+10 MB so it fits in a Discord message. Very long runs keep fewer saved positions to fit.
+
+**Watch one**: drop the zip on the game window, then press **Enter**. Zips in your Downloads folder also show up in the list.
+
+A replay from somebody else is only read as data. It cannot run code or write outside the replay folder.
 
 ## Send me your runs
 
 I am building a Balatro bot and would like to learn from real players' runs.
 
-1. Open `%AppData%\Balatro\BalatroReplays\`. Each run is one folder, named after the time it started and its seed.
-2. Zip one whole folder (`replay.json` and `snaps`). One run makes a zip of a few MB at most.
-3. Open a new issue with the **Send a run** form on this repository and drag the zip into it (25 MB limit per file).
+1. In the game press **F8**, choose the run and press **E**. The zip is in your Downloads folder.
+2. Open a new issue with the **Send a run** form on this repository and drag the zip into it (25 MB limit per file).
 
 **The issue is public**: anyone can see it and download the zip, under your GitHub name. The two boxes in the form
 (training, and a public dataset with no name on it) are separate, and both are optional.
@@ -62,8 +71,7 @@ What is in the zip:
 The mod does not write your profile name, Steam name or ID, Windows user name, file paths or hardware details. This was checked
 on a recording from a game with no other content mods; other mods can add their own data to the save files.
 
-To watch a run somebody sent you, unzip it so its folder sits inside `BalatroReplays`, then press F8. Use version 0.2.0 or
-newer for this: older versions could run code hidden in a replay made by someone else.
+Use version 0.2.0 or newer to watch runs from other people: older versions could run code hidden in a replay.
 
 ## How it keeps a replay exact
 

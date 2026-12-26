@@ -801,28 +801,31 @@ function R.draw()
   local L = R.layout(W, H)
   local t = now()
   g.push("all")
-  g.origin()
-  g.setShader()
-  g.setCanvas()
-  g.setScissor()
-  g.setBlendMode("alpha")
-  g.setLineWidth(1)
-  if R.flash_t1 and t < R.flash_t1 then
-    g.setColor(1, 1, 1, 1)
-    g.rectangle("fill", 0, 0, W, H)
-  end
-  if S.visible then
-    local v = R.view()
-    if v then
-      col(C.bg0)
-      g.rectangle("fill", 0, L.top_h, v.ox, L.bot_y - L.top_h)
-      g.rectangle("fill", W - v.ox, L.top_h, v.ox + 1, L.bot_y - L.top_h)
+  local ok,err=pcall(function()
+    g.origin()
+    g.setShader()
+    g.setCanvas()
+    g.setScissor()
+    g.setBlendMode("alpha")
+    g.setLineWidth(1)
+    if R.flash_t1 and t < R.flash_t1 then
+      g.setColor(1, 1, 1, 1)
+      g.rectangle("fill", 0, 0, W, H)
     end
-    R.draw_top(L, t)
-    R.draw_bottom(L, t)
-  end
-  R.draw_toast(L, t)
+    if S.visible then
+      local v = R.view()
+      if v then
+        col(C.bg0)
+        g.rectangle("fill", 0, L.top_h, v.ox, L.bot_y - L.top_h)
+        g.rectangle("fill", W - v.ox, L.top_h, v.ox + 1, L.bot_y - L.top_h)
+      end
+      R.draw_top(L, t)
+      R.draw_bottom(L, t)
+    end
+    R.draw_toast(L, t)
+  end)
   g.pop()
+  if not ok then error(err,0) end
 end
 
 -- VIEW ONLY: while a replay is active (playing, paused, seeking) the person cannot change the game

@@ -244,6 +244,22 @@ local function flush(rec, final)
   local r = rec.r
   local res = r.header.result
   res.moves = #r.moves
+  res.play_seconds = math.floor(now() - rec.started)
+  res.final_money = G.GAME.dollars
+  res.final_jokers = {}
+  for _, card in ipairs(G.jokers and G.jokers.cards or {}) do
+    local center = card.config and card.config.center
+    res.final_jokers[#res.final_jokers + 1] = {
+      key = center and center.key, name = item_name(center), edition = edition_of(card),
+    }
+  end
+  res.blinds_beaten = 0
+  for _, move in ipairs(r.moves) do
+    if move.cleared then res.blinds_beaten = res.blinds_beaten + 1 end
+    if move.play and (not res.best_hand or move.play.score > res.best_hand) then
+      res.best_hand, res.best_hand_type = move.play.score, move.play.hand
+    end
+  end
   local last = r.moves[#r.moves]
   res.ante = last and last.ante_after or (G.GAME and G.GAME.round_resets and G.GAME.round_resets.ante) or 0
   r.moments = RM.moments.compute(r.moves, r.header)
